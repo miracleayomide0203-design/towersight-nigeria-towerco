@@ -92,6 +92,13 @@ def mapimg(s, key, x, y, w, note=None):
     text(s, x, yy, w, .25, f"{lg['label']}: {lg['lo']} ({a}) → {lg['hi']} ({b})" + (f" · {note}" if note else ""), 9, False, MUT)
 
 
+def statebars(s, st, col, x, y, w, h, color, fmt, label_fmt, n=8, asc=False, scale=1.0, title=None):
+    d = st.dropna(subset=[col]).sort_values(col, ascending=asc).head(n)
+    if title: text(s, x, y, w, .3, title, 13, True, PLUM, font=HF); y += .35; h -= .35
+    ch = add_chart(s, XL_CHART_TYPE.BAR_CLUSTERED, d.state.tolist()[::-1], [(col, (d[col] * scale).round(4).tolist()[::-1])], x, y, w, h, [color], fmt=fmt, labels=True, label_fmt=label_fmt, gap=45)
+    ch.value_axis.minimum_scale = 0
+
+
 def style_chart(ch, legend=False, size=10):
     ch.font.size = Pt(size); ch.font.name = BF; ch.font.color.rgb = MUT
     ch.has_legend = legend; ch.has_title = False
@@ -200,7 +207,7 @@ def build():
         text(s, x + .22, y + .22, .45, .45, f"{i+1}", 12, True, WHITE, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE, HF)
         text(s, x + .22, y + .8, 2.0, .4, a, 13, True, PLUM, font=HF)
         text(s, x + .22, y + 1.2, 1.95, .7, b, 11, False, INK)
-    text(s, .55, 6.5, 12.2, .3, "Every state view is drawn on the real map of Nigeria (geoBoundaries / GRID3, CC BY 4.0).", 11, False, MUT)
+    text(s, .55, 6.5, 12.2, .3, "Maps appear only where location drives the decision (margin and security); everything else is ranked so the biggest problem reads first.", 11, False, MUT)
 
     # 4 exec summary
     s = frame(prs, nx(), "Executive summary", f"{L['ebitda_margin_pct']:.1f}% EBITDA margin in 2026, down from {P['ebitda_margin_pct']:.1f}%: diesel took the gain")
@@ -276,15 +283,15 @@ def build():
 
     # 9 litres map
     s = frame(prs, nx(), "Energy & diesel", "The north-east and the creeks burn the most diesel per site", "Litres per site per month, Jan 2024 – Dec 2026")
-    mapimg(s, "litres", .55, 1.95, 5.6)
+    statebars(s, st, "litres_per_site_month", .55, 1.95, 5.9, 4.85, PINK, "#,##0", "#,##0\" L\"", title="Litres per site per month: 8 highest states")
     hi = st.sort_values("litres_per_site_month", ascending=False).head(6)
-    text(s, 6.9, 1.95, 5.8, .3, "Highest diesel burn", 13, True, PLUM, font=HF)
-    tbl(s, 6.9, 2.35, 5.85, ["State", "L/site/mo", "Grid h/day", "₦/L paid"], [[r.state, f"{r.litres_per_site_month:,.0f}", f"{r.avg_grid_hours_per_day:.1f}", f"{r.diesel_price:,.0f}"] for r in hi.itertuples()], [1.6, 1.4, 1.4, 1.45])
+    text(s, 6.9, 1.95, 5.8, .3, "Grid supply and diesel price in those states", 13, True, PLUM, font=HF)
+    tbl(s, 6.9, 2.35, 5.85, ["State", "Zone", "Grid h/day", "₦/L paid", "Sites"], [[r.state, r.zone, f"{r.avg_grid_hours_per_day:.1f}", f"{r.diesel_price:,.0f}", f"{int(r.sites):,}"] for r in hi.itertuples()], [1.35, 1.4, 1.0, 1.05, 1.05])
     insight(s, 6.9, 5.0, 5.85, 1.75, "Why", "Few grid hours plus longer, riskier refuel routes. These states are first in line for solar-battery hybrids and armoured fuel logistics.")
 
     # 10 fuel
     s = frame(prs, nx(), "Fuel integrity", f"{L['unexplained_litres']/1e6:.2f}m litres of diesel in 2026 can't be explained by run-hours", "Unexplained diesel value per site, 2026")
-    mapimg(s, "fuel", .55, 1.95, 5.6)
+    statebars(s, st, "unexpl_value_per_site_ltm", .55, 1.95, 5.9, 4.85, RED, "₦0.0\"m\"", "₦0.00\"m\"", scale=1e-6, title="Unexplained diesel per site, 2026: 8 highest states")
     stat(s, 6.9, 1.95, 2.8, 1.35, bn(L["unexplained_value"]), "at the prices paid", PINK)
     stat(s, 9.9, 1.95, 2.85, 1.35, f"{100*L['unexplained_litres']/agg.litres_used:.1f}%", "of litres consumed")
     fr = T("fuel_site_ranking_6m").head(5)
@@ -311,7 +318,7 @@ def build():
 
     # 13 SLA map
     s = frame(prs, nx(), "Uptime & SLA", "A few northern states drag network availability down", "Average monthly availability by state, 2026")
-    mapimg(s, "avail", .55, 1.95, 5.6)
+    statebars(s, st.assign(gap=99.95 - st.avail_ltm), "gap", .55, 1.95, 5.9, 4.85, RED, "0.00", "0.00\" pts\"", title="Points below the 99.95% SLA, 2026: 8 weakest states")
     ws = T("sql_worst_sites_ltm_ebitda") if False else pd.read_csv(C.TABLES / "site_ltm_pnl.csv").sort_values("avail").head(7)
     text(s, 6.9, 1.95, 5.8, .3, "Sites that broke the SLA most, 2026", 13, True, PLUM, font=HF)
     tbl(s, 6.9, 2.35, 5.85, ["Site", "State", "Set-up", "Tenants", "Uptime"], [[r.site_id, r.state, r.config, int(r.tenants), f"{r.avail:.2f}%"] for r in ws.itertuples()], [1.2, 1.15, 1.75, .85, .9])
@@ -357,7 +364,7 @@ def build():
     # 18 solar business case
     cc = T("hybrid_candidates")
     s = frame(prs, nx(), "Solar ROI", f"Convert the best 500 sites: {bn(Hy['top500_capex'])} capex for {bn(Hy['top500_npv'])} of 8-year NPV", f"Sites where solar pays back (positive 8-year NPV at 22%, diesel ₦{Hy['fwd_price']:,.0f}/L, the 2026 average)")
-    mapimg(s, "solar", .55, 1.95, 5.6)
+    statebars(s, st, "npv_sites", .55, 1.95, 5.9, 4.85, GRN, "#,##0", "#,##0", title="Positive-NPV solar sites: 8 leading states")
     stat(s, 6.9, 1.95, 2.8, 1.35, f"{Hy['positive_npv']:,}", "sites with positive NPV", GRN)
     stat(s, 9.95, 1.95, 2.8, 1.35, f"{Hy['top500_median_payback']:.1f} yrs", "median payback, top 500", PLUM)
     tbl(s, 6.9, 3.55, 5.85, ["#", "Site", "State", "Capex", "Payback", "NPV"], [[int(r.rank), r.site_id, r.state, mn(r.capex_ngn), f"{r.payback_yrs:.1f} y", mn(r.npv_ngn_8y)] for r in cc.head(5).itertuples()], [.45, 1.25, 1.1, 1.05, .95, 1.05])
@@ -367,7 +374,7 @@ def build():
     gb = T("genfail_by_pm_band")
     s = frame(prs, nx(), "Predictive maintenance", f"Skipped servicing makes a generator {gb.failure_rate.iloc[0]/gb.failure_rate.iloc[-1]:.0f}× likelier to fail next month", "Next-month failure rate by share of due services done (test months, Mar – Nov 2026) · mean predicted risk by state")
     add_chart(s, XL_CHART_TYPE.COLUMN_CLUSTERED, [b.replace(" (on schedule)", "").replace(" of due services", "") for b in gb.pm_band], [("Failure rate", (100 * gb.failure_rate).round(2).tolist())], .55, 1.95, 5.4, 3.6, [PINK], fmt='0"%"', labels=True, label_fmt='0.0"%"', gap=55)
-    mapimg(s, "risk", 6.35, 1.95, 3.6)
+    statebars(s, st.merge(pd.read_csv(C.TABLES / "genfail_by_state.csv")[["state", "mean_risk"]], on="state", how="left"), "mean_risk", 6.2, 1.95, 3.8, 3.6, PINK, "0.0%", "0.0%", n=6, title="Riskiest states, Jan 2027")
     stat(s, 10.2, 1.95, 2.55, 1.3, f"{mmg['roc_auc']:.2f}", "test ROC-AUC (gradient boosting)")
     stat(s, 10.2, 3.4, 2.55, 1.3, f"{100*mmg['recall_top10']:.0f}%", f"of failures in the top 10% of sites ({mmg['lift_top10']:.1f}× lift)", PINK)
     insight(s, .55, 5.75, 12.2, 1.0, "Action", "Send the monthly watch-list to field teams first: visiting the riskiest 10% of sites catches about half of next month's generator failures.")
@@ -418,12 +425,15 @@ def build():
              "Cleaning with planted defects, a SQLite warehouse and SQL KPI queries cross-checked against pandas",
              "Indexed lease fees, SLA credit bands, a fuel-integrity model, a difference-in-differences solar study and an NPV ranking",
              "Generator-failure and diesel-demand models tested on unseen months",
-             "A 10-page web dashboard with data labels and a Nigeria state map on every page, a site league, board cash view, this deck and a Power BI project"]
+             "A 10-page web dashboard with data labels, a site league and a board cash view, this deck and a Power BI project"]
     text(s, .7, 1.75, 7.0, 4.2, [[("•  ", True), (t, False)] for t in items], 13.5, False, rgb("#E9D5FF"), space=10)
     text(s, .7, 5.75, 7.2, .35, "Live dashboard", 11, True, rgb("#FBCFE8"))
     text(s, .7, 6.05, 7.2, .3, C.LIVE_URL, 11, False, WHITE)
     text(s, .7, 6.4, 7.2, .3, "Code, data and methodology: " + C.REPO_URL, 10, False, rgb("#B9A6DD"))
-    s.shapes.add_picture(MAP("security"), Inches(8.1), Inches(.9), width=Inches(4.7))
+    for i, (bv, lv) in enumerate([(f"{M['board']['top20_ebitda_share']:.0f}%", "of EBITDA from the best 20% of towers"), (bn(L["unexplained_value"]), "of diesel to recover"), (f"{Hy['positive_npv']:,}", "sites where solar pays back"), (f"{M['board']['dso_network']:.0f} days", "to collect cash, on average")]):
+        box(s, 8.1, .9 + i * 1.0, 4.7, .85, fill=rgb("#3B1675"))
+        text(s, 8.35, .98 + i * 1.0, 1.9, .7, bv, 22, True, WHITE, anchor=MSO_ANCHOR.MIDDLE, font=HF)
+        text(s, 10.3, .98 + i * 1.0, 2.4, .7, lv, 11, False, rgb("#E9D5FF"), anchor=MSO_ANCHOR.MIDDLE)
     text(s, 8.1, 5.0, 4.7, .5, "Olumuyiwa Ayomide Olorunfemi", 18, True, rgb("#FBCFE8"), PP_ALIGN.CENTER, font=HF)
     text(s, 8.1, 5.5, 4.7, .6, "Novacrest Towers Nigeria is fictional; site data is synthetic. Boundaries: geoBoundaries / GRID3, CC BY 4.0.", 10, False, rgb("#B9A6DD"), PP_ALIGN.CENTER)
 

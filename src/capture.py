@@ -6,7 +6,7 @@ from playwright.async_api import async_playwright
 from src import config as C
 PAGES = [("exec", "01_command_centre"), ("league", "02_site_league"), ("energy", "03_energy_diesel"), ("fuel", "04_fuel_integrity"), ("sla", "05_uptime_sla"),
          ("outages", "06_outages_security"), ("tenancy", "07_tenancy_revenue"), ("board", "08_board_cash"), ("solar", "09_solar_roi"), ("predict", "10_predictive_risk")]
-FIX = ".rail{height:auto!important;position:static!important;align-self:start}"
+FIX = ".side{height:auto!important;position:static!important;align-self:start}"
 TW, TH = 2160, 2700
 async def main():
     o4, oli = C.OUT / "dashboard_4k", C.OUT / "linkedin_pngs"; o4.mkdir(exist_ok=True); oli.mkdir(exist_ok=True)

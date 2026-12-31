@@ -41,7 +41,7 @@ Built by **Olumuyiwa Ayomide Olorunfemi**.
 
 ## Dashboard pages
 
-Command centre · Site league · Energy & diesel · Fuel integrity · Uptime & SLA · Outages & security · Tenancy & revenue · Board & cash · Solar ROI · Predictive & risk. Every chart carries data labels, and every page has a Nigeria state map of its key measure, a zone and period filter, and annotated trends (lease reset, strikes, the May 2026 diesel spike). The dashboard is hand-built HTML and SVG, not Power BI; the Power BI project is a separate deliverable on the same data.
+Command centre · Site league · Energy & diesel · Fuel integrity · Uptime & SLA · Outages & security · Tenancy & revenue · Board & cash · Solar ROI · Predictive & risk. Every chart carries data labels; maps of Nigeria's 36 states and the FCT appear where location drives the decision (margin hotspots, security), and other state views are ranked bar charts. Each page has zone and period filters and annotated trends (lease reset, strikes, the May 2026 diesel spike). The dashboard is hand-built HTML and SVG, not Power BI; the Power BI project is a separate deliverable on the same data.
 
 ## Run it
 

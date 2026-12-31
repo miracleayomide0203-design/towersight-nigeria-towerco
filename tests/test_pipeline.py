@@ -85,8 +85,8 @@ def test_dashboard_rules():
     h = (C.WEB / "index.html").read_text()
     assert "claude.ai" not in h and "Copy page data" not in h
     assert C.AUTHOR in h and "synthetic" in h.lower() and "geoBoundaries" in h
-    assert re.search(r"@media\(max-width:900px\)\{\.rail", h), "mobile rule must sit in the rail style block"
-    assert h.count("nmap($(") == 10, "a Nigeria map on every page"
+    assert re.search(r"@media\(max-width:900px\)\{\.app\{--sw:0px\}\.side", h), "mobile rule must sit in the sidebar style block"
+    assert h.count("nmap($(") == 2, "maps only where geography drives the decision"
 
 
 def test_board_league_and_cash():
