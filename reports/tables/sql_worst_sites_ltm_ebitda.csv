@@ -1,0 +1,26 @@
+site_id,state,power_config,revenue_m,ebitda_m,availability
+NVC-00263,Imo,DG only (off-grid),0.0,-47.0,99.539
+NVC-02322,Lagos,DG only (off-grid),0.0,-43.9,99.501
+NVC-00506,Delta,DG only (off-grid),0.0,-43.2,99.773
+NVC-03493,Plateau,DG only (off-grid),0.0,-40.8,99.894
+NVC-01518,Edo,Grid + DG + battery,0.0,-38.0,99.046
+NVC-03533,Benue,DG only (off-grid),0.0,-37.6,99.822
+NVC-02369,Niger,Grid + DG,0.0,-36.7,99.186
+NVC-03229,Rivers,Grid + DG,0.0,-36.6,99.58
+NVC-03024,Taraba,Grid + DG,0.0,-34.3,100.0
+NVC-00824,Kaduna,DG only (off-grid),7.8,-33.4,99.176
+NVC-02345,Gombe,Grid + DG,0.0,-32.9,100.0
+NVC-03842,Rivers,Grid + DG + battery,0.0,-32.1,99.592
+NVC-02530,Ogun,Grid + DG + battery,0.0,-31.7,99.661
+NVC-03381,Akwa Ibom,Grid + DG + battery,0.0,-29.0,100.0
+NVC-03256,FCT,Grid + DG,0.0,-28.7,99.726
+NVC-04771,Imo,Grid + DG,0.0,-28.5,100.0
+NVC-04905,Kwara,Grid + DG,0.0,-27.3,100.0
+NVC-04021,FCT,Grid + DG,0.0,-26.8,100.0
+NVC-01513,Kebbi,DG only (off-grid),14.5,-23.0,99.773
+NVC-02143,Kano,Solar hybrid (off-grid),0.0,-21.3,99.687
+NVC-04106,Cross River,Solar hybrid (off-grid),0.0,-21.2,99.836
+NVC-01070,Kwara,DG only (off-grid),0.0,-15.0,99.819
+NVC-02774,Niger,DG only (off-grid),0.0,-9.7,100.0
+NVC-03425,Borno,DG only (off-grid),50.7,-9.0,99.545
+NVC-00225,Anambra,DG only (off-grid),49.9,-8.0,99.956

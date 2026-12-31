@@ -1,0 +1,1879 @@
+zone,month,root_cause,incidents,hours
+North Central,2024-01,Access denial (community / landlord),13,446.23
+North Central,2024-01,Battery bank failure,12,53.25
+North Central,2024-01,Diesel stock-out,7,81.53
+North Central,2024-01,Equipment theft / vandalism,18,254.89
+North Central,2024-01,Fibre cut (tenant transmission),80,922.84
+North Central,2024-01,Generator failure,28,179.33
+North Central,2024-01,Planned maintenance,25,39.44
+North Central,2024-01,Rectifier / power-system fault,15,62.89
+North Central,2024-01,State agency site sealing (levies),1,32.69
+North Central,2024-02,Access denial (community / landlord),7,193.45999999999998
+North Central,2024-02,Battery bank failure,8,44.339999999999996
+North Central,2024-02,Diesel stock-out,14,155.93
+North Central,2024-02,Equipment theft / vandalism,14,335.49
+North Central,2024-02,Fibre cut (tenant transmission),69,762.91
+North Central,2024-02,Generator failure,38,323.76
+North Central,2024-02,Planned maintenance,18,28.27
+North Central,2024-02,Rectifier / power-system fault,19,93.76
+North Central,2024-03,Access denial (community / landlord),16,565.18
+North Central,2024-03,Battery bank failure,12,100.41
+North Central,2024-03,Diesel stock-out,13,143.57
+North Central,2024-03,Equipment theft / vandalism,17,311.67
+North Central,2024-03,Fibre cut (tenant transmission),71,933.04
+North Central,2024-03,Generator failure,41,294.57
+North Central,2024-03,Planned maintenance,23,40.35
+North Central,2024-03,Rectifier / power-system fault,28,152.54
+North Central,2024-03,State agency site sealing (levies),2,261.38
+North Central,2024-04,Access denial (community / landlord),14,468.37
+North Central,2024-04,Battery bank failure,6,42.94
+North Central,2024-04,Diesel stock-out,13,110.06
+North Central,2024-04,Equipment theft / vandalism,15,186.04
+North Central,2024-04,Fibre cut (tenant transmission),67,690.21
+North Central,2024-04,Generator failure,50,388.79
+North Central,2024-04,Planned maintenance,27,44.69
+North Central,2024-04,Rectifier / power-system fault,23,151.57999999999998
+North Central,2024-05,Access denial (community / landlord),11,301.94
+North Central,2024-05,Battery bank failure,7,63.629999999999995
+North Central,2024-05,Diesel stock-out,7,67.31
+North Central,2024-05,Equipment theft / vandalism,21,288.86
+North Central,2024-05,Fibre cut (tenant transmission),78,989.9200000000001
+North Central,2024-05,Generator failure,26,123.64
+North Central,2024-05,Planned maintenance,25,36.9
+North Central,2024-05,Rectifier / power-system fault,28,139.34
+North Central,2024-05,State agency site sealing (levies),1,39.33
+North Central,2024-06,Access denial (community / landlord),14,463.4
+North Central,2024-06,Battery bank failure,9,64.48
+North Central,2024-06,Diesel stock-out,6,77.28999999999999
+North Central,2024-06,Equipment theft / vandalism,21,468.48
+North Central,2024-06,Fibre cut (tenant transmission),71,872.55
+North Central,2024-06,Generator failure,45,246.31
+North Central,2024-06,Planned maintenance,27,43.93
+North Central,2024-06,Rectifier / power-system fault,14,78.41
+North Central,2024-06,State agency site sealing (levies),1,38.96
+North Central,2024-07,Access denial (community / landlord),13,567.16
+North Central,2024-07,Battery bank failure,7,54.31
+North Central,2024-07,Diesel stock-out,6,47.52
+North Central,2024-07,Equipment theft / vandalism,23,389.69
+North Central,2024-07,Fibre cut (tenant transmission),90,1077.15
+North Central,2024-07,Generator failure,33,184.18
+North Central,2024-07,Planned maintenance,21,31.17
+North Central,2024-07,Rectifier / power-system fault,22,140.81
+North Central,2024-08,Access denial (community / landlord),18,639.1899999999999
+North Central,2024-08,Battery bank failure,14,91.72
+North Central,2024-08,Diesel stock-out,11,111.88
+North Central,2024-08,Equipment theft / vandalism,11,279.99
+North Central,2024-08,Fibre cut (tenant transmission),77,762.69
+North Central,2024-08,Generator failure,43,240.28
+North Central,2024-08,Planned maintenance,35,54.15
+North Central,2024-08,Rectifier / power-system fault,19,94.4
+North Central,2024-08,State agency site sealing (levies),2,143.01999999999998
+North Central,2024-09,Access denial (community / landlord),9,179.65
+North Central,2024-09,Battery bank failure,17,128.91
+North Central,2024-09,Diesel stock-out,5,47.79
+North Central,2024-09,Equipment theft / vandalism,21,333.90999999999997
+North Central,2024-09,Fibre cut (tenant transmission),81,1089.21
+North Central,2024-09,Generator failure,41,261.59000000000003
+North Central,2024-09,Planned maintenance,28,48.980000000000004
+North Central,2024-09,Rectifier / power-system fault,9,46.55
+North Central,2024-09,State agency site sealing (levies),3,145.88
+North Central,2024-10,Access denial (community / landlord),10,361.37
+North Central,2024-10,Battery bank failure,7,76.28
+North Central,2024-10,Diesel stock-out,11,117.56
+North Central,2024-10,Equipment theft / vandalism,30,463.66
+North Central,2024-10,Fibre cut (tenant transmission),90,1062.7
+North Central,2024-10,Generator failure,31,172.55
+North Central,2024-10,Planned maintenance,19,32.15
+North Central,2024-10,Rectifier / power-system fault,25,120.92
+North Central,2024-10,State agency site sealing (levies),1,30.52
+North Central,2024-11,Access denial (community / landlord),18,514.96
+North Central,2024-11,Battery bank failure,13,113.73
+North Central,2024-11,Diesel stock-out,12,100.27
+North Central,2024-11,Equipment theft / vandalism,8,75.17
+North Central,2024-11,Fibre cut (tenant transmission),85,1045.34
+North Central,2024-11,Generator failure,35,185.14
+North Central,2024-11,Planned maintenance,26,41.43
+North Central,2024-11,Rectifier / power-system fault,18,93.62
+North Central,2024-12,Access denial (community / landlord),10,165.89
+North Central,2024-12,Battery bank failure,6,22.89
+North Central,2024-12,Diesel stock-out,10,110.71
+North Central,2024-12,Equipment theft / vandalism,16,365.23
+North Central,2024-12,Fibre cut (tenant transmission),76,794.35
+North Central,2024-12,Generator failure,41,244.03
+North Central,2024-12,Planned maintenance,34,60.7
+North Central,2024-12,Rectifier / power-system fault,18,119.69
+North Central,2024-12,State agency site sealing (levies),2,117.93
+North Central,2025-01,Access denial (community / landlord),12,393.05
+North Central,2025-01,Battery bank failure,12,91.64
+North Central,2025-01,Diesel stock-out,9,126.28
+North Central,2025-01,Equipment theft / vandalism,26,638.55
+North Central,2025-01,Fibre cut (tenant transmission),74,786.11
+North Central,2025-01,Generator failure,34,215.61
+North Central,2025-01,Planned maintenance,27,46.58
+North Central,2025-01,Rectifier / power-system fault,25,150.27
+North Central,2025-01,State agency site sealing (levies),1,90.58
+North Central,2025-02,Access denial (community / landlord),17,416.38
+North Central,2025-02,Battery bank failure,14,82.21000000000001
+North Central,2025-02,Diesel stock-out,8,75.81
+North Central,2025-02,Equipment theft / vandalism,17,267.85
+North Central,2025-02,Fibre cut (tenant transmission),76,933.91
+North Central,2025-02,Generator failure,37,245.47
+North Central,2025-02,Planned maintenance,29,46.66
+North Central,2025-02,Rectifier / power-system fault,20,113.07
+North Central,2025-02,State agency site sealing (levies),1,84.53
+North Central,2025-03,Access denial (community / landlord),13,269.37
+North Central,2025-03,Battery bank failure,11,64.15
+North Central,2025-03,Diesel stock-out,10,80.64
+North Central,2025-03,Equipment theft / vandalism,24,512.6
+North Central,2025-03,Fibre cut (tenant transmission),68,671.2
+North Central,2025-03,Generator failure,42,212.89
+North Central,2025-03,Planned maintenance,30,49.089999999999996
+North Central,2025-03,Rectifier / power-system fault,11,84.45
+North Central,2025-04,Access denial (community / landlord),18,546.1
+North Central,2025-04,Battery bank failure,6,47.78
+North Central,2025-04,Diesel stock-out,9,95.71
+North Central,2025-04,Equipment theft / vandalism,23,444.67
+North Central,2025-04,Fibre cut (tenant transmission),81,856.54
+North Central,2025-04,Generator failure,41,288.68
+North Central,2025-04,Planned maintenance,28,50.44
+North Central,2025-04,Rectifier / power-system fault,26,117.72
+North Central,2025-04,State agency site sealing (levies),1,72.61
+North Central,2025-05,Access denial (community / landlord),16,574.76
+North Central,2025-05,Battery bank failure,12,61.81
+North Central,2025-05,Diesel stock-out,12,120.95
+North Central,2025-05,Equipment theft / vandalism,19,362.92
+North Central,2025-05,Fibre cut (tenant transmission),74,860.33
+North Central,2025-05,Generator failure,32,168.95
+North Central,2025-05,Planned maintenance,19,26.75
+North Central,2025-05,Rectifier / power-system fault,23,120.28999999999999
+North Central,2025-06,Access denial (community / landlord),11,205.48000000000002
+North Central,2025-06,Battery bank failure,7,63.61
+North Central,2025-06,Diesel stock-out,7,60.88
+North Central,2025-06,Equipment theft / vandalism,18,289.71999999999997
+North Central,2025-06,Fibre cut (tenant transmission),81,984.56
+North Central,2025-06,Generator failure,23,129.68
+North Central,2025-06,Planned maintenance,23,39.56
+North Central,2025-06,Rectifier / power-system fault,17,110.0
+North Central,2025-07,Access denial (community / landlord),20,521.98
+North Central,2025-07,Battery bank failure,7,37.480000000000004
+North Central,2025-07,Diesel stock-out,5,64.14
+North Central,2025-07,Equipment theft / vandalism,27,359.01
+North Central,2025-07,Fibre cut (tenant transmission),83,923.88
+North Central,2025-07,Generator failure,25,104.89
+North Central,2025-07,Planned maintenance,16,24.36
+North Central,2025-07,Rectifier / power-system fault,14,74.24
+North Central,2025-07,State agency site sealing (levies),2,88.92
+North Central,2025-08,Access denial (community / landlord),16,545.13
+North Central,2025-08,Battery bank failure,11,62.3
+North Central,2025-08,Diesel stock-out,32,460.63
+North Central,2025-08,Equipment theft / vandalism,22,385.73
+North Central,2025-08,Fibre cut (tenant transmission),100,1090.69
+North Central,2025-08,Generator failure,32,208.7
+North Central,2025-08,Planned maintenance,23,36.03
+North Central,2025-08,Rectifier / power-system fault,21,149.85
+North Central,2025-09,Access denial (community / landlord),14,332.09
+North Central,2025-09,Battery bank failure,13,87.35
+North Central,2025-09,Diesel stock-out,5,54.26
+North Central,2025-09,Equipment theft / vandalism,23,340.99
+North Central,2025-09,Fibre cut (tenant transmission),70,764.9
+North Central,2025-09,Generator failure,31,199.55
+North Central,2025-09,Planned maintenance,22,43.769999999999996
+North Central,2025-09,Rectifier / power-system fault,29,135.23
+North Central,2025-09,State agency site sealing (levies),2,102.89000000000001
+North Central,2025-10,Access denial (community / landlord),15,466.39
+North Central,2025-10,Battery bank failure,12,58.45
+North Central,2025-10,Diesel stock-out,4,66.27000000000001
+North Central,2025-10,Equipment theft / vandalism,21,513.4
+North Central,2025-10,Fibre cut (tenant transmission),108,1225.56
+North Central,2025-10,Generator failure,36,211.57
+North Central,2025-10,Planned maintenance,19,28.87
+North Central,2025-10,Rectifier / power-system fault,22,123.14
+North Central,2025-10,State agency site sealing (levies),1,34.47
+North Central,2025-11,Access denial (community / landlord),20,880.44
+North Central,2025-11,Battery bank failure,9,50.42
+North Central,2025-11,Diesel stock-out,3,18.23
+North Central,2025-11,Equipment theft / vandalism,23,488.87
+North Central,2025-11,Fibre cut (tenant transmission),67,775.21
+North Central,2025-11,Generator failure,41,229.86
+North Central,2025-11,Planned maintenance,24,41.22
+North Central,2025-11,Rectifier / power-system fault,23,133.45
+North Central,2025-11,State agency site sealing (levies),1,16.07
+North Central,2025-12,Access denial (community / landlord),23,655.8
+North Central,2025-12,Battery bank failure,18,87.65
+North Central,2025-12,Diesel stock-out,10,103.79
+North Central,2025-12,Equipment theft / vandalism,26,453.9
+North Central,2025-12,Fibre cut (tenant transmission),86,937.47
+North Central,2025-12,Generator failure,33,184.28
+North Central,2025-12,Planned maintenance,21,37.089999999999996
+North Central,2025-12,Rectifier / power-system fault,28,152.14000000000001
+North Central,2025-12,State agency site sealing (levies),1,73.99
+North Central,2026-01,Access denial (community / landlord),18,479.44
+North Central,2026-01,Battery bank failure,6,53.440000000000005
+North Central,2026-01,Diesel stock-out,11,161.28
+North Central,2026-01,Equipment theft / vandalism,23,568.5
+North Central,2026-01,Fibre cut (tenant transmission),92,1259.3600000000001
+North Central,2026-01,Generator failure,37,251.91
+North Central,2026-01,Planned maintenance,26,42.35
+North Central,2026-01,Rectifier / power-system fault,23,177.98
+North Central,2026-01,State agency site sealing (levies),2,110.50999999999999
+North Central,2026-02,Access denial (community / landlord),18,575.57
+North Central,2026-02,Battery bank failure,15,110.68
+North Central,2026-02,Diesel stock-out,9,119.35
+North Central,2026-02,Equipment theft / vandalism,21,431.01
+North Central,2026-02,Fibre cut (tenant transmission),77,882.79
+North Central,2026-02,Generator failure,25,113.7
+North Central,2026-02,Planned maintenance,21,38.42
+North Central,2026-02,Rectifier / power-system fault,19,93.06
+North Central,2026-02,State agency site sealing (levies),1,17.16
+North Central,2026-03,Access denial (community / landlord),14,229.25
+North Central,2026-03,Battery bank failure,10,62.55
+North Central,2026-03,Diesel stock-out,12,189.11
+North Central,2026-03,Equipment theft / vandalism,19,415.53999999999996
+North Central,2026-03,Fibre cut (tenant transmission),91,1105.93
+North Central,2026-03,Generator failure,31,150.74
+North Central,2026-03,Planned maintenance,26,47.589999999999996
+North Central,2026-03,Rectifier / power-system fault,17,73.73
+North Central,2026-03,State agency site sealing (levies),2,92.52000000000001
+North Central,2026-04,Access denial (community / landlord),20,891.9499999999999
+North Central,2026-04,Battery bank failure,15,109.17999999999999
+North Central,2026-04,Diesel stock-out,14,159.4
+North Central,2026-04,Equipment theft / vandalism,24,345.89
+North Central,2026-04,Fibre cut (tenant transmission),85,899.57
+North Central,2026-04,Generator failure,26,139.97
+North Central,2026-04,Planned maintenance,21,37.3
+North Central,2026-04,Rectifier / power-system fault,11,63.06
+North Central,2026-05,Access denial (community / landlord),14,697.08
+North Central,2026-05,Battery bank failure,13,82.95
+North Central,2026-05,Diesel stock-out,7,120.39
+North Central,2026-05,Equipment theft / vandalism,18,391.65
+North Central,2026-05,Fibre cut (tenant transmission),79,940.46
+North Central,2026-05,Generator failure,25,154.75
+North Central,2026-05,Planned maintenance,24,44.24
+North Central,2026-05,Rectifier / power-system fault,13,53.28
+North Central,2026-06,Access denial (community / landlord),16,544.72
+North Central,2026-06,Battery bank failure,10,65.93
+North Central,2026-06,Diesel stock-out,7,68.16
+North Central,2026-06,Equipment theft / vandalism,18,489.54999999999995
+North Central,2026-06,Fibre cut (tenant transmission),77,837.35
+North Central,2026-06,Generator failure,34,186.31
+North Central,2026-06,Planned maintenance,27,47.11
+North Central,2026-06,Rectifier / power-system fault,21,124.69
+North Central,2026-06,State agency site sealing (levies),4,248.59
+North Central,2026-07,Access denial (community / landlord),17,515.65
+North Central,2026-07,Battery bank failure,15,111.28
+North Central,2026-07,Diesel stock-out,5,75.6
+North Central,2026-07,Equipment theft / vandalism,20,309.58
+North Central,2026-07,Fibre cut (tenant transmission),96,1020.65
+North Central,2026-07,Generator failure,25,139.46
+North Central,2026-07,Planned maintenance,33,45.79
+North Central,2026-07,Rectifier / power-system fault,18,94.11
+North Central,2026-07,State agency site sealing (levies),4,175.64
+North Central,2026-08,Access denial (community / landlord),20,586.76
+North Central,2026-08,Battery bank failure,13,91.9
+North Central,2026-08,Diesel stock-out,10,90.77
+North Central,2026-08,Equipment theft / vandalism,25,380.38
+North Central,2026-08,Fibre cut (tenant transmission),106,1131.54
+North Central,2026-08,Generator failure,32,161.25
+North Central,2026-08,Planned maintenance,32,47.0
+North Central,2026-08,Rectifier / power-system fault,21,113.8
+North Central,2026-08,State agency site sealing (levies),5,178.37
+North Central,2026-09,Access denial (community / landlord),19,675.3199999999999
+North Central,2026-09,Battery bank failure,9,52.31
+North Central,2026-09,Diesel stock-out,7,90.0
+North Central,2026-09,Equipment theft / vandalism,20,428.52
+North Central,2026-09,Fibre cut (tenant transmission),107,1383.17
+North Central,2026-09,Generator failure,30,170.78
+North Central,2026-09,Planned maintenance,32,46.82
+North Central,2026-09,Rectifier / power-system fault,22,129.62
+North Central,2026-09,State agency site sealing (levies),2,228.32
+North Central,2026-10,Access denial (community / landlord),25,792.63
+North Central,2026-10,Battery bank failure,6,34.11
+North Central,2026-10,Diesel stock-out,6,43.94
+North Central,2026-10,Equipment theft / vandalism,33,847.84
+North Central,2026-10,Fibre cut (tenant transmission),97,1176.82
+North Central,2026-10,Generator failure,35,194.77
+North Central,2026-10,Planned maintenance,30,48.12
+North Central,2026-10,Rectifier / power-system fault,12,64.98
+North Central,2026-10,State agency site sealing (levies),1,14.83
+North Central,2026-11,Access denial (community / landlord),16,366.61
+North Central,2026-11,Battery bank failure,7,49.18
+North Central,2026-11,Diesel stock-out,6,64.4
+North Central,2026-11,Equipment theft / vandalism,36,614.97
+North Central,2026-11,Fibre cut (tenant transmission),89,1032.56
+North Central,2026-11,Generator failure,36,236.83
+North Central,2026-11,Planned maintenance,27,47.81
+North Central,2026-11,Rectifier / power-system fault,21,122.32
+North Central,2026-11,State agency site sealing (levies),1,53.22
+North Central,2026-12,Access denial (community / landlord),16,362.89
+North Central,2026-12,Battery bank failure,16,102.88
+North Central,2026-12,Diesel stock-out,4,15.47
+North Central,2026-12,Equipment theft / vandalism,18,389.71
+North Central,2026-12,Fibre cut (tenant transmission),84,909.87
+North Central,2026-12,Generator failure,31,198.82
+North Central,2026-12,Planned maintenance,23,36.14
+North Central,2026-12,Rectifier / power-system fault,22,113.87
+North East,2024-01,Access denial (community / landlord),10,361.48
+North East,2024-01,Battery bank failure,5,44.33
+North East,2024-01,Diesel stock-out,8,121.09
+North East,2024-01,Equipment theft / vandalism,4,42.9
+North East,2024-01,Fibre cut (tenant transmission),38,439.96
+North East,2024-01,Generator failure,9,55.37
+North East,2024-01,Planned maintenance,12,18.41
+North East,2024-01,Rectifier / power-system fault,11,44.97
+North East,2024-01,State agency site sealing (levies),1,78.03
+North East,2024-02,Access denial (community / landlord),7,280.06
+North East,2024-02,Battery bank failure,4,35.2
+North East,2024-02,Diesel stock-out,9,117.1
+North East,2024-02,Equipment theft / vandalism,7,146.28
+North East,2024-02,Fibre cut (tenant transmission),42,540.87
+North East,2024-02,Generator failure,23,167.02
+North East,2024-02,Planned maintenance,12,15.65
+North East,2024-02,Rectifier / power-system fault,6,36.89
+North East,2024-02,State agency site sealing (levies),2,119.32
+North East,2024-03,Access denial (community / landlord),13,259.75
+North East,2024-03,Battery bank failure,9,69.06
+North East,2024-03,Diesel stock-out,19,213.8
+North East,2024-03,Equipment theft / vandalism,18,282.9
+North East,2024-03,Fibre cut (tenant transmission),45,490.36
+North East,2024-03,Generator failure,36,286.35
+North East,2024-03,Planned maintenance,8,13.4
+North East,2024-03,Rectifier / power-system fault,8,35.54
+North East,2024-04,Access denial (community / landlord),18,570.6
+North East,2024-04,Battery bank failure,4,24.36
+North East,2024-04,Diesel stock-out,13,197.29
+North East,2024-04,Equipment theft / vandalism,20,424.13
+North East,2024-04,Fibre cut (tenant transmission),40,441.14
+North East,2024-04,Generator failure,34,207.94
+North East,2024-04,Planned maintenance,12,25.99
+North East,2024-04,Rectifier / power-system fault,8,36.5
+North East,2024-05,Access denial (community / landlord),13,314.69
+North East,2024-05,Battery bank failure,8,71.55
+North East,2024-05,Diesel stock-out,10,129.88
+North East,2024-05,Equipment theft / vandalism,15,372.96
+North East,2024-05,Fibre cut (tenant transmission),32,372.2
+North East,2024-05,Generator failure,22,161.6
+North East,2024-05,Planned maintenance,15,33.39
+North East,2024-05,Rectifier / power-system fault,16,75.03
+North East,2024-05,State agency site sealing (levies),2,129.60999999999999
+North East,2024-06,Access denial (community / landlord),7,146.89
+North East,2024-06,Battery bank failure,4,34.58
+North East,2024-06,Diesel stock-out,9,108.28
+North East,2024-06,Equipment theft / vandalism,14,278.49
+North East,2024-06,Fibre cut (tenant transmission),32,423.65999999999997
+North East,2024-06,Generator failure,32,175.35
+North East,2024-06,Planned maintenance,18,33.93
+North East,2024-06,Rectifier / power-system fault,15,105.84
+North East,2024-06,State agency site sealing (levies),1,16.13
+North East,2024-07,Access denial (community / landlord),5,126.19999999999999
+North East,2024-07,Battery bank failure,12,92.77
+North East,2024-07,Diesel stock-out,11,147.07
+North East,2024-07,Equipment theft / vandalism,11,438.22
+North East,2024-07,Fibre cut (tenant transmission),29,277.14
+North East,2024-07,Generator failure,31,184.05
+North East,2024-07,Planned maintenance,10,15.16
+North East,2024-07,Rectifier / power-system fault,11,50.52
+North East,2024-07,State agency site sealing (levies),3,200.95
+North East,2024-08,Access denial (community / landlord),7,108.31
+North East,2024-08,Battery bank failure,5,23.12
+North East,2024-08,Diesel stock-out,6,43.730000000000004
+North East,2024-08,Equipment theft / vandalism,16,246.25
+North East,2024-08,Fibre cut (tenant transmission),34,340.61
+North East,2024-08,Generator failure,21,127.44
+North East,2024-08,Planned maintenance,14,23.27
+North East,2024-08,Rectifier / power-system fault,12,89.34
+North East,2024-09,Access denial (community / landlord),12,351.57
+North East,2024-09,Battery bank failure,4,29.31
+North East,2024-09,Diesel stock-out,11,156.93
+North East,2024-09,Equipment theft / vandalism,16,329.02
+North East,2024-09,Fibre cut (tenant transmission),34,432.17
+North East,2024-09,Generator failure,34,227.61
+North East,2024-09,Planned maintenance,13,20.87
+North East,2024-09,Rectifier / power-system fault,12,41.68
+North East,2024-10,Access denial (community / landlord),12,293.73
+North East,2024-10,Battery bank failure,4,35.370000000000005
+North East,2024-10,Diesel stock-out,13,181.71
+North East,2024-10,Equipment theft / vandalism,11,200.5
+North East,2024-10,Fibre cut (tenant transmission),45,455.89
+North East,2024-10,Generator failure,15,93.18
+North East,2024-10,Planned maintenance,13,22.82
+North East,2024-10,Rectifier / power-system fault,15,59.92
+North East,2024-11,Access denial (community / landlord),6,251.10999999999999
+North East,2024-11,Battery bank failure,1,3.96
+North East,2024-11,Diesel stock-out,13,151.93
+North East,2024-11,Equipment theft / vandalism,18,472.96
+North East,2024-11,Fibre cut (tenant transmission),42,474.79
+North East,2024-11,Generator failure,33,291.76
+North East,2024-11,Planned maintenance,13,19.990000000000002
+North East,2024-11,Rectifier / power-system fault,9,48.6
+North East,2024-11,State agency site sealing (levies),1,59.64
+North East,2024-12,Access denial (community / landlord),16,526.05
+North East,2024-12,Battery bank failure,6,46.82
+North East,2024-12,Diesel stock-out,17,188.13
+North East,2024-12,Equipment theft / vandalism,14,484.62
+North East,2024-12,Fibre cut (tenant transmission),50,567.9300000000001
+North East,2024-12,Generator failure,26,140.36
+North East,2024-12,Planned maintenance,5,6.4
+North East,2024-12,Rectifier / power-system fault,15,81.61
+North East,2024-12,State agency site sealing (levies),1,68.22
+North East,2025-01,Access denial (community / landlord),11,282.14
+North East,2025-01,Battery bank failure,6,32.31
+North East,2025-01,Diesel stock-out,17,215.01999999999998
+North East,2025-01,Equipment theft / vandalism,11,168.94
+North East,2025-01,Fibre cut (tenant transmission),39,472.09000000000003
+North East,2025-01,Generator failure,22,140.35
+North East,2025-01,Planned maintenance,15,22.63
+North East,2025-01,Rectifier / power-system fault,15,70.94
+North East,2025-01,State agency site sealing (levies),1,47.5
+North East,2025-02,Access denial (community / landlord),9,227.04999999999998
+North East,2025-02,Battery bank failure,4,21.35
+North East,2025-02,Diesel stock-out,20,275.01
+North East,2025-02,Equipment theft / vandalism,11,174.08
+North East,2025-02,Fibre cut (tenant transmission),36,412.52
+North East,2025-02,Generator failure,23,118.65
+North East,2025-02,Planned maintenance,13,19.5
+North East,2025-02,Rectifier / power-system fault,16,115.31
+North East,2025-03,Access denial (community / landlord),6,137.32
+North East,2025-03,Battery bank failure,7,27.28
+North East,2025-03,Diesel stock-out,29,408.11
+North East,2025-03,Equipment theft / vandalism,20,375.44
+North East,2025-03,Fibre cut (tenant transmission),46,489.23
+North East,2025-03,Generator failure,29,215.08
+North East,2025-03,Planned maintenance,10,17.02
+North East,2025-03,Rectifier / power-system fault,8,52.300000000000004
+North East,2025-04,Access denial (community / landlord),8,213.18
+North East,2025-04,Battery bank failure,9,74.23
+North East,2025-04,Diesel stock-out,17,221.95
+North East,2025-04,Equipment theft / vandalism,11,269.63
+North East,2025-04,Fibre cut (tenant transmission),47,489.96999999999997
+North East,2025-04,Generator failure,14,94.76
+North East,2025-04,Planned maintenance,14,21.91
+North East,2025-04,Rectifier / power-system fault,13,83.26
+North East,2025-04,State agency site sealing (levies),1,116.19
+North East,2025-05,Access denial (community / landlord),14,371.88
+North East,2025-05,Battery bank failure,6,52.16
+North East,2025-05,Diesel stock-out,19,257.66
+North East,2025-05,Equipment theft / vandalism,12,254.45999999999998
+North East,2025-05,Fibre cut (tenant transmission),45,562.15
+North East,2025-05,Generator failure,31,204.03
+North East,2025-05,Planned maintenance,13,21.009999999999998
+North East,2025-05,Rectifier / power-system fault,9,44.339999999999996
+North East,2025-06,Access denial (community / landlord),11,382.74
+North East,2025-06,Battery bank failure,4,29.78
+North East,2025-06,Diesel stock-out,12,197.64
+North East,2025-06,Equipment theft / vandalism,17,329.95
+North East,2025-06,Fibre cut (tenant transmission),39,461.41
+North East,2025-06,Generator failure,22,121.22
+North East,2025-06,Planned maintenance,13,20.19
+North East,2025-06,Rectifier / power-system fault,8,50.29
+North East,2025-07,Access denial (community / landlord),10,268.11
+North East,2025-07,Battery bank failure,3,22.23
+North East,2025-07,Diesel stock-out,11,146.52
+North East,2025-07,Equipment theft / vandalism,9,147.10999999999999
+North East,2025-07,Fibre cut (tenant transmission),41,372.32
+North East,2025-07,Generator failure,27,244.6
+North East,2025-07,Planned maintenance,10,16.97
+North East,2025-07,Rectifier / power-system fault,14,76.82000000000001
+North East,2025-07,State agency site sealing (levies),1,43.08
+North East,2025-08,Access denial (community / landlord),14,436.07
+North East,2025-08,Battery bank failure,5,68.42
+North East,2025-08,Diesel stock-out,39,498.64
+North East,2025-08,Equipment theft / vandalism,16,293.2
+North East,2025-08,Fibre cut (tenant transmission),43,454.02
+North East,2025-08,Generator failure,31,189.48
+North East,2025-08,Planned maintenance,13,24.05
+North East,2025-08,Rectifier / power-system fault,12,56.31
+North East,2025-09,Access denial (community / landlord),4,88.05
+North East,2025-09,Battery bank failure,3,25.21
+North East,2025-09,Diesel stock-out,3,39.05
+North East,2025-09,Equipment theft / vandalism,17,311.85
+North East,2025-09,Fibre cut (tenant transmission),39,473.28
+North East,2025-09,Generator failure,28,182.71
+North East,2025-09,Planned maintenance,9,14.66
+North East,2025-09,Rectifier / power-system fault,10,79.84
+North East,2025-10,Access denial (community / landlord),15,505.55
+North East,2025-10,Battery bank failure,6,51.83
+North East,2025-10,Diesel stock-out,14,107.16
+North East,2025-10,Equipment theft / vandalism,17,338.40999999999997
+North East,2025-10,Fibre cut (tenant transmission),39,535.2
+North East,2025-10,Generator failure,14,74.98
+North East,2025-10,Planned maintenance,24,38.64
+North East,2025-10,Rectifier / power-system fault,11,69.01
+North East,2025-10,State agency site sealing (levies),2,91.78
+North East,2025-11,Access denial (community / landlord),19,357.4
+North East,2025-11,Battery bank failure,7,38.3
+North East,2025-11,Diesel stock-out,17,195.76
+North East,2025-11,Equipment theft / vandalism,23,412.52
+North East,2025-11,Fibre cut (tenant transmission),50,535.41
+North East,2025-11,Generator failure,23,183.48
+North East,2025-11,Planned maintenance,13,19.94
+North East,2025-11,Rectifier / power-system fault,12,59.91
+North East,2025-11,State agency site sealing (levies),2,90.39
+North East,2025-12,Access denial (community / landlord),12,329.11
+North East,2025-12,Battery bank failure,9,74.95
+North East,2025-12,Diesel stock-out,18,196.74
+North East,2025-12,Equipment theft / vandalism,20,304.21
+North East,2025-12,Fibre cut (tenant transmission),49,571.68
+North East,2025-12,Generator failure,34,231.66
+North East,2025-12,Planned maintenance,16,28.19
+North East,2025-12,Rectifier / power-system fault,17,89.39
+North East,2026-01,Access denial (community / landlord),14,391.60999999999996
+North East,2026-01,Battery bank failure,8,50.82
+North East,2026-01,Diesel stock-out,11,133.15
+North East,2026-01,Equipment theft / vandalism,17,248.11
+North East,2026-01,Fibre cut (tenant transmission),48,540.17
+North East,2026-01,Generator failure,27,195.76000000000002
+North East,2026-01,Planned maintenance,13,22.29
+North East,2026-01,Rectifier / power-system fault,9,41.64
+North East,2026-02,Access denial (community / landlord),15,447.05
+North East,2026-02,Battery bank failure,7,42.3
+North East,2026-02,Diesel stock-out,11,152.92
+North East,2026-02,Equipment theft / vandalism,17,290.76
+North East,2026-02,Fibre cut (tenant transmission),47,561.62
+North East,2026-02,Generator failure,21,114.42
+North East,2026-02,Planned maintenance,14,28.46
+North East,2026-02,Rectifier / power-system fault,10,57.25
+North East,2026-02,State agency site sealing (levies),1,16.47
+North East,2026-03,Access denial (community / landlord),15,532.62
+North East,2026-03,Battery bank failure,10,91.7
+North East,2026-03,Diesel stock-out,21,257.74
+North East,2026-03,Equipment theft / vandalism,19,379.07
+North East,2026-03,Fibre cut (tenant transmission),46,494.82
+North East,2026-03,Generator failure,30,216.05
+North East,2026-03,Planned maintenance,11,18.92
+North East,2026-03,Rectifier / power-system fault,10,71.5
+North East,2026-04,Access denial (community / landlord),19,829.86
+North East,2026-04,Battery bank failure,3,24.8
+North East,2026-04,Diesel stock-out,9,76.92
+North East,2026-04,Equipment theft / vandalism,13,176.82
+North East,2026-04,Fibre cut (tenant transmission),43,521.48
+North East,2026-04,Generator failure,22,128.66
+North East,2026-04,Planned maintenance,14,19.03
+North East,2026-04,Rectifier / power-system fault,16,104.48
+North East,2026-05,Access denial (community / landlord),16,349.6
+North East,2026-05,Battery bank failure,5,33.29
+North East,2026-05,Diesel stock-out,12,169.51
+North East,2026-05,Equipment theft / vandalism,17,361.54
+North East,2026-05,Fibre cut (tenant transmission),47,511.9
+North East,2026-05,Generator failure,27,135.37
+North East,2026-05,Planned maintenance,15,29.009999999999998
+North East,2026-05,Rectifier / power-system fault,13,75.12
+North East,2026-05,State agency site sealing (levies),1,28.7
+North East,2026-06,Access denial (community / landlord),18,443.47
+North East,2026-06,Battery bank failure,5,39.379999999999995
+North East,2026-06,Diesel stock-out,14,142.47
+North East,2026-06,Equipment theft / vandalism,18,260.6
+North East,2026-06,Fibre cut (tenant transmission),46,552.32
+North East,2026-06,Generator failure,25,138.41
+North East,2026-06,Planned maintenance,14,22.49
+North East,2026-06,Rectifier / power-system fault,8,45.97
+North East,2026-06,State agency site sealing (levies),1,19.16
+North East,2026-07,Access denial (community / landlord),12,346.48
+North East,2026-07,Battery bank failure,8,71.73
+North East,2026-07,Diesel stock-out,22,298.32
+North East,2026-07,Equipment theft / vandalism,7,90.4
+North East,2026-07,Fibre cut (tenant transmission),52,677.37
+North East,2026-07,Generator failure,22,134.46
+North East,2026-07,Planned maintenance,22,29.61
+North East,2026-07,Rectifier / power-system fault,15,68.84
+North East,2026-07,State agency site sealing (levies),2,266.82
+North East,2026-08,Access denial (community / landlord),7,234.12
+North East,2026-08,Battery bank failure,4,37.24
+North East,2026-08,Diesel stock-out,15,193.2
+North East,2026-08,Equipment theft / vandalism,15,263.57
+North East,2026-08,Fibre cut (tenant transmission),55,576.52
+North East,2026-08,Generator failure,22,143.68
+North East,2026-08,Planned maintenance,15,23.86
+North East,2026-08,Rectifier / power-system fault,10,60.4
+North East,2026-08,State agency site sealing (levies),2,123.19
+North East,2026-09,Access denial (community / landlord),11,615.62
+North East,2026-09,Battery bank failure,6,36.75
+North East,2026-09,Diesel stock-out,10,130.77
+North East,2026-09,Equipment theft / vandalism,23,358.66
+North East,2026-09,Fibre cut (tenant transmission),58,754.82
+North East,2026-09,Generator failure,17,109.8
+North East,2026-09,Planned maintenance,15,23.7
+North East,2026-09,Rectifier / power-system fault,15,76.46000000000001
+North East,2026-10,Access denial (community / landlord),15,540.18
+North East,2026-10,Battery bank failure,7,64.51
+North East,2026-10,Diesel stock-out,8,93.1
+North East,2026-10,Equipment theft / vandalism,15,356.13
+North East,2026-10,Fibre cut (tenant transmission),47,470.21
+North East,2026-10,Generator failure,22,110.62
+North East,2026-10,Planned maintenance,11,14.94
+North East,2026-10,Rectifier / power-system fault,12,72.02
+North East,2026-10,State agency site sealing (levies),2,115.8
+North East,2026-11,Access denial (community / landlord),11,146.32
+North East,2026-11,Battery bank failure,7,42.1
+North East,2026-11,Diesel stock-out,19,191.67000000000002
+North East,2026-11,Equipment theft / vandalism,18,441.29
+North East,2026-11,Fibre cut (tenant transmission),45,747.14
+North East,2026-11,Generator failure,19,89.67
+North East,2026-11,Planned maintenance,17,27.400000000000002
+North East,2026-11,Rectifier / power-system fault,10,59.41
+North East,2026-11,State agency site sealing (levies),1,45.14
+North East,2026-12,Access denial (community / landlord),14,239.39000000000001
+North East,2026-12,Battery bank failure,6,51.38
+North East,2026-12,Diesel stock-out,9,125.36
+North East,2026-12,Equipment theft / vandalism,10,120.19
+North East,2026-12,Fibre cut (tenant transmission),55,721.3199999999999
+North East,2026-12,Generator failure,22,118.99
+North East,2026-12,Planned maintenance,8,14.46
+North East,2026-12,Rectifier / power-system fault,13,73.2
+North East,2026-12,State agency site sealing (levies),1,25.34
+North West,2024-01,Access denial (community / landlord),16,328.44
+North West,2024-01,Battery bank failure,15,95.9
+North West,2024-01,Diesel stock-out,11,154.07
+North West,2024-01,Equipment theft / vandalism,22,409.8
+North West,2024-01,Fibre cut (tenant transmission),89,1159.81
+North West,2024-01,Generator failure,36,254.58
+North West,2024-01,Planned maintenance,26,44.23
+North West,2024-01,Rectifier / power-system fault,17,85.35
+North West,2024-01,State agency site sealing (levies),2,256.49
+North West,2024-02,Access denial (community / landlord),22,547.32
+North West,2024-02,Battery bank failure,15,141.79999999999998
+North West,2024-02,Diesel stock-out,5,60.94
+North West,2024-02,Equipment theft / vandalism,17,446.65999999999997
+North West,2024-02,Fibre cut (tenant transmission),81,987.51
+North West,2024-02,Generator failure,44,267.86
+North West,2024-02,Planned maintenance,34,50.44
+North West,2024-02,Rectifier / power-system fault,25,139.9
+North West,2024-02,State agency site sealing (levies),2,198.82
+North West,2024-03,Access denial (community / landlord),19,714.11
+North West,2024-03,Battery bank failure,13,111.78999999999999
+North West,2024-03,Diesel stock-out,18,204.15
+North West,2024-03,Equipment theft / vandalism,25,389.55
+North West,2024-03,Fibre cut (tenant transmission),75,842.6
+North West,2024-03,Generator failure,52,313.86
+North West,2024-03,Planned maintenance,33,53.59
+North West,2024-03,Rectifier / power-system fault,17,93.79
+North West,2024-03,State agency site sealing (levies),1,44.19
+North West,2024-04,Access denial (community / landlord),11,314.39
+North West,2024-04,Battery bank failure,16,104.71
+North West,2024-04,Diesel stock-out,15,109.37
+North West,2024-04,Equipment theft / vandalism,19,304.91999999999996
+North West,2024-04,Fibre cut (tenant transmission),78,869.9
+North West,2024-04,Generator failure,42,296.38
+North West,2024-04,Planned maintenance,32,48.58
+North West,2024-04,Rectifier / power-system fault,18,92.76
+North West,2024-05,Access denial (community / landlord),16,700.34
+North West,2024-05,Battery bank failure,12,109.69
+North West,2024-05,Diesel stock-out,10,77.69
+North West,2024-05,Equipment theft / vandalism,25,405.1
+North West,2024-05,Fibre cut (tenant transmission),80,922.61
+North West,2024-05,Generator failure,60,395.03
+North West,2024-05,Planned maintenance,28,40.69
+North West,2024-05,Rectifier / power-system fault,23,123.06
+North West,2024-05,State agency site sealing (levies),1,91.22
+North West,2024-06,Access denial (community / landlord),12,308.5
+North West,2024-06,Battery bank failure,16,143.21
+North West,2024-06,Diesel stock-out,7,62.10999999999999
+North West,2024-06,Equipment theft / vandalism,23,415.92
+North West,2024-06,Fibre cut (tenant transmission),89,1075.32
+North West,2024-06,Generator failure,51,318.71
+North West,2024-06,Planned maintenance,32,47.910000000000004
+North West,2024-06,Rectifier / power-system fault,19,103.53
+North West,2024-07,Access denial (community / landlord),16,408.15
+North West,2024-07,Battery bank failure,10,56.64
+North West,2024-07,Diesel stock-out,13,143.52
+North West,2024-07,Equipment theft / vandalism,23,430.92
+North West,2024-07,Fibre cut (tenant transmission),92,1126.53
+North West,2024-07,Generator failure,52,327.05
+North West,2024-07,Planned maintenance,22,36.7
+North West,2024-07,Rectifier / power-system fault,18,95.53
+North West,2024-07,State agency site sealing (levies),1,74.26
+North West,2024-08,Access denial (community / landlord),15,379.58
+North West,2024-08,Battery bank failure,15,105.2
+North West,2024-08,Diesel stock-out,8,96.95
+North West,2024-08,Equipment theft / vandalism,18,475.14
+North West,2024-08,Fibre cut (tenant transmission),96,1168.83
+North West,2024-08,Generator failure,62,343.11
+North West,2024-08,Planned maintenance,21,31.18
+North West,2024-08,Rectifier / power-system fault,22,107.05
+North West,2024-08,State agency site sealing (levies),1,37.73
+North West,2024-09,Access denial (community / landlord),19,546.8100000000001
+North West,2024-09,Battery bank failure,10,99.25
+North West,2024-09,Diesel stock-out,2,3.49
+North West,2024-09,Equipment theft / vandalism,32,603.66
+North West,2024-09,Fibre cut (tenant transmission),90,949.44
+North West,2024-09,Generator failure,36,245.66
+North West,2024-09,Planned maintenance,24,39.19
+North West,2024-09,Rectifier / power-system fault,20,108.1
+North West,2024-09,State agency site sealing (levies),2,59.12
+North West,2024-10,Access denial (community / landlord),18,375.13
+North West,2024-10,Battery bank failure,10,95.47
+North West,2024-10,Diesel stock-out,11,111.3
+North West,2024-10,Equipment theft / vandalism,33,648.93
+North West,2024-10,Fibre cut (tenant transmission),93,1154.89
+North West,2024-10,Generator failure,51,327.86
+North West,2024-10,Planned maintenance,17,26.27
+North West,2024-10,Rectifier / power-system fault,23,98.65
+North West,2024-10,State agency site sealing (levies),3,335.24
+North West,2024-11,Access denial (community / landlord),16,530.05
+North West,2024-11,Battery bank failure,10,70.85
+North West,2024-11,Diesel stock-out,13,113.87
+North West,2024-11,Equipment theft / vandalism,22,457.87
+North West,2024-11,Fibre cut (tenant transmission),94,1238.46
+North West,2024-11,Generator failure,51,354.47
+North West,2024-11,Planned maintenance,29,43.79
+North West,2024-11,Rectifier / power-system fault,27,143.27
+North West,2024-11,State agency site sealing (levies),1,45.88
+North West,2024-12,Access denial (community / landlord),18,330.11
+North West,2024-12,Battery bank failure,6,57.02
+North West,2024-12,Diesel stock-out,10,147.56
+North West,2024-12,Equipment theft / vandalism,25,396.26
+North West,2024-12,Fibre cut (tenant transmission),85,950.46
+North West,2024-12,Generator failure,57,442.51
+North West,2024-12,Planned maintenance,28,50.16
+North West,2024-12,Rectifier / power-system fault,19,107.24
+North West,2024-12,State agency site sealing (levies),3,438.65
+North West,2025-01,Access denial (community / landlord),21,656.64
+North West,2025-01,Battery bank failure,13,86.84
+North West,2025-01,Diesel stock-out,21,259.41
+North West,2025-01,Equipment theft / vandalism,33,515.86
+North West,2025-01,Fibre cut (tenant transmission),91,1015.73
+North West,2025-01,Generator failure,39,281.46
+North West,2025-01,Planned maintenance,44,74.2
+North West,2025-01,Rectifier / power-system fault,22,125.67
+North West,2025-01,State agency site sealing (levies),2,174.84
+North West,2025-02,Access denial (community / landlord),21,641.6
+North West,2025-02,Battery bank failure,8,63.82
+North West,2025-02,Diesel stock-out,8,55.83
+North West,2025-02,Equipment theft / vandalism,27,606.16
+North West,2025-02,Fibre cut (tenant transmission),91,1132.75
+North West,2025-02,Generator failure,59,330.7
+North West,2025-02,Planned maintenance,30,49.38
+North West,2025-02,Rectifier / power-system fault,12,77.1
+North West,2025-02,State agency site sealing (levies),3,96.38
+North West,2025-03,Access denial (community / landlord),23,760.75
+North West,2025-03,Battery bank failure,17,140.15
+North West,2025-03,Diesel stock-out,20,230.3
+North West,2025-03,Equipment theft / vandalism,18,348.87
+North West,2025-03,Fibre cut (tenant transmission),95,1042.82
+North West,2025-03,Generator failure,50,315.87
+North West,2025-03,Planned maintenance,31,46.96
+North West,2025-03,Rectifier / power-system fault,24,141.06
+North West,2025-03,State agency site sealing (levies),2,111.23
+North West,2025-04,Access denial (community / landlord),20,524.23
+North West,2025-04,Battery bank failure,14,116.43
+North West,2025-04,Diesel stock-out,21,181.6
+North West,2025-04,Equipment theft / vandalism,27,515.53
+North West,2025-04,Fibre cut (tenant transmission),96,1207.93
+North West,2025-04,Generator failure,43,235.73
+North West,2025-04,Planned maintenance,27,45.71
+North West,2025-04,Rectifier / power-system fault,20,119.2
+North West,2025-05,Access denial (community / landlord),19,681.21
+North West,2025-05,Battery bank failure,14,109.95
+North West,2025-05,Diesel stock-out,12,128.87
+North West,2025-05,Equipment theft / vandalism,31,535.54
+North West,2025-05,Fibre cut (tenant transmission),105,1151.16
+North West,2025-05,Generator failure,51,251.82999999999998
+North West,2025-05,Planned maintenance,29,43.160000000000004
+North West,2025-05,Rectifier / power-system fault,20,99.9
+North West,2025-05,State agency site sealing (levies),3,123.06
+North West,2025-06,Access denial (community / landlord),19,477.83
+North West,2025-06,Battery bank failure,13,100.09
+North West,2025-06,Diesel stock-out,18,212.15
+North West,2025-06,Equipment theft / vandalism,19,356.77
+North West,2025-06,Fibre cut (tenant transmission),100,1143.2
+North West,2025-06,Generator failure,45,321.09
+North West,2025-06,Planned maintenance,29,48.3
+North West,2025-06,Rectifier / power-system fault,21,84.53
+North West,2025-06,State agency site sealing (levies),3,135.45999999999998
+North West,2025-07,Access denial (community / landlord),34,1369.28
+North West,2025-07,Battery bank failure,7,54.18
+North West,2025-07,Diesel stock-out,8,55.12
+North West,2025-07,Equipment theft / vandalism,28,379.24
+North West,2025-07,Fibre cut (tenant transmission),87,973.0
+North West,2025-07,Generator failure,55,342.46
+North West,2025-07,Planned maintenance,28,44.31
+North West,2025-07,Rectifier / power-system fault,23,100.56
+North West,2025-07,State agency site sealing (levies),2,106.86
+North West,2025-08,Access denial (community / landlord),24,623.65
+North West,2025-08,Battery bank failure,16,112.3
+North West,2025-08,Diesel stock-out,51,692.29
+North West,2025-08,Equipment theft / vandalism,24,369.32
+North West,2025-08,Fibre cut (tenant transmission),92,1260.81
+North West,2025-08,Generator failure,40,211.59
+North West,2025-08,Planned maintenance,23,36.42
+North West,2025-08,Rectifier / power-system fault,16,109.03
+North West,2025-08,State agency site sealing (levies),2,139.71
+North West,2025-09,Access denial (community / landlord),22,568.53
+North West,2025-09,Battery bank failure,17,193.07999999999998
+North West,2025-09,Diesel stock-out,5,35.98
+North West,2025-09,Equipment theft / vandalism,33,611.72
+North West,2025-09,Fibre cut (tenant transmission),105,1256.15
+North West,2025-09,Generator failure,60,371.3
+North West,2025-09,Planned maintenance,16,25.310000000000002
+North West,2025-09,Rectifier / power-system fault,25,128.02
+North West,2025-09,State agency site sealing (levies),3,392.14
+North West,2025-10,Access denial (community / landlord),22,540.92
+North West,2025-10,Battery bank failure,15,105.53999999999999
+North West,2025-10,Diesel stock-out,16,160.31
+North West,2025-10,Equipment theft / vandalism,29,690.77
+North West,2025-10,Fibre cut (tenant transmission),103,1086.09
+North West,2025-10,Generator failure,44,282.06
+North West,2025-10,Planned maintenance,41,72.84
+North West,2025-10,Rectifier / power-system fault,32,148.91
+North West,2025-10,State agency site sealing (levies),3,123.08
+North West,2025-11,Access denial (community / landlord),19,654.65
+North West,2025-11,Battery bank failure,12,78.34
+North West,2025-11,Diesel stock-out,10,97.82000000000001
+North West,2025-11,Equipment theft / vandalism,25,526.14
+North West,2025-11,Fibre cut (tenant transmission),115,1380.16
+North West,2025-11,Generator failure,40,313.07
+North West,2025-11,Planned maintenance,28,48.09
+North West,2025-11,Rectifier / power-system fault,23,120.6
+North West,2025-11,State agency site sealing (levies),3,183.62
+North West,2025-12,Access denial (community / landlord),26,693.95
+North West,2025-12,Battery bank failure,15,95.16
+North West,2025-12,Diesel stock-out,18,212.64000000000001
+North West,2025-12,Equipment theft / vandalism,25,426.7
+North West,2025-12,Fibre cut (tenant transmission),101,1138.01
+North West,2025-12,Generator failure,39,245.9
+North West,2025-12,Planned maintenance,26,38.77
+North West,2025-12,Rectifier / power-system fault,19,86.27
+North West,2025-12,State agency site sealing (levies),1,95.1
+North West,2026-01,Access denial (community / landlord),30,858.85
+North West,2026-01,Battery bank failure,18,110.07000000000001
+North West,2026-01,Diesel stock-out,16,171.56
+North West,2026-01,Equipment theft / vandalism,33,734.16
+North West,2026-01,Fibre cut (tenant transmission),106,1311.23
+North West,2026-01,Generator failure,47,376.11
+North West,2026-01,Planned maintenance,27,39.15
+North West,2026-01,Rectifier / power-system fault,13,83.36
+North West,2026-01,State agency site sealing (levies),3,141.73000000000002
+North West,2026-02,Access denial (community / landlord),20,737.08
+North West,2026-02,Battery bank failure,14,81.74
+North West,2026-02,Diesel stock-out,21,184.11
+North West,2026-02,Equipment theft / vandalism,27,473.65
+North West,2026-02,Fibre cut (tenant transmission),81,995.3100000000001
+North West,2026-02,Generator failure,48,331.19
+North West,2026-02,Planned maintenance,25,39.96
+North West,2026-02,Rectifier / power-system fault,19,94.4
+North West,2026-02,State agency site sealing (levies),1,21.48
+North West,2026-03,Access denial (community / landlord),24,735.12
+North West,2026-03,Battery bank failure,13,97.24
+North West,2026-03,Diesel stock-out,29,322.32
+North West,2026-03,Equipment theft / vandalism,30,437.35
+North West,2026-03,Fibre cut (tenant transmission),117,1417.61
+North West,2026-03,Generator failure,47,297.29
+North West,2026-03,Planned maintenance,20,30.740000000000002
+North West,2026-03,Rectifier / power-system fault,30,167.08
+North West,2026-03,State agency site sealing (levies),3,178.4
+North West,2026-04,Access denial (community / landlord),24,846.97
+North West,2026-04,Battery bank failure,14,74.91
+North West,2026-04,Diesel stock-out,15,170.52
+North West,2026-04,Equipment theft / vandalism,25,472.11
+North West,2026-04,Fibre cut (tenant transmission),108,1243.5
+North West,2026-04,Generator failure,47,319.73
+North West,2026-04,Planned maintenance,34,51.16
+North West,2026-04,Rectifier / power-system fault,15,66.38
+North West,2026-05,Access denial (community / landlord),24,724.7
+North West,2026-05,Battery bank failure,13,99.89
+North West,2026-05,Diesel stock-out,12,172.6
+North West,2026-05,Equipment theft / vandalism,23,374.34000000000003
+North West,2026-05,Fibre cut (tenant transmission),97,1223.47
+North West,2026-05,Generator failure,54,304.32
+North West,2026-05,Planned maintenance,31,48.66
+North West,2026-05,Rectifier / power-system fault,16,98.03999999999999
+North West,2026-05,State agency site sealing (levies),2,88.27000000000001
+North West,2026-06,Access denial (community / landlord),26,1079.76
+North West,2026-06,Battery bank failure,11,48.89
+North West,2026-06,Diesel stock-out,17,188.99
+North West,2026-06,Equipment theft / vandalism,23,586.1
+North West,2026-06,Fibre cut (tenant transmission),104,1341.0
+North West,2026-06,Generator failure,28,127.64
+North West,2026-06,Planned maintenance,22,34.64
+North West,2026-06,Rectifier / power-system fault,21,135.02
+North West,2026-06,State agency site sealing (levies),3,72.93
+North West,2026-07,Access denial (community / landlord),26,814.79
+North West,2026-07,Battery bank failure,14,72.47
+North West,2026-07,Diesel stock-out,9,121.72
+North West,2026-07,Equipment theft / vandalism,26,561.58
+North West,2026-07,Fibre cut (tenant transmission),99,1095.74
+North West,2026-07,Generator failure,50,347.71999999999997
+North West,2026-07,Planned maintenance,21,36.14
+North West,2026-07,Rectifier / power-system fault,29,133.8
+North West,2026-07,State agency site sealing (levies),1,82.72
+North West,2026-08,Access denial (community / landlord),34,940.3
+North West,2026-08,Battery bank failure,7,31.84
+North West,2026-08,Diesel stock-out,4,45.78
+North West,2026-08,Equipment theft / vandalism,31,638.97
+North West,2026-08,Fibre cut (tenant transmission),107,1218.97
+North West,2026-08,Generator failure,48,321.86
+North West,2026-08,Planned maintenance,30,59.07
+North West,2026-08,Rectifier / power-system fault,16,99.06
+North West,2026-08,State agency site sealing (levies),5,209.23000000000002
+North West,2026-09,Access denial (community / landlord),22,681.08
+North West,2026-09,Battery bank failure,12,109.89
+North West,2026-09,Diesel stock-out,16,179.82
+North West,2026-09,Equipment theft / vandalism,28,712.23
+North West,2026-09,Fibre cut (tenant transmission),115,1414.27
+North West,2026-09,Generator failure,40,202.57
+North West,2026-09,Planned maintenance,27,45.11
+North West,2026-09,Rectifier / power-system fault,23,117.03
+North West,2026-10,Access denial (community / landlord),28,849.18
+North West,2026-10,Battery bank failure,12,91.93
+North West,2026-10,Diesel stock-out,8,119.36
+North West,2026-10,Equipment theft / vandalism,27,542.59
+North West,2026-10,Fibre cut (tenant transmission),114,1491.22
+North West,2026-10,Generator failure,57,341.67
+North West,2026-10,Planned maintenance,31,50.34
+North West,2026-10,Rectifier / power-system fault,19,106.95
+North West,2026-10,State agency site sealing (levies),1,144.75
+North West,2026-11,Access denial (community / landlord),20,573.15
+North West,2026-11,Battery bank failure,7,37.269999999999996
+North West,2026-11,Diesel stock-out,19,243.9
+North West,2026-11,Equipment theft / vandalism,29,542.98
+North West,2026-11,Fibre cut (tenant transmission),81,916.0699999999999
+North West,2026-11,Generator failure,34,207.06
+North West,2026-11,Planned maintenance,24,44.89
+North West,2026-11,Rectifier / power-system fault,19,99.34
+North West,2026-11,State agency site sealing (levies),3,237.11
+North West,2026-12,Access denial (community / landlord),26,575.97
+North West,2026-12,Battery bank failure,8,38.66
+North West,2026-12,Diesel stock-out,13,89.41
+North West,2026-12,Equipment theft / vandalism,40,989.23
+North West,2026-12,Fibre cut (tenant transmission),103,1091.71
+North West,2026-12,Generator failure,47,293.82
+North West,2026-12,Planned maintenance,26,44.74
+North West,2026-12,Rectifier / power-system fault,24,120.45
+South East,2024-01,Access denial (community / landlord),10,285.43
+South East,2024-01,Battery bank failure,8,79.95
+South East,2024-01,Equipment theft / vandalism,9,309.84999999999997
+South East,2024-01,Fibre cut (tenant transmission),38,412.17
+South East,2024-01,Generator failure,18,135.59
+South East,2024-01,Planned maintenance,19,33.12
+South East,2024-01,Rectifier / power-system fault,8,29.84
+South East,2024-02,Access denial (community / landlord),7,264.7
+South East,2024-02,Battery bank failure,9,55.54
+South East,2024-02,Diesel stock-out,1,7.19
+South East,2024-02,Equipment theft / vandalism,8,143.24
+South East,2024-02,Fibre cut (tenant transmission),39,439.64
+South East,2024-02,Generator failure,19,101.33
+South East,2024-02,Planned maintenance,9,12.68
+South East,2024-02,Rectifier / power-system fault,11,38.96
+South East,2024-02,State agency site sealing (levies),1,25.04
+South East,2024-03,Access denial (community / landlord),7,112.53999999999999
+South East,2024-03,Diesel stock-out,7,66.17999999999999
+South East,2024-03,Equipment theft / vandalism,7,141.01
+South East,2024-03,Fibre cut (tenant transmission),40,482.32
+South East,2024-03,Generator failure,34,276.72
+South East,2024-03,Planned maintenance,8,12.98
+South East,2024-03,Rectifier / power-system fault,12,55.44
+South East,2024-03,State agency site sealing (levies),1,74.8
+South East,2024-04,Access denial (community / landlord),5,91.10000000000001
+South East,2024-04,Battery bank failure,7,50.85
+South East,2024-04,Diesel stock-out,4,32.16
+South East,2024-04,Equipment theft / vandalism,8,195.51999999999998
+South East,2024-04,Fibre cut (tenant transmission),39,436.05
+South East,2024-04,Generator failure,18,95.94
+South East,2024-04,Planned maintenance,9,16.830000000000002
+South East,2024-04,Rectifier / power-system fault,9,51.22
+South East,2024-04,State agency site sealing (levies),1,211.07
+South East,2024-05,Access denial (community / landlord),3,270.8
+South East,2024-05,Battery bank failure,3,28.81
+South East,2024-05,Diesel stock-out,6,38.83
+South East,2024-05,Equipment theft / vandalism,10,164.25
+South East,2024-05,Fibre cut (tenant transmission),31,267.76
+South East,2024-05,Generator failure,23,120.72
+South East,2024-05,Planned maintenance,14,26.21
+South East,2024-05,Rectifier / power-system fault,13,54.71
+South East,2024-05,State agency site sealing (levies),1,32.22
+South East,2024-06,Access denial (community / landlord),5,168.4
+South East,2024-06,Battery bank failure,6,32.44
+South East,2024-06,Diesel stock-out,2,17.27
+South East,2024-06,Equipment theft / vandalism,7,155.65
+South East,2024-06,Fibre cut (tenant transmission),36,438.19
+South East,2024-06,Generator failure,21,147.97
+South East,2024-06,Planned maintenance,7,15.61
+South East,2024-06,Rectifier / power-system fault,16,90.42999999999999
+South East,2024-06,State agency site sealing (levies),1,176.1
+South East,2024-07,Access denial (community / landlord),4,76.92
+South East,2024-07,Battery bank failure,6,39.25
+South East,2024-07,Diesel stock-out,1,17.61
+South East,2024-07,Equipment theft / vandalism,7,145.38
+South East,2024-07,Fibre cut (tenant transmission),48,710.85
+South East,2024-07,Generator failure,16,96.83
+South East,2024-07,Planned maintenance,19,30.330000000000002
+South East,2024-07,Rectifier / power-system fault,14,95.67
+South East,2024-07,State agency site sealing (levies),2,83.73
+South East,2024-08,Access denial (community / landlord),3,97.16
+South East,2024-08,Battery bank failure,5,46.08
+South East,2024-08,Diesel stock-out,1,24.0
+South East,2024-08,Equipment theft / vandalism,9,316.27
+South East,2024-08,Fibre cut (tenant transmission),41,488.2
+South East,2024-08,Generator failure,14,77.15
+South East,2024-08,Planned maintenance,13,19.27
+South East,2024-08,Rectifier / power-system fault,13,59.78
+South East,2024-08,State agency site sealing (levies),1,21.45
+South East,2024-09,Access denial (community / landlord),5,61.19
+South East,2024-09,Battery bank failure,5,28.58
+South East,2024-09,Equipment theft / vandalism,2,28.979999999999997
+South East,2024-09,Fibre cut (tenant transmission),34,411.62
+South East,2024-09,Generator failure,22,167.75
+South East,2024-09,Planned maintenance,19,33.42
+South East,2024-09,Rectifier / power-system fault,6,33.51
+South East,2024-10,Access denial (community / landlord),7,102.99
+South East,2024-10,Battery bank failure,4,19.96
+South East,2024-10,Diesel stock-out,4,36.19
+South East,2024-10,Equipment theft / vandalism,7,71.27
+South East,2024-10,Fibre cut (tenant transmission),43,436.14
+South East,2024-10,Generator failure,23,129.87
+South East,2024-10,Planned maintenance,16,33.29
+South East,2024-10,Rectifier / power-system fault,16,91.39
+South East,2024-11,Access denial (community / landlord),5,205.82999999999998
+South East,2024-11,Battery bank failure,7,57.35
+South East,2024-11,Diesel stock-out,1,5.5
+South East,2024-11,Equipment theft / vandalism,7,168.1
+South East,2024-11,Fibre cut (tenant transmission),38,410.63
+South East,2024-11,Generator failure,15,53.54
+South East,2024-11,Planned maintenance,17,26.71
+South East,2024-11,Rectifier / power-system fault,11,44.629999999999995
+South East,2024-11,State agency site sealing (levies),2,188.97
+South East,2024-12,Access denial (community / landlord),7,174.3
+South East,2024-12,Battery bank failure,7,68.2
+South East,2024-12,Equipment theft / vandalism,11,188.49
+South East,2024-12,Fibre cut (tenant transmission),32,305.5
+South East,2024-12,Generator failure,18,157.39
+South East,2024-12,Planned maintenance,12,19.55
+South East,2024-12,Rectifier / power-system fault,6,58.75
+South East,2024-12,State agency site sealing (levies),1,24.31
+South East,2025-01,Access denial (community / landlord),8,262.9
+South East,2025-01,Battery bank failure,6,34.32
+South East,2025-01,Diesel stock-out,1,9.71
+South East,2025-01,Equipment theft / vandalism,7,177.6
+South East,2025-01,Fibre cut (tenant transmission),34,373.12
+South East,2025-01,Generator failure,31,185.1
+South East,2025-01,Planned maintenance,19,25.72
+South East,2025-01,Rectifier / power-system fault,11,73.17
+South East,2025-01,State agency site sealing (levies),1,20.16
+South East,2025-02,Access denial (community / landlord),9,350.86
+South East,2025-02,Battery bank failure,9,47.68
+South East,2025-02,Diesel stock-out,4,57.46
+South East,2025-02,Equipment theft / vandalism,12,214.13
+South East,2025-02,Fibre cut (tenant transmission),38,543.9399999999999
+South East,2025-02,Generator failure,11,47.32
+South East,2025-02,Planned maintenance,4,6.529999999999999
+South East,2025-02,Rectifier / power-system fault,13,76.49
+South East,2025-03,Access denial (community / landlord),10,277.79
+South East,2025-03,Battery bank failure,12,79.85
+South East,2025-03,Diesel stock-out,2,10.950000000000001
+South East,2025-03,Equipment theft / vandalism,9,213.29999999999998
+South East,2025-03,Fibre cut (tenant transmission),36,404.38
+South East,2025-03,Generator failure,21,95.42999999999999
+South East,2025-03,Planned maintenance,18,27.75
+South East,2025-03,Rectifier / power-system fault,18,100.63
+South East,2025-04,Access denial (community / landlord),8,242.12
+South East,2025-04,Battery bank failure,5,55.61
+South East,2025-04,Diesel stock-out,2,17.51
+South East,2025-04,Equipment theft / vandalism,10,120.91
+South East,2025-04,Fibre cut (tenant transmission),55,608.42
+South East,2025-04,Generator failure,22,180.08
+South East,2025-04,Planned maintenance,22,36.62
+South East,2025-04,Rectifier / power-system fault,8,50.76
+South East,2025-04,State agency site sealing (levies),1,71.62
+South East,2025-05,Access denial (community / landlord),13,383.68
+South East,2025-05,Battery bank failure,8,54.14
+South East,2025-05,Diesel stock-out,1,22.49
+South East,2025-05,Equipment theft / vandalism,8,129.9
+South East,2025-05,Fibre cut (tenant transmission),54,609.46
+South East,2025-05,Generator failure,14,75.9
+South East,2025-05,Planned maintenance,11,14.89
+South East,2025-05,Rectifier / power-system fault,15,65.96000000000001
+South East,2025-06,Access denial (community / landlord),10,192.92000000000002
+South East,2025-06,Battery bank failure,10,61.58
+South East,2025-06,Diesel stock-out,2,8.66
+South East,2025-06,Equipment theft / vandalism,12,196.96
+South East,2025-06,Fibre cut (tenant transmission),34,396.31
+South East,2025-06,Generator failure,18,107.1
+South East,2025-06,Planned maintenance,11,23.42
+South East,2025-06,Rectifier / power-system fault,17,90.08
+South East,2025-06,State agency site sealing (levies),1,41.29
+South East,2025-07,Access denial (community / landlord),12,383.76
+South East,2025-07,Battery bank failure,8,75.11
+South East,2025-07,Diesel stock-out,1,17.09
+South East,2025-07,Equipment theft / vandalism,11,411.79
+South East,2025-07,Fibre cut (tenant transmission),55,729.53
+South East,2025-07,Generator failure,21,123.07
+South East,2025-07,Planned maintenance,19,32.44
+South East,2025-07,Rectifier / power-system fault,8,40.59
+South East,2025-07,State agency site sealing (levies),1,34.15
+South East,2025-08,Access denial (community / landlord),7,238.1
+South East,2025-08,Battery bank failure,6,56.21
+South East,2025-08,Diesel stock-out,5,70.64
+South East,2025-08,Equipment theft / vandalism,12,258.48
+South East,2025-08,Fibre cut (tenant transmission),54,557.53
+South East,2025-08,Generator failure,15,89.41
+South East,2025-08,Planned maintenance,18,33.58
+South East,2025-08,Rectifier / power-system fault,14,73.22
+South East,2025-08,State agency site sealing (levies),1,25.98
+South East,2025-09,Access denial (community / landlord),8,183.98000000000002
+South East,2025-09,Battery bank failure,8,42.980000000000004
+South East,2025-09,Diesel stock-out,3,37.03999999999999
+South East,2025-09,Equipment theft / vandalism,7,209.52
+South East,2025-09,Fibre cut (tenant transmission),49,548.22
+South East,2025-09,Generator failure,24,123.07
+South East,2025-09,Planned maintenance,13,20.23
+South East,2025-09,Rectifier / power-system fault,14,70.28
+South East,2025-10,Access denial (community / landlord),10,266.21
+South East,2025-10,Battery bank failure,3,25.6
+South East,2025-10,Diesel stock-out,3,20.02
+South East,2025-10,Equipment theft / vandalism,11,161.32
+South East,2025-10,Fibre cut (tenant transmission),37,362.07
+South East,2025-10,Generator failure,17,122.67999999999999
+South East,2025-10,Planned maintenance,13,17.93
+South East,2025-10,Rectifier / power-system fault,12,80.67
+South East,2025-11,Access denial (community / landlord),8,132.76
+South East,2025-11,Battery bank failure,9,57.42
+South East,2025-11,Diesel stock-out,5,40.95
+South East,2025-11,Equipment theft / vandalism,6,122.02
+South East,2025-11,Fibre cut (tenant transmission),47,487.03000000000003
+South East,2025-11,Generator failure,23,134.06
+South East,2025-11,Planned maintenance,13,16.4
+South East,2025-11,Rectifier / power-system fault,13,79.08
+South East,2025-11,State agency site sealing (levies),1,238.66
+South East,2025-12,Access denial (community / landlord),9,205.03
+South East,2025-12,Battery bank failure,7,46.26
+South East,2025-12,Diesel stock-out,2,9.45
+South East,2025-12,Equipment theft / vandalism,13,151.96
+South East,2025-12,Fibre cut (tenant transmission),56,543.73
+South East,2025-12,Generator failure,24,130.32
+South East,2025-12,Planned maintenance,11,20.46
+South East,2025-12,Rectifier / power-system fault,11,97.18
+South East,2025-12,State agency site sealing (levies),1,46.39
+South East,2026-01,Access denial (community / landlord),10,256.07
+South East,2026-01,Battery bank failure,11,77.7
+South East,2026-01,Equipment theft / vandalism,9,143.26999999999998
+South East,2026-01,Fibre cut (tenant transmission),40,449.2
+South East,2026-01,Generator failure,17,114.92
+South East,2026-01,Planned maintenance,9,12.85
+South East,2026-01,Rectifier / power-system fault,11,75.1
+South East,2026-02,Access denial (community / landlord),9,226.53
+South East,2026-02,Battery bank failure,9,62.82
+South East,2026-02,Diesel stock-out,2,6.24
+South East,2026-02,Equipment theft / vandalism,13,187.4
+South East,2026-02,Fibre cut (tenant transmission),39,367.86
+South East,2026-02,Generator failure,21,131.19
+South East,2026-02,Planned maintenance,16,23.52
+South East,2026-02,Rectifier / power-system fault,12,62.1
+South East,2026-02,State agency site sealing (levies),1,25.4
+South East,2026-03,Access denial (community / landlord),10,227.60000000000002
+South East,2026-03,Battery bank failure,4,14.280000000000001
+South East,2026-03,Diesel stock-out,4,38.11
+South East,2026-03,Equipment theft / vandalism,10,127.67
+South East,2026-03,Fibre cut (tenant transmission),55,694.48
+South East,2026-03,Generator failure,23,152.81
+South East,2026-03,Planned maintenance,14,21.9
+South East,2026-03,Rectifier / power-system fault,12,79.48
+South East,2026-03,State agency site sealing (levies),1,18.87
+South East,2026-04,Access denial (community / landlord),14,420.38
+South East,2026-04,Battery bank failure,7,54.71
+South East,2026-04,Diesel stock-out,3,24.65
+South East,2026-04,Equipment theft / vandalism,9,106.05000000000001
+South East,2026-04,Fibre cut (tenant transmission),58,824.17
+South East,2026-04,Generator failure,23,171.74
+South East,2026-04,Planned maintenance,15,25.13
+South East,2026-04,Rectifier / power-system fault,10,41.55
+South East,2026-05,Access denial (community / landlord),10,266.91
+South East,2026-05,Battery bank failure,6,38.84
+South East,2026-05,Diesel stock-out,6,68.52
+South East,2026-05,Equipment theft / vandalism,12,209.09
+South East,2026-05,Fibre cut (tenant transmission),62,717.24
+South East,2026-05,Generator failure,19,136.6
+South East,2026-05,Planned maintenance,14,20.740000000000002
+South East,2026-05,Rectifier / power-system fault,21,144.16
+South East,2026-06,Access denial (community / landlord),3,27.34
+South East,2026-06,Battery bank failure,7,57.82
+South East,2026-06,Diesel stock-out,2,19.21
+South East,2026-06,Equipment theft / vandalism,14,319.56
+South East,2026-06,Fibre cut (tenant transmission),42,438.78
+South East,2026-06,Generator failure,18,95.12
+South East,2026-06,Planned maintenance,12,18.95
+South East,2026-06,Rectifier / power-system fault,7,32.47
+South East,2026-06,State agency site sealing (levies),2,95.91999999999999
+South East,2026-07,Access denial (community / landlord),10,337.78999999999996
+South East,2026-07,Battery bank failure,9,50.36
+South East,2026-07,Diesel stock-out,5,73.58
+South East,2026-07,Equipment theft / vandalism,14,347.34
+South East,2026-07,Fibre cut (tenant transmission),63,692.32
+South East,2026-07,Generator failure,14,90.86999999999999
+South East,2026-07,Planned maintenance,17,26.69
+South East,2026-07,Rectifier / power-system fault,12,58.559999999999995
+South East,2026-07,State agency site sealing (levies),1,43.94
+South East,2026-08,Access denial (community / landlord),6,78.01
+South East,2026-08,Battery bank failure,5,29.18
+South East,2026-08,Diesel stock-out,1,4.38
+South East,2026-08,Equipment theft / vandalism,7,102.32
+South East,2026-08,Fibre cut (tenant transmission),54,676.83
+South East,2026-08,Generator failure,23,180.85
+South East,2026-08,Planned maintenance,13,22.7
+South East,2026-08,Rectifier / power-system fault,13,56.04
+South East,2026-09,Access denial (community / landlord),14,381.93
+South East,2026-09,Battery bank failure,3,27.99
+South East,2026-09,Diesel stock-out,3,49.17
+South East,2026-09,Equipment theft / vandalism,15,285.03
+South East,2026-09,Fibre cut (tenant transmission),63,733.92
+South East,2026-09,Generator failure,22,151.23
+South East,2026-09,Planned maintenance,16,21.92
+South East,2026-09,Rectifier / power-system fault,12,70.13
+South East,2026-09,State agency site sealing (levies),2,116.00999999999999
+South East,2026-10,Access denial (community / landlord),11,248.74
+South East,2026-10,Battery bank failure,8,69.8
+South East,2026-10,Diesel stock-out,2,14.84
+South East,2026-10,Equipment theft / vandalism,15,329.57
+South East,2026-10,Fibre cut (tenant transmission),56,640.53
+South East,2026-10,Generator failure,18,97.86
+South East,2026-10,Planned maintenance,18,27.52
+South East,2026-10,Rectifier / power-system fault,7,38.71
+South East,2026-10,State agency site sealing (levies),1,66.93
+South East,2026-11,Access denial (community / landlord),7,164.62
+South East,2026-11,Battery bank failure,3,29.13
+South East,2026-11,Diesel stock-out,4,18.74
+South East,2026-11,Equipment theft / vandalism,14,240.25
+South East,2026-11,Fibre cut (tenant transmission),59,666.38
+South East,2026-11,Generator failure,15,73.67999999999999
+South East,2026-11,Planned maintenance,18,24.44
+South East,2026-11,Rectifier / power-system fault,13,56.94
+South East,2026-11,State agency site sealing (levies),2,110.77
+South East,2026-12,Access denial (community / landlord),11,274.21000000000004
+South East,2026-12,Battery bank failure,2,13.469999999999999
+South East,2026-12,Diesel stock-out,2,27.26
+South East,2026-12,Equipment theft / vandalism,11,198.09
+South East,2026-12,Fibre cut (tenant transmission),48,538.58
+South East,2026-12,Generator failure,16,107.22
+South East,2026-12,Planned maintenance,16,28.1
+South East,2026-12,Rectifier / power-system fault,11,47.35
+South East,2026-12,State agency site sealing (levies),1,59.66
+South South,2024-01,Access denial (community / landlord),17,466.45
+South South,2024-01,Battery bank failure,7,52.95
+South South,2024-01,Diesel stock-out,4,25.259999999999998
+South South,2024-01,Equipment theft / vandalism,28,357.96999999999997
+South South,2024-01,Fibre cut (tenant transmission),54,588.06
+South South,2024-01,Generator failure,24,133.68
+South South,2024-01,Planned maintenance,19,27.91
+South South,2024-01,Rectifier / power-system fault,15,75.74
+South South,2024-01,State agency site sealing (levies),1,98.4
+South South,2024-02,Access denial (community / landlord),26,829.09
+South South,2024-02,Battery bank failure,13,125.81
+South South,2024-02,Diesel stock-out,7,47.75
+South South,2024-02,Equipment theft / vandalism,23,480.94
+South South,2024-02,Fibre cut (tenant transmission),46,592.44
+South South,2024-02,Generator failure,46,305.92
+South South,2024-02,Planned maintenance,22,34.06
+South South,2024-02,Rectifier / power-system fault,10,65.89
+South South,2024-03,Access denial (community / landlord),23,761.84
+South South,2024-03,Battery bank failure,10,115.66000000000001
+South South,2024-03,Diesel stock-out,13,136.42000000000002
+South South,2024-03,Equipment theft / vandalism,28,477.96
+South South,2024-03,Fibre cut (tenant transmission),65,802.07
+South South,2024-03,Generator failure,63,458.33
+South South,2024-03,Planned maintenance,18,32.77
+South South,2024-03,Rectifier / power-system fault,14,83.23
+South South,2024-03,State agency site sealing (levies),1,46.91
+South South,2024-04,Access denial (community / landlord),25,908.72
+South South,2024-04,Battery bank failure,12,64.0
+South South,2024-04,Diesel stock-out,18,164.22
+South South,2024-04,Equipment theft / vandalism,29,510.85
+South South,2024-04,Fibre cut (tenant transmission),69,863.23
+South South,2024-04,Generator failure,44,269.6
+South South,2024-04,Planned maintenance,26,46.98
+South South,2024-04,Rectifier / power-system fault,18,99.55
+South South,2024-05,Access denial (community / landlord),24,835.7
+South South,2024-05,Battery bank failure,15,91.64
+South South,2024-05,Diesel stock-out,11,133.6
+South South,2024-05,Equipment theft / vandalism,34,587.46
+South South,2024-05,Fibre cut (tenant transmission),61,566.35
+South South,2024-05,Generator failure,46,274.62
+South South,2024-05,Planned maintenance,21,36.61
+South South,2024-05,Rectifier / power-system fault,24,122.65
+South South,2024-05,State agency site sealing (levies),1,53.32
+South South,2024-06,Access denial (community / landlord),21,701.04
+South South,2024-06,Battery bank failure,16,115.2
+South South,2024-06,Diesel stock-out,7,39.06
+South South,2024-06,Equipment theft / vandalism,20,483.18
+South South,2024-06,Fibre cut (tenant transmission),63,742.84
+South South,2024-06,Generator failure,49,285.74
+South South,2024-06,Planned maintenance,23,31.79
+South South,2024-06,Rectifier / power-system fault,15,76.5
+South South,2024-07,Access denial (community / landlord),20,519.1800000000001
+South South,2024-07,Battery bank failure,9,64.79
+South South,2024-07,Diesel stock-out,5,44.32
+South South,2024-07,Equipment theft / vandalism,27,448.9
+South South,2024-07,Fibre cut (tenant transmission),64,775.46
+South South,2024-07,Generator failure,41,277.12
+South South,2024-07,Planned maintenance,19,31.28
+South South,2024-07,Rectifier / power-system fault,23,133.52
+South South,2024-07,State agency site sealing (levies),1,44.96
+South South,2024-08,Access denial (community / landlord),23,502.85
+South South,2024-08,Battery bank failure,12,76.37
+South South,2024-08,Diesel stock-out,7,69.63
+South South,2024-08,Equipment theft / vandalism,23,458.05
+South South,2024-08,Fibre cut (tenant transmission),77,852.45
+South South,2024-08,Generator failure,49,338.83
+South South,2024-08,Planned maintenance,22,36.47
+South South,2024-08,Rectifier / power-system fault,11,53.47
+South South,2024-08,State agency site sealing (levies),2,94.39
+South South,2024-09,Access denial (community / landlord),21,655.72
+South South,2024-09,Battery bank failure,7,46.25
+South South,2024-09,Diesel stock-out,14,191.02
+South South,2024-09,Equipment theft / vandalism,28,469.78
+South South,2024-09,Fibre cut (tenant transmission),92,1114.9
+South South,2024-09,Generator failure,41,194.69
+South South,2024-09,Planned maintenance,20,38.54
+South South,2024-09,Rectifier / power-system fault,16,94.99
+South South,2024-10,Access denial (community / landlord),24,819.0799999999999
+South South,2024-10,Battery bank failure,6,39.38
+South South,2024-10,Diesel stock-out,9,79.16
+South South,2024-10,Equipment theft / vandalism,30,864.4
+South South,2024-10,Fibre cut (tenant transmission),67,925.03
+South South,2024-10,Generator failure,46,272.81
+South South,2024-10,Planned maintenance,22,39.27
+South South,2024-10,Rectifier / power-system fault,27,150.34
+South South,2024-10,State agency site sealing (levies),1,35.06
+South South,2024-11,Access denial (community / landlord),25,737.25
+South South,2024-11,Battery bank failure,6,22.490000000000002
+South South,2024-11,Diesel stock-out,14,168.33
+South South,2024-11,Equipment theft / vandalism,18,345.16
+South South,2024-11,Fibre cut (tenant transmission),80,903.13
+South South,2024-11,Generator failure,33,158.81
+South South,2024-11,Planned maintenance,25,37.61
+South South,2024-11,Rectifier / power-system fault,22,103.9
+South South,2024-11,State agency site sealing (levies),1,118.41
+South South,2024-12,Access denial (community / landlord),27,1110.05
+South South,2024-12,Battery bank failure,11,81.1
+South South,2024-12,Diesel stock-out,13,116.6
+South South,2024-12,Equipment theft / vandalism,30,512.99
+South South,2024-12,Fibre cut (tenant transmission),69,707.48
+South South,2024-12,Generator failure,41,251.23
+South South,2024-12,Planned maintenance,26,45.74
+South South,2024-12,Rectifier / power-system fault,18,93.56
+South South,2024-12,State agency site sealing (levies),1,59.8
+South South,2025-01,Access denial (community / landlord),29,748.24
+South South,2025-01,Battery bank failure,14,85.14
+South South,2025-01,Diesel stock-out,12,131.21
+South South,2025-01,Equipment theft / vandalism,28,432.95
+South South,2025-01,Fibre cut (tenant transmission),75,994.79
+South South,2025-01,Generator failure,44,247.29
+South South,2025-01,Planned maintenance,24,40.81
+South South,2025-01,Rectifier / power-system fault,19,87.84
+South South,2025-01,State agency site sealing (levies),2,141.68
+South South,2025-02,Access denial (community / landlord),21,747.45
+South South,2025-02,Battery bank failure,14,116.76
+South South,2025-02,Diesel stock-out,7,71.38
+South South,2025-02,Equipment theft / vandalism,30,604.79
+South South,2025-02,Fibre cut (tenant transmission),85,1014.5
+South South,2025-02,Generator failure,46,226.64000000000001
+South South,2025-02,Planned maintenance,20,38.36
+South South,2025-02,Rectifier / power-system fault,5,24.68
+South South,2025-02,State agency site sealing (levies),2,208.74
+South South,2025-03,Access denial (community / landlord),23,638.72
+South South,2025-03,Battery bank failure,12,58.62
+South South,2025-03,Diesel stock-out,18,195.69
+South South,2025-03,Equipment theft / vandalism,29,599.9399999999999
+South South,2025-03,Fibre cut (tenant transmission),86,884.25
+South South,2025-03,Generator failure,46,322.29
+South South,2025-03,Planned maintenance,19,36.24
+South South,2025-03,Rectifier / power-system fault,18,73.88
+South South,2025-03,State agency site sealing (levies),1,59.45
+South South,2025-04,Access denial (community / landlord),22,1050.18
+South South,2025-04,Battery bank failure,6,44.05
+South South,2025-04,Diesel stock-out,30,370.71999999999997
+South South,2025-04,Equipment theft / vandalism,25,542.94
+South South,2025-04,Fibre cut (tenant transmission),67,690.79
+South South,2025-04,Generator failure,48,280.42
+South South,2025-04,Planned maintenance,28,46.61
+South South,2025-04,Rectifier / power-system fault,16,73.88
+South South,2025-04,State agency site sealing (levies),2,120.22
+South South,2025-05,Access denial (community / landlord),26,707.49
+South South,2025-05,Battery bank failure,9,78.69
+South South,2025-05,Diesel stock-out,8,99.11
+South South,2025-05,Equipment theft / vandalism,31,734.14
+South South,2025-05,Fibre cut (tenant transmission),80,800.17
+South South,2025-05,Generator failure,31,250.05
+South South,2025-05,Planned maintenance,25,41.660000000000004
+South South,2025-05,Rectifier / power-system fault,26,118.28
+South South,2025-06,Access denial (community / landlord),33,826.8
+South South,2025-06,Battery bank failure,7,45.96
+South South,2025-06,Diesel stock-out,12,149.38
+South South,2025-06,Equipment theft / vandalism,31,581.76
+South South,2025-06,Fibre cut (tenant transmission),71,758.47
+South South,2025-06,Generator failure,34,225.41
+South South,2025-06,Planned maintenance,24,36.61
+South South,2025-06,Rectifier / power-system fault,19,122.03999999999999
+South South,2025-06,State agency site sealing (levies),1,46.29
+South South,2025-07,Access denial (community / landlord),42,1219.64
+South South,2025-07,Battery bank failure,13,130.65
+South South,2025-07,Diesel stock-out,10,98.91000000000001
+South South,2025-07,Equipment theft / vandalism,34,573.33
+South South,2025-07,Fibre cut (tenant transmission),87,924.55
+South South,2025-07,Generator failure,50,284.74
+South South,2025-07,Planned maintenance,21,36.2
+South South,2025-07,Rectifier / power-system fault,27,131.06
+South South,2025-07,State agency site sealing (levies),1,83.02
+South South,2025-08,Access denial (community / landlord),27,767.24
+South South,2025-08,Battery bank failure,8,49.14
+South South,2025-08,Diesel stock-out,29,448.48
+South South,2025-08,Equipment theft / vandalism,34,610.86
+South South,2025-08,Fibre cut (tenant transmission),77,963.98
+South South,2025-08,Generator failure,52,330.37
+South South,2025-08,Planned maintenance,24,36.92
+South South,2025-08,Rectifier / power-system fault,21,111.03
+South South,2025-08,State agency site sealing (levies),1,56.02
+South South,2025-09,Access denial (community / landlord),25,758.26
+South South,2025-09,Battery bank failure,5,46.91
+South South,2025-09,Diesel stock-out,11,148.42
+South South,2025-09,Equipment theft / vandalism,38,823.78
+South South,2025-09,Fibre cut (tenant transmission),93,1029.94
+South South,2025-09,Generator failure,45,238.64000000000001
+South South,2025-09,Planned maintenance,19,23.88
+South South,2025-09,Rectifier / power-system fault,15,68.14999999999999
+South South,2025-10,Access denial (community / landlord),28,698.52
+South South,2025-10,Battery bank failure,11,84.53999999999999
+South South,2025-10,Diesel stock-out,7,33.33
+South South,2025-10,Equipment theft / vandalism,32,553.4399999999999
+South South,2025-10,Fibre cut (tenant transmission),73,1013.12
+South South,2025-10,Generator failure,44,220.71
+South South,2025-10,Planned maintenance,18,31.84
+South South,2025-10,Rectifier / power-system fault,17,72.61
+South South,2025-10,State agency site sealing (levies),2,109.22
+South South,2025-11,Access denial (community / landlord),26,837.45
+South South,2025-11,Battery bank failure,9,46.24
+South South,2025-11,Diesel stock-out,10,114.92
+South South,2025-11,Equipment theft / vandalism,38,757.95
+South South,2025-11,Fibre cut (tenant transmission),93,1139.41
+South South,2025-11,Generator failure,35,190.59
+South South,2025-11,Planned maintenance,24,42.64
+South South,2025-11,Rectifier / power-system fault,18,92.37
+South South,2025-12,Access denial (community / landlord),31,1073.2
+South South,2025-12,Battery bank failure,10,70.26
+South South,2025-12,Diesel stock-out,14,121.13
+South South,2025-12,Equipment theft / vandalism,25,450.59
+South South,2025-12,Fibre cut (tenant transmission),78,940.67
+South South,2025-12,Generator failure,52,391.82
+South South,2025-12,Planned maintenance,27,42.48
+South South,2025-12,Rectifier / power-system fault,11,58.080000000000005
+South South,2025-12,State agency site sealing (levies),3,177.95
+South South,2026-01,Access denial (community / landlord),24,1051.05
+South South,2026-01,Battery bank failure,8,43.84
+South South,2026-01,Diesel stock-out,9,67.34
+South South,2026-01,Equipment theft / vandalism,39,655.65
+South South,2026-01,Fibre cut (tenant transmission),82,908.09
+South South,2026-01,Generator failure,37,213.17
+South South,2026-01,Planned maintenance,25,42.24
+South South,2026-01,Rectifier / power-system fault,23,133.09
+South South,2026-01,State agency site sealing (levies),1,128.8
+South South,2026-02,Access denial (community / landlord),30,965.47
+South South,2026-02,Battery bank failure,13,111.49000000000001
+South South,2026-02,Diesel stock-out,4,40.7
+South South,2026-02,Equipment theft / vandalism,28,527.21
+South South,2026-02,Fibre cut (tenant transmission),72,794.87
+South South,2026-02,Generator failure,33,209.41
+South South,2026-02,Planned maintenance,22,37.78
+South South,2026-02,Rectifier / power-system fault,18,86.94
+South South,2026-02,State agency site sealing (levies),1,16.84
+South South,2026-03,Access denial (community / landlord),35,1048.45
+South South,2026-03,Battery bank failure,12,80.68
+South South,2026-03,Diesel stock-out,21,242.69
+South South,2026-03,Equipment theft / vandalism,34,728.4
+South South,2026-03,Fibre cut (tenant transmission),88,972.57
+South South,2026-03,Generator failure,39,230.63
+South South,2026-03,Planned maintenance,15,27.68
+South South,2026-03,Rectifier / power-system fault,16,74.4
+South South,2026-03,State agency site sealing (levies),1,47.85
+South South,2026-04,Access denial (community / landlord),20,575.11
+South South,2026-04,Battery bank failure,9,46.519999999999996
+South South,2026-04,Diesel stock-out,14,153.44
+South South,2026-04,Equipment theft / vandalism,35,796.62
+South South,2026-04,Fibre cut (tenant transmission),86,1128.87
+South South,2026-04,Generator failure,54,305.8
+South South,2026-04,Planned maintenance,26,42.58
+South South,2026-04,Rectifier / power-system fault,18,85.5
+South South,2026-05,Access denial (community / landlord),33,1193.27
+South South,2026-05,Battery bank failure,6,33.37
+South South,2026-05,Diesel stock-out,7,53.94
+South South,2026-05,Equipment theft / vandalism,47,839.09
+South South,2026-05,Fibre cut (tenant transmission),81,959.23
+South South,2026-05,Generator failure,50,313.37
+South South,2026-05,Planned maintenance,29,45.09
+South South,2026-05,Rectifier / power-system fault,21,126.5
+South South,2026-05,State agency site sealing (levies),1,32.42
+South South,2026-06,Access denial (community / landlord),35,1119.7
+South South,2026-06,Battery bank failure,15,89.62
+South South,2026-06,Diesel stock-out,14,120.37
+South South,2026-06,Equipment theft / vandalism,36,676.32
+South South,2026-06,Fibre cut (tenant transmission),75,941.64
+South South,2026-06,Generator failure,47,279.94
+South South,2026-06,Planned maintenance,18,26.21
+South South,2026-06,Rectifier / power-system fault,17,103.49
+South South,2026-06,State agency site sealing (levies),1,69.24
+South South,2026-07,Access denial (community / landlord),27,691.92
+South South,2026-07,Battery bank failure,15,115.45
+South South,2026-07,Diesel stock-out,11,142.18
+South South,2026-07,Equipment theft / vandalism,43,667.16
+South South,2026-07,Fibre cut (tenant transmission),97,918.45
+South South,2026-07,Generator failure,48,306.78
+South South,2026-07,Planned maintenance,19,29.43
+South South,2026-07,Rectifier / power-system fault,19,145.35
+South South,2026-07,State agency site sealing (levies),1,50.86
+South South,2026-08,Access denial (community / landlord),36,1023.46
+South South,2026-08,Battery bank failure,15,83.52
+South South,2026-08,Diesel stock-out,10,115.89
+South South,2026-08,Equipment theft / vandalism,36,638.88
+South South,2026-08,Fibre cut (tenant transmission),88,890.98
+South South,2026-08,Generator failure,48,304.54
+South South,2026-08,Planned maintenance,28,48.15
+South South,2026-08,Rectifier / power-system fault,15,75.91
+South South,2026-09,Access denial (community / landlord),36,897.71
+South South,2026-09,Battery bank failure,9,57.3
+South South,2026-09,Diesel stock-out,10,103.88
+South South,2026-09,Equipment theft / vandalism,35,651.89
+South South,2026-09,Fibre cut (tenant transmission),97,1054.45
+South South,2026-09,Generator failure,54,381.04
+South South,2026-09,Planned maintenance,22,29.41
+South South,2026-09,Rectifier / power-system fault,20,88.19
+South South,2026-09,State agency site sealing (levies),1,22.95
+South South,2026-10,Access denial (community / landlord),20,359.06
+South South,2026-10,Battery bank failure,14,77.94
+South South,2026-10,Diesel stock-out,9,86.48
+South South,2026-10,Equipment theft / vandalism,42,739.07
+South South,2026-10,Fibre cut (tenant transmission),103,1104.0
+South South,2026-10,Generator failure,45,246.4
+South South,2026-10,Planned maintenance,23,47.91
+South South,2026-10,Rectifier / power-system fault,19,112.41
+South South,2026-10,State agency site sealing (levies),1,31.06
+South South,2026-11,Access denial (community / landlord),26,687.33
+South South,2026-11,Battery bank failure,7,40.21
+South South,2026-11,Diesel stock-out,13,169.60999999999999
+South South,2026-11,Equipment theft / vandalism,39,867.11
+South South,2026-11,Fibre cut (tenant transmission),82,1130.64
+South South,2026-11,Generator failure,44,260.64
+South South,2026-11,Planned maintenance,25,43.04
+South South,2026-11,Rectifier / power-system fault,16,72.73
+South South,2026-12,Access denial (community / landlord),41,1428.62
+South South,2026-12,Battery bank failure,11,63.34
+South South,2026-12,Diesel stock-out,5,71.52
+South South,2026-12,Equipment theft / vandalism,42,699.83
+South South,2026-12,Fibre cut (tenant transmission),89,1095.54
+South South,2026-12,Generator failure,42,300.17
+South South,2026-12,Planned maintenance,33,52.75
+South South,2026-12,Rectifier / power-system fault,22,148.75
+South South,2026-12,State agency site sealing (levies),3,259.0
+South West,2024-01,Access denial (community / landlord),17,517.76
+South West,2024-01,Battery bank failure,12,130.48
+South West,2024-01,Diesel stock-out,1,24.0
+South West,2024-01,Equipment theft / vandalism,25,395.08
+South West,2024-01,Fibre cut (tenant transmission),103,1303.91
+South West,2024-01,Generator failure,33,220.67
+South West,2024-01,Planned maintenance,38,70.88
+South West,2024-01,Rectifier / power-system fault,20,89.59
+South West,2024-01,State agency site sealing (levies),3,225.77999999999997
+South West,2024-02,Access denial (community / landlord),22,567.45
+South West,2024-02,Battery bank failure,8,54.39
+South West,2024-02,Diesel stock-out,7,112.76
+South West,2024-02,Equipment theft / vandalism,16,323.82
+South West,2024-02,Fibre cut (tenant transmission),93,1185.36
+South West,2024-02,Generator failure,19,107.39
+South West,2024-02,Planned maintenance,26,41.75
+South West,2024-02,Rectifier / power-system fault,28,178.54
+South West,2024-02,State agency site sealing (levies),3,178.7
+South West,2024-03,Access denial (community / landlord),19,737.67
+South West,2024-03,Battery bank failure,11,56.73
+South West,2024-03,Diesel stock-out,7,85.19
+South West,2024-03,Equipment theft / vandalism,17,357.97
+South West,2024-03,Fibre cut (tenant transmission),102,1254.93
+South West,2024-03,Generator failure,41,285.56
+South West,2024-03,Planned maintenance,35,55.14
+South West,2024-03,Rectifier / power-system fault,23,116.9
+South West,2024-03,State agency site sealing (levies),2,92.22
+South West,2024-04,Access denial (community / landlord),21,831.27
+South West,2024-04,Battery bank failure,20,159.62
+South West,2024-04,Diesel stock-out,4,35.480000000000004
+South West,2024-04,Equipment theft / vandalism,18,486.97
+South West,2024-04,Fibre cut (tenant transmission),102,1125.98
+South West,2024-04,Generator failure,42,222.02
+South West,2024-04,Planned maintenance,34,50.96
+South West,2024-04,Rectifier / power-system fault,24,126.36
+South West,2024-04,State agency site sealing (levies),1,26.68
+South West,2024-05,Access denial (community / landlord),13,537.87
+South West,2024-05,Battery bank failure,18,193.28
+South West,2024-05,Diesel stock-out,3,17.82
+South West,2024-05,Equipment theft / vandalism,15,215.85
+South West,2024-05,Fibre cut (tenant transmission),100,1072.2
+South West,2024-05,Generator failure,47,288.8
+South West,2024-05,Planned maintenance,33,55.16
+South West,2024-05,Rectifier / power-system fault,23,122.61
+South West,2024-05,State agency site sealing (levies),1,99.65
+South West,2024-06,Access denial (community / landlord),19,533.26
+South West,2024-06,Battery bank failure,22,170.56
+South West,2024-06,Diesel stock-out,5,44.6
+South West,2024-06,Equipment theft / vandalism,22,306.45
+South West,2024-06,Fibre cut (tenant transmission),116,1367.41
+South West,2024-06,Generator failure,41,302.3
+South West,2024-06,Planned maintenance,27,44.28
+South West,2024-06,Rectifier / power-system fault,35,192.9
+South West,2024-06,State agency site sealing (levies),1,83.95
+South West,2024-07,Access denial (community / landlord),23,661.92
+South West,2024-07,Battery bank failure,19,143.64
+South West,2024-07,Diesel stock-out,4,41.05
+South West,2024-07,Equipment theft / vandalism,21,505.34
+South West,2024-07,Fibre cut (tenant transmission),100,1235.69
+South West,2024-07,Generator failure,38,220.97
+South West,2024-07,Planned maintenance,30,44.44
+South West,2024-07,Rectifier / power-system fault,25,131.45
+South West,2024-07,State agency site sealing (levies),3,120.7
+South West,2024-08,Access denial (community / landlord),14,288.64
+South West,2024-08,Battery bank failure,20,156.95
+South West,2024-08,Diesel stock-out,3,19.95
+South West,2024-08,Equipment theft / vandalism,25,496.55
+South West,2024-08,Fibre cut (tenant transmission),119,1271.69
+South West,2024-08,Generator failure,43,208.88
+South West,2024-08,Planned maintenance,28,37.36
+South West,2024-08,Rectifier / power-system fault,18,96.24000000000001
+South West,2024-08,State agency site sealing (levies),2,126.1
+South West,2024-09,Access denial (community / landlord),19,638.81
+South West,2024-09,Battery bank failure,14,89.07
+South West,2024-09,Diesel stock-out,1,3.39
+South West,2024-09,Equipment theft / vandalism,26,632.19
+South West,2024-09,Fibre cut (tenant transmission),112,1358.31
+South West,2024-09,Generator failure,45,318.92
+South West,2024-09,Planned maintenance,29,53.19
+South West,2024-09,Rectifier / power-system fault,23,144.39
+South West,2024-09,State agency site sealing (levies),2,101.87
+South West,2024-10,Access denial (community / landlord),21,650.8199999999999
+South West,2024-10,Battery bank failure,19,163.82
+South West,2024-10,Diesel stock-out,3,33.25
+South West,2024-10,Equipment theft / vandalism,28,671.74
+South West,2024-10,Fibre cut (tenant transmission),109,1194.94
+South West,2024-10,Generator failure,49,344.48
+South West,2024-10,Planned maintenance,34,56.22
+South West,2024-10,Rectifier / power-system fault,20,98.5
+South West,2024-10,State agency site sealing (levies),2,91.91999999999999
+South West,2024-11,Access denial (community / landlord),22,419.0
+South West,2024-11,Battery bank failure,19,166.0
+South West,2024-11,Diesel stock-out,6,22.549999999999997
+South West,2024-11,Equipment theft / vandalism,26,451.68
+South West,2024-11,Fibre cut (tenant transmission),110,1112.28
+South West,2024-11,Generator failure,46,309.57
+South West,2024-11,Planned maintenance,25,40.44
+South West,2024-11,Rectifier / power-system fault,23,101.02
+South West,2024-11,State agency site sealing (levies),1,31.86
+South West,2024-12,Access denial (community / landlord),21,444.55
+South West,2024-12,Battery bank failure,9,50.83
+South West,2024-12,Diesel stock-out,2,4.8500000000000005
+South West,2024-12,Equipment theft / vandalism,17,387.05
+South West,2024-12,Fibre cut (tenant transmission),131,1521.44
+South West,2024-12,Generator failure,36,190.27
+South West,2024-12,Planned maintenance,29,48.95
+South West,2024-12,Rectifier / power-system fault,29,172.24
+South West,2024-12,State agency site sealing (levies),3,204.26
+South West,2025-01,Access denial (community / landlord),12,247.32
+South West,2025-01,Battery bank failure,7,79.19
+South West,2025-01,Diesel stock-out,7,79.42
+South West,2025-01,Equipment theft / vandalism,20,333.73
+South West,2025-01,Fibre cut (tenant transmission),120,1322.58
+South West,2025-01,Generator failure,39,221.0
+South West,2025-01,Planned maintenance,36,58.8
+South West,2025-01,Rectifier / power-system fault,20,105.36
+South West,2025-02,Access denial (community / landlord),11,440.18
+South West,2025-02,Battery bank failure,10,116.23
+South West,2025-02,Diesel stock-out,40,542.82
+South West,2025-02,Equipment theft / vandalism,20,474.29
+South West,2025-02,Fibre cut (tenant transmission),99,1001.1899999999999
+South West,2025-02,Generator failure,34,187.73
+South West,2025-02,Planned maintenance,19,28.64
+South West,2025-02,Rectifier / power-system fault,26,126.83
+South West,2025-03,Access denial (community / landlord),17,491.74
+South West,2025-03,Battery bank failure,25,181.82999999999998
+South West,2025-03,Diesel stock-out,12,91.34
+South West,2025-03,Equipment theft / vandalism,20,401.90999999999997
+South West,2025-03,Fibre cut (tenant transmission),124,1406.83
+South West,2025-03,Generator failure,38,242.56
+South West,2025-03,Planned maintenance,38,64.83
+South West,2025-03,Rectifier / power-system fault,20,96.83
+South West,2025-04,Access denial (community / landlord),19,626.47
+South West,2025-04,Battery bank failure,13,72.89
+South West,2025-04,Diesel stock-out,5,47.47
+South West,2025-04,Equipment theft / vandalism,16,278.06
+South West,2025-04,Fibre cut (tenant transmission),133,1461.84
+South West,2025-04,Generator failure,51,276.19
+South West,2025-04,Planned maintenance,24,38.71
+South West,2025-04,Rectifier / power-system fault,21,108.32
+South West,2025-04,State agency site sealing (levies),4,216.53
+South West,2025-05,Access denial (community / landlord),18,455.66
+South West,2025-05,Battery bank failure,16,138.83
+South West,2025-05,Equipment theft / vandalism,16,394.54
+South West,2025-05,Fibre cut (tenant transmission),115,1381.78
+South West,2025-05,Generator failure,46,274.75
+South West,2025-05,Planned maintenance,31,45.9
+South West,2025-05,Rectifier / power-system fault,29,173.51000000000002
+South West,2025-05,State agency site sealing (levies),2,95.6
+South West,2025-06,Access denial (community / landlord),24,739.9
+South West,2025-06,Battery bank failure,12,62.68
+South West,2025-06,Diesel stock-out,5,46.53
+South West,2025-06,Equipment theft / vandalism,28,495.55
+South West,2025-06,Fibre cut (tenant transmission),132,1545.56
+South West,2025-06,Generator failure,54,339.62
+South West,2025-06,Planned maintenance,25,39.18
+South West,2025-06,Rectifier / power-system fault,30,134.64
+South West,2025-06,State agency site sealing (levies),2,106.63
+South West,2025-07,Access denial (community / landlord),18,547.12
+South West,2025-07,Battery bank failure,15,105.73
+South West,2025-07,Diesel stock-out,2,23.68
+South West,2025-07,Equipment theft / vandalism,36,732.0
+South West,2025-07,Fibre cut (tenant transmission),126,1663.48
+South West,2025-07,Generator failure,37,138.73
+South West,2025-07,Planned maintenance,33,55.660000000000004
+South West,2025-07,Rectifier / power-system fault,20,112.01
+South West,2025-07,State agency site sealing (levies),2,63.82000000000001
+South West,2025-08,Access denial (community / landlord),18,607.76
+South West,2025-08,Battery bank failure,15,92.96000000000001
+South West,2025-08,Diesel stock-out,38,471.67
+South West,2025-08,Equipment theft / vandalism,21,346.42
+South West,2025-08,Fibre cut (tenant transmission),142,1539.56
+South West,2025-08,Generator failure,39,251.47
+South West,2025-08,Planned maintenance,32,48.03
+South West,2025-08,Rectifier / power-system fault,28,170.84
+South West,2025-08,State agency site sealing (levies),3,197.12
+South West,2025-09,Access denial (community / landlord),21,742.91
+South West,2025-09,Battery bank failure,10,76.31
+South West,2025-09,Diesel stock-out,1,5.55
+South West,2025-09,Equipment theft / vandalism,19,378.63
+South West,2025-09,Fibre cut (tenant transmission),126,1498.9
+South West,2025-09,Generator failure,46,274.38
+South West,2025-09,Planned maintenance,33,55.17
+South West,2025-09,Rectifier / power-system fault,17,97.38
+South West,2025-09,State agency site sealing (levies),4,399.0
+South West,2025-10,Access denial (community / landlord),32,897.1700000000001
+South West,2025-10,Battery bank failure,11,66.57
+South West,2025-10,Diesel stock-out,3,36.68
+South West,2025-10,Equipment theft / vandalism,35,728.23
+South West,2025-10,Fibre cut (tenant transmission),125,1337.63
+South West,2025-10,Generator failure,46,235.81
+South West,2025-10,Planned maintenance,37,61.47
+South West,2025-10,Rectifier / power-system fault,26,141.17
+South West,2025-10,State agency site sealing (levies),2,79.5
+South West,2025-11,Access denial (community / landlord),17,368.2
+South West,2025-11,Battery bank failure,15,99.92999999999999
+South West,2025-11,Diesel stock-out,1,8.0
+South West,2025-11,Equipment theft / vandalism,28,536.49
+South West,2025-11,Fibre cut (tenant transmission),135,1509.75
+South West,2025-11,Generator failure,40,238.60999999999999
+South West,2025-11,Planned maintenance,27,34.45
+South West,2025-11,Rectifier / power-system fault,26,125.53
+South West,2025-11,State agency site sealing (levies),3,77.55
+South West,2025-12,Access denial (community / landlord),22,682.14
+South West,2025-12,Battery bank failure,19,145.98
+South West,2025-12,Diesel stock-out,7,49.31
+South West,2025-12,Equipment theft / vandalism,34,667.87
+South West,2025-12,Fibre cut (tenant transmission),146,1619.31
+South West,2025-12,Generator failure,35,170.42
+South West,2025-12,Planned maintenance,25,42.64
+South West,2025-12,Rectifier / power-system fault,25,124.33
+South West,2025-12,State agency site sealing (levies),5,244.67000000000002
+South West,2026-01,Access denial (community / landlord),21,539.48
+South West,2026-01,Battery bank failure,12,99.21000000000001
+South West,2026-01,Diesel stock-out,2,7.42
+South West,2026-01,Equipment theft / vandalism,30,528.97
+South West,2026-01,Fibre cut (tenant transmission),126,1550.1
+South West,2026-01,Generator failure,38,156.32
+South West,2026-01,Planned maintenance,33,49.9
+South West,2026-01,Rectifier / power-system fault,22,112.69
+South West,2026-01,State agency site sealing (levies),3,197.88
+South West,2026-02,Access denial (community / landlord),17,546.77
+South West,2026-02,Battery bank failure,12,63.82
+South West,2026-02,Diesel stock-out,2,12.719999999999999
+South West,2026-02,Equipment theft / vandalism,30,373.61
+South West,2026-02,Fibre cut (tenant transmission),122,1292.6299999999999
+South West,2026-02,Generator failure,40,206.0
+South West,2026-02,Planned maintenance,36,64.7
+South West,2026-02,Rectifier / power-system fault,18,86.32
+South West,2026-02,State agency site sealing (levies),1,38.24
+South West,2026-03,Access denial (community / landlord),20,757.41
+South West,2026-03,Battery bank failure,14,119.0
+South West,2026-03,Diesel stock-out,5,56.19
+South West,2026-03,Equipment theft / vandalism,36,690.1
+South West,2026-03,Fibre cut (tenant transmission),125,1405.03
+South West,2026-03,Generator failure,58,338.06
+South West,2026-03,Planned maintenance,34,53.46
+South West,2026-03,Rectifier / power-system fault,27,151.79
+South West,2026-03,State agency site sealing (levies),2,178.29000000000002
+South West,2026-04,Access denial (community / landlord),24,663.06
+South West,2026-04,Battery bank failure,11,68.16
+South West,2026-04,Diesel stock-out,6,43.21
+South West,2026-04,Equipment theft / vandalism,34,550.14
+South West,2026-04,Fibre cut (tenant transmission),142,1407.82
+South West,2026-04,Generator failure,36,193.14000000000001
+South West,2026-04,Planned maintenance,31,47.7
+South West,2026-04,Rectifier / power-system fault,27,153.43
+South West,2026-04,State agency site sealing (levies),3,134.01
+South West,2026-05,Access denial (community / landlord),24,730.7
+South West,2026-05,Battery bank failure,15,85.67
+South West,2026-05,Diesel stock-out,2,19.12
+South West,2026-05,Equipment theft / vandalism,23,384.59
+South West,2026-05,Fibre cut (tenant transmission),136,1474.04
+South West,2026-05,Generator failure,42,275.2
+South West,2026-05,Planned maintenance,35,55.28
+South West,2026-05,Rectifier / power-system fault,21,128.35
+South West,2026-05,State agency site sealing (levies),1,67.86
+South West,2026-06,Access denial (community / landlord),26,700.46
+South West,2026-06,Battery bank failure,18,128.43
+South West,2026-06,Diesel stock-out,2,22.18
+South West,2026-06,Equipment theft / vandalism,22,668.0600000000001
+South West,2026-06,Fibre cut (tenant transmission),147,1516.7
+South West,2026-06,Generator failure,44,302.55
+South West,2026-06,Planned maintenance,38,63.94
+South West,2026-06,Rectifier / power-system fault,24,133.06
+South West,2026-06,State agency site sealing (levies),2,174.45
+South West,2026-07,Access denial (community / landlord),23,819.87
+South West,2026-07,Battery bank failure,19,158.17000000000002
+South West,2026-07,Diesel stock-out,5,33.53
+South West,2026-07,Equipment theft / vandalism,29,437.33
+South West,2026-07,Fibre cut (tenant transmission),144,1714.85
+South West,2026-07,Generator failure,44,246.57
+South West,2026-07,Planned maintenance,35,56.87
+South West,2026-07,Rectifier / power-system fault,23,114.9
+South West,2026-07,State agency site sealing (levies),2,157.67
+South West,2026-08,Access denial (community / landlord),17,364.16
+South West,2026-08,Battery bank failure,11,105.95
+South West,2026-08,Diesel stock-out,2,13.25
+South West,2026-08,Equipment theft / vandalism,29,497.18
+South West,2026-08,Fibre cut (tenant transmission),164,1818.92
+South West,2026-08,Generator failure,38,207.24
+South West,2026-08,Planned maintenance,36,60.61
+South West,2026-08,Rectifier / power-system fault,27,139.43
+South West,2026-09,Access denial (community / landlord),36,1014.68
+South West,2026-09,Battery bank failure,15,111.85
+South West,2026-09,Diesel stock-out,3,39.95
+South West,2026-09,Equipment theft / vandalism,29,622.59
+South West,2026-09,Fibre cut (tenant transmission),144,1664.4
+South West,2026-09,Generator failure,39,260.19
+South West,2026-09,Planned maintenance,21,37.25
+South West,2026-09,Rectifier / power-system fault,32,184.49
+South West,2026-09,State agency site sealing (levies),2,141.17
+South West,2026-10,Access denial (community / landlord),20,690.0600000000001
+South West,2026-10,Battery bank failure,12,101.95
+South West,2026-10,Diesel stock-out,1,0.14
+South West,2026-10,Equipment theft / vandalism,28,603.16
+South West,2026-10,Fibre cut (tenant transmission),155,1680.02
+South West,2026-10,Generator failure,40,215.17000000000002
+South West,2026-10,Planned maintenance,36,54.65
+South West,2026-10,Rectifier / power-system fault,28,165.24
+South West,2026-10,State agency site sealing (levies),2,97.84
+South West,2026-11,Access denial (community / landlord),25,849.99
+South West,2026-11,Battery bank failure,11,94.69
+South West,2026-11,Diesel stock-out,1,0.55
+South West,2026-11,Equipment theft / vandalism,31,476.76
+South West,2026-11,Fibre cut (tenant transmission),152,1674.04
+South West,2026-11,Generator failure,30,139.15
+South West,2026-11,Planned maintenance,27,43.42
+South West,2026-11,Rectifier / power-system fault,20,112.63
+South West,2026-12,Access denial (community / landlord),21,721.11
+South West,2026-12,Battery bank failure,22,158.24
+South West,2026-12,Diesel stock-out,2,19.07
+South West,2026-12,Equipment theft / vandalism,31,632.16
+South West,2026-12,Fibre cut (tenant transmission),146,1965.8
+South West,2026-12,Generator failure,27,159.36
+South West,2026-12,Planned maintenance,35,56.92
+South West,2026-12,Rectifier / power-system fault,25,213.71
+South West,2026-12,State agency site sealing (levies),3,160.49

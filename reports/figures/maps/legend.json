@@ -1,0 +1,50 @@
+{
+ "margin": {
+  "label": "EBITDA margin 2026",
+  "lo": "65%",
+  "hi": "53%",
+  "rev": true
+ },
+ "litres": {
+  "label": "Litres per site per month",
+  "lo": "673 L",
+  "hi": "1,245 L",
+  "rev": false
+ },
+ "fuel": {
+  "label": "Unexplained diesel per site, 2026",
+  "lo": "₦0.8m",
+  "hi": "₦2.2m",
+  "rev": false
+ },
+ "avail": {
+  "label": "Availability 2026",
+  "lo": "99.92%",
+  "hi": "99.63%",
+  "rev": true
+ },
+ "security": {
+  "label": "Theft, vandalism & access denial per 100 sites/yr",
+  "lo": "19",
+  "hi": "102",
+  "rev": false
+ },
+ "tenancy": {
+  "label": "Tenants per tower",
+  "lo": "1.56×",
+  "hi": "2.17×",
+  "rev": false
+ },
+ "solar": {
+  "label": "Sites where solar pays back",
+  "lo": "10",
+  "hi": "85",
+  "rev": false
+ },
+ "risk": {
+  "label": "Mean generator-failure risk",
+  "lo": "1.9%",
+  "hi": "5.1%",
+  "rev": false
+ }
+}

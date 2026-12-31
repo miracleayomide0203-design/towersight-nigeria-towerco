@@ -1,0 +1,94 @@
+{
+  "theft": {
+    "test_months": [
+      "2026-01",
+      "2026-12"
+    ],
+    "test_site_months": 59262,
+    "positives": 7658,
+    "review_share_pct": 5,
+    "results": {
+      "Engineering rule: >12% and >80 L unexplained (recommended)": {
+        "flagged": 4432,
+        "precision": 0.6929151624548736,
+        "recall": 0.40101854270044396,
+        "litres_caught_share": 0.7564637654508274,
+        "roc_auc": null,
+        "pr_auc": null
+      },
+      "Isolation Forest, top 5% of site-months": {
+        "flagged": 2963,
+        "precision": 0.6034424569692879,
+        "recall": 0.23348132671715852,
+        "litres_caught_share": 0.3526834683893315,
+        "roc_auc": 0.9543120117444599,
+        "pr_auc": 0.6453218674328844
+      },
+      "Litres-ranked score, top 5% of site-months": {
+        "flagged": 2963,
+        "precision": 0.5406682416469795,
+        "recall": 0.2091930007834944,
+        "litres_caught_share": 0.4629473386229036,
+        "roc_auc": 0.9319347565664139,
+        "pr_auc": 0.5213351183592043
+      }
+    }
+  },
+  "gen_failure": {
+    "train": "Jan 2024 - Sep 2025 (+ validation Oct 2025 - Feb 2026)",
+    "test": "Mar - Nov 2026",
+    "results": {
+      "Logistic regression": {
+        "roc_auc": 0.8030824136400269,
+        "pr_auc": 0.15864934466780814,
+        "base_rate": 0.033933333333333336,
+        "precision_top10": 0.16066666666666668,
+        "recall_top10": 0.47347740667976423,
+        "lift_top10": 4.734774066797643
+      },
+      "Gradient boosting": {
+        "roc_auc": 0.808388554700777,
+        "pr_auc": 0.16280061757590256,
+        "base_rate": 0.033933333333333336,
+        "precision_top10": 0.16311111111111112,
+        "recall_top10": 0.48068107400130977,
+        "lift_top10": 4.8068107400130975
+      }
+    },
+    "features": [
+      "dg_run_hours",
+      "dg_h_3m",
+      "pm_coverage",
+      "est_hours_since_pm",
+      "fail_6m",
+      "gen_age",
+      "avg_load_kw",
+      "z_North Central",
+      "z_North East",
+      "z_North West",
+      "z_South East",
+      "z_South South",
+      "z_South West"
+    ]
+  },
+  "forecast": {
+    "test": "Jul - Dec 2026 (6 months x 6 zones)",
+    "results": {
+      "Gradient boosting (lags + month)": {
+        "MAE": 22918.536546542873,
+        "MAPE": 2.907858913793626,
+        "bias_pct": -0.7059012514064803
+      },
+      "Last month (naive)": {
+        "MAE": 33695.555555555555,
+        "MAPE": 4.395528440882989,
+        "bias_pct": 0.10457824584120083
+      },
+      "Same month last year": {
+        "MAE": 24082.777777777777,
+        "MAPE": 3.086824947889512,
+        "bias_pct": 1.6689264823303578
+      }
+    }
+  }
+}

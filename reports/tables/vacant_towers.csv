@@ -1,0 +1,27 @@
+site_id,state,zone,power_config,opex_ltm
+NVC-00263,Imo,South East,DG only (off-grid),50268193.652
+NVC-00506,Delta,South South,DG only (off-grid),47314013.988000005
+NVC-02322,Lagos,South West,DG only (off-grid),45087036.861999996
+NVC-00824,Kaduna,North West,DG only (off-grid),44497204.546000004
+NVC-03493,Plateau,North Central,DG only (off-grid),43677639.772
+NVC-01518,Edo,South South,Grid + DG + battery,42120522.42
+NVC-01513,Kebbi,North West,DG only (off-grid),40743100.528
+NVC-03533,Benue,North Central,DG only (off-grid),40127465.038
+NVC-02369,Niger,North Central,Grid + DG,39098934.064
+NVC-03229,Rivers,South South,Grid + DG,38875247.986
+NVC-03024,Taraba,North East,Grid + DG,36957998.116000004
+NVC-00457,Jigawa,North West,Grid + DG,36548902.342
+NVC-02345,Gombe,North East,Grid + DG,35607312.204
+NVC-03842,Rivers,South South,Grid + DG + battery,35129825.23
+NVC-02530,Ogun,South West,Grid + DG + battery,33401842.740000002
+NVC-04771,Imo,South East,Grid + DG,30962131.422
+NVC-03381,Akwa Ibom,South South,Grid + DG + battery,30286083.668
+NVC-03256,FCT,North Central,Grid + DG,30055172.35
+NVC-04905,Kwara,North Central,Grid + DG,29361654.748
+NVC-04021,FCT,North Central,Grid + DG,29310796.51
+NVC-03927,Lagos,South West,Grid + DG,28091471.14
+NVC-02143,Kano,North West,Solar hybrid (off-grid),24212312.474
+NVC-04106,Cross River,South South,Solar hybrid (off-grid),24062043.506
+NVC-01465,Katsina,North West,DG only (off-grid),21674148.36
+NVC-01070,Kwara,North Central,DG only (off-grid),17853922.084
+NVC-02774,Niger,North Central,DG only (off-grid),10435208.3

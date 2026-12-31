@@ -1,0 +1,7 @@
+{
+  "duplicate_delivery_tickets": 320,
+  "state_name_variants": 180,
+  "negative_invoiced_litres": 60,
+  "implausible_incident_durations": 40,
+  "sensor_offline_site_months": 1423
+}

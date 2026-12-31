@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TowerSight · Nigeria Towerco Command Centre · Olumuyiwa Ayomide Olorunfemi</title>
+<meta name="description" content="TowerSight: a command centre for a fictional 5,000-site Nigerian tower company. Diesel, fuel integrity, uptime and SLA, outages and security, tenancy, solar ROI and predictive risk, mapped across all 36 states and the FCT. Synthetic site data anchored to NBS, CBN and NCC figures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pk:#EC4899;--vi:#7C3AED;--am:#D97706;--sk:#0284C7;--gr:#16A34A;--rd:#E11D48;--deep:#2A0E5E;--ink:#3B2A5A;--mut:#8C80A6;--line:rgba(124,58,237,.10);--glass:rgba(255,255,255,.66)}
+*{box-sizing:border-box;min-width:0}
+html{background:#F3ECFC}
+body{margin:0;color:var(--ink);font:13.5px/1.5 "DM Sans",system-ui,sans-serif;min-height:100vh;overflow-x:clip;
+ background:radial-gradient(900px 520px at 78% -8%,rgba(249,168,212,.55),transparent 62%),radial-gradient(760px 520px at 6% 18%,rgba(196,181,253,.55),transparent 60%),radial-gradient(700px 600px at 50% 110%,rgba(251,207,232,.6),transparent 60%),#F5EFFD}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(124,58,237,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(124,58,237,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 75%)}
+h1,h2,h3,.num{font-family:Poppins,"DM Sans",sans-serif}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+button,select{font:inherit}
+.app{display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;padding:18px 22px 18px 18px;min-height:100vh;position:relative}
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr);padding:10px;gap:12px}}
+</style>
+</head>
+<body>
+<style>
+.rail{position:sticky;top:18px;height:calc(100vh - 36px);background:var(--glass);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.85);border-radius:28px;display:flex;flex-direction:column;align-items:center;padding:16px 8px;gap:6px;box-shadow:0 18px 40px rgba(124,58,237,.10)}
+.mark{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:conic-gradient(from 210deg,#EC4899,#7C3AED,#EC4899);box-shadow:0 10px 24px rgba(236,72,153,.35);margin-bottom:12px;flex:none}
+.rail a{width:66px;padding:9px 4px 7px;border-radius:18px;display:flex;flex-direction:column;align-items:center;gap:4px;color:#6E5F8E;text-decoration:none;font-size:10.5px;font-weight:600;line-height:1.15;text-align:center;position:relative}
+.rail a svg{width:20px;height:20px}
+.rail a:hover{background:rgba(236,72,153,.08);color:var(--deep)}
+.rail a.on{background:linear-gradient(160deg,#FBCFE8,#DDD6FE);color:var(--deep);box-shadow:inset 0 0 0 1px rgba(255,255,255,.9),0 8px 18px rgba(236,72,153,.22)}
+.rail a.on:before{content:"";position:absolute;left:-9px;top:14px;bottom:14px;width:4px;border-radius:4px;background:linear-gradient(#EC4899,#7C3AED)}
+.rail .sp{flex:1}
+.rail button{width:48px;height:48px;border-radius:16px;border:1px solid #FBCFE8;background:#fff;color:#BE185D;cursor:pointer;display:grid;place-items:center;flex:none}
+@media(max-width:900px){.rail{position:sticky;top:6px;z-index:20;height:auto;flex-direction:row;overflow-x:auto;padding:6px;border-radius:20px;max-width:calc(100vw - 20px)}.mark{width:38px;height:38px;margin:0 4px 0 2px;border-radius:12px}.rail a{flex:none;width:auto;flex-direction:row;padding:8px 11px;font-size:12px;gap:6px;border-radius:14px}.rail a br{display:none}.rail a.on:before{display:none}.rail .sp,.rail button{display:none}}
+</style>
+<div class="app">
+<nav class="rail" id="rail" aria-label="Pages">
+ <div class="mark" title="TowerSight"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 4l4.2 17M12 4L7.8 21M9.4 15h5.2"/><path d="M5.5 7.5a9 9 0 0 0 0 9M18.5 7.5a9 9 0 0 1 0 9" opacity=".8"/><circle cx="12" cy="4" r="1.6" fill="#fff"/></svg></div>
+ <div id="nav" style="display:contents"></div><div class="sp"></div>
+ <button id="aboutBtn" title="About this platform" aria-label="About this platform"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg></button>
+</nav>
+<main>
+<style>
+.hdr{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:2px 0 16px}
+.crumb{font-size:12px;font-weight:600;color:#9A8DB6;letter-spacing:.4px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.crumb b{color:#BE185D}
+.live{display:inline-flex;align-items:center;gap:6px;background:rgba(22,163,74,.1);color:#15803D;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:700}
+.live i{width:7px;height:7px;border-radius:50%;background:#16A34A;box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
+.hdr h1{margin:6px 0 4px;font-size:31px;line-height:1.12;font-weight:800;letter-spacing:-.6px;background:linear-gradient(90deg,#2A0E5E,#7C3AED 55%,#DB2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hdr p{margin:0;color:var(--mut);max-width:780px;font-size:14px}
+.right{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.me{display:flex;align-items:center;gap:11px;background:var(--glass);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:7px 16px 7px 7px;box-shadow:0 10px 24px rgba(124,58,237,.08)}
+.av{width:40px;height:40px;border-radius:14px;background:linear-gradient(135deg,#EC4899,#7C3AED);display:grid;place-items:center;color:#fff;font:800 14px Poppins,sans-serif;flex:none}
+.me small{display:block;font-size:10px;letter-spacing:1.2px;color:#A497BF;font-weight:700}.me b{font:700 13.5px Poppins,sans-serif;color:var(--deep)}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pill{display:flex;align-items:center;gap:6px;background:var(--glass);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:4px 8px 4px 13px;color:#8C80A6;font-weight:600;box-shadow:0 6px 16px rgba(124,58,237,.06)}
+.pill select{border:0;background:transparent;color:var(--deep);font-weight:700;padding:7px 2px;outline:0;cursor:pointer}
+.seg{display:flex;background:var(--glass);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:4px;gap:2px;box-shadow:0 6px 16px rgba(124,58,237,.06)}
+.seg button{border:0;background:transparent;border-radius:12px;padding:7px 12px;font-weight:700;color:#8C80A6;cursor:pointer}
+.seg button.on{background:linear-gradient(135deg,#EC4899,#A855F7);color:#fff;box-shadow:0 6px 14px rgba(236,72,153,.3)}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--pk);outline-offset:2px}
+@media(max-width:900px){.right{align-items:stretch;width:100%}.ctl{justify-content:flex-start}.hdr h1{font-size:24px}}
+</style>
+<header class="hdr">
+ <div><div class="crumb">NOVACREST TOWERS NIGERIA <span>›</span> <b>TOWERSIGHT</b> <span class="live"><i></i>Data to Dec 2026</span></div><h1 id="title"></h1><p id="sub"></p></div>
+ <div class="right">
+  <div class="me"><div class="av">OO</div><div><small>DESIGNED &amp; BUILT BY</small><b>Olumuyiwa Ayomide Olorunfemi</b></div></div>
+  <div class="ctl"><div class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Zone<select id="fZone" aria-label="Zone"></select></div><div class="seg" id="fPer" role="group" aria-label="Period"></div></div>
+ </div>
+</header>
+<style>
+.g{display:grid;gap:16px;margin-bottom:16px}
+.k4{grid-template-columns:repeat(4,minmax(0,1fr))}.c21{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}.c12{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.c11{grid-template-columns:repeat(2,minmax(0,1fr))}.c32{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.c23{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1180px){.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.c21,.c12,.c32,.c23,.c3{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.k4,.c11{grid-template-columns:minmax(0,1fr)}}
+.card{position:relative;background:var(--glass);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.9);border-radius:26px;padding:18px 20px;box-shadow:0 18px 40px rgba(124,58,237,.08),inset 0 1px 0 rgba(255,255,255,.8)}
+.card h3{margin:0;font-size:15.5px;font-weight:700;color:var(--deep);letter-spacing:-.2px;display:flex;align-items:center;gap:8px}
+.card h3 .tg{font:700 10px "DM Sans";letter-spacing:.8px;color:#BE185D;background:#FCE7F3;border-radius:999px;padding:2px 8px}
+.card .q{color:var(--mut);font-size:12px;margin:3px 0 10px}
+.kpi{padding:16px 18px 0;overflow:hidden}
+.kpi .top{display:flex;align-items:center;gap:10px}
+.ki{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none}.ki svg{width:17px;height:17px}
+.kpi .l{font-weight:600;font-size:12.5px;color:#5E4F80}
+.kpi .v{font:800 26px/1.1 Poppins,sans-serif;color:var(--deep);letter-spacing:-.6px;margin:10px 0 4px}
+.kpi .d{font-size:11.5px;color:var(--mut);min-height:34px}
+.chip{display:inline-block;border-radius:999px;padding:1px 8px;font-weight:700;font-size:11px;margin-right:5px}.chip.up{background:#DCFCE7;color:#15803D}.chip.dn{background:#FFE4E6;color:#BE123C}
+.kpi svg.sp{display:block;width:calc(100% + 36px);margin:4px -18px 0;height:46px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:11.5px;color:#5E4F80;margin:0 0 6px}.legend span{display:inline-flex;align-items:center;gap:6px}.legend i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.chart{display:block;width:100%;overflow:visible}
+.tip{position:fixed;z-index:50;pointer-events:none;display:none;background:rgba(42,14,94,.94);color:#fff;border-radius:14px;padding:9px 12px;font-size:12px;box-shadow:0 14px 32px rgba(42,14,94,.3);max-width:290px}
+.tip b{color:#FBCFE8}
+table{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:12.5px}
+th{text-align:left;color:#A497BF;font-weight:700;font-size:10.8px;letter-spacing:.6px;text-transform:uppercase;padding:2px 10px}
+td{padding:9px 10px;background:rgba(255,255,255,.7);font-variant-numeric:tabular-nums}
+td:first-child{border-radius:12px 0 0 12px}td:last-child{border-radius:0 12px 12px 0}
+td.r,th.r{text-align:right}
+.b{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
+.b-g{background:#DCFCE7;color:#15803D}.b-a{background:#FFEDD5;color:#C2410C}.b-r{background:#FFE4E6;color:#BE123C}.b-v{background:#EDE9FE;color:#6D28D9}
+.scroll{overflow-x:auto}
+.bars .row{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,2fr) 104px;gap:12px;align-items:center;padding:6px 0;font-size:12.5px}
+.bars .tr{height:12px;border-radius:999px;background:rgba(221,214,254,.55);overflow:hidden}.bars .tr div{height:100%;border-radius:999px}
+.bars .n{text-align:right;font:700 13px Poppins,sans-serif;color:var(--deep)}.bars .n small{display:block;font:500 11px "DM Sans";color:var(--mut)}
+.insight{display:grid;grid-template-columns:42px minmax(0,1fr);gap:14px;align-items:start;background:linear-gradient(120deg,rgba(42,14,94,.95),rgba(124,58,237,.92) 60%,rgba(219,39,119,.9));color:#F5EFFF;border-radius:24px;padding:16px 20px;margin-bottom:16px;box-shadow:0 18px 40px rgba(124,58,237,.25)}
+.insight .ib{width:42px;height:42px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center}.insight .ib svg{width:20px;height:20px}
+.insight b{color:#fff;font-family:Poppins}.insight p{margin:0;font-size:13px}
+.alerts .a{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:11px;align-items:center;padding:9px 0;border-bottom:1px dashed rgba(124,58,237,.16)}
+.alerts .a:last-child{border-bottom:0}.alerts .ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center}.alerts .ic svg{width:17px;height:17px}
+.alerts b{display:block;color:var(--deep);font-size:13px}.alerts span{color:var(--mut);font-size:12px}.alerts em{font:800 13.5px Poppins;font-style:normal;color:var(--deep);white-space:nowrap}
+.donut{display:grid;grid-template-columns:176px minmax(0,1fr);gap:14px;align-items:center}
+@media(max-width:520px){.donut{grid-template-columns:minmax(0,1fr)}}
+.dl .row{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:8px;align-items:center;padding:5px 0;font-size:12.3px}.dl i{width:9px;height:9px;border-radius:3px}.dl b{font-family:Poppins;color:var(--deep)}
+.maplg{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--mut);margin-top:6px;flex-wrap:wrap}
+.maplg .bar{width:140px;height:9px;border-radius:999px}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:22px}
+@media(max-width:1180px){.hero{grid-template-columns:minmax(0,1fr)}}
+.gauges{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gbox{background:rgba(255,255,255,.62);border-radius:20px;padding:10px 8px 8px;text-align:center}
+.gbox .gl{font-size:11.5px;font-weight:700;color:#5E4F80;margin-top:-4px}
+.hm{display:grid;gap:3px;font-size:10px}.hm div{height:16px;border-radius:5px}.hm .lb{background:none;color:var(--mut);display:flex;align-items:center}
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#A497BF;font-size:11.5px;padding:4px 4px 8px}
+.foot a{color:#BE185D;font-weight:700}
+.modal{position:fixed;inset:0;background:rgba(42,14,94,.38);backdrop-filter:blur(4px);display:none;place-items:center;z-index:60;padding:16px}
+.modal .box{background:#fff;border-radius:26px;max-width:660px;padding:26px;max-height:88vh;overflow:auto}
+.modal h2{margin:0 0 8px;color:var(--deep)}.modal p{color:#5E4F80}.modal button{border:0;border-radius:14px;padding:10px 18px;font-weight:700;color:#fff;background:linear-gradient(135deg,#EC4899,#A855F7);cursor:pointer}
+</style>
+<div id="page"></div>
+<div class="foot"><span>TowerSight · Novacrest Towers Nigeria is fictional and site-level data is synthetic; market anchors are public (NBS, CBN, NCC). State boundaries: geoBoundaries / GRID3, CC BY 4.0. Built by Olumuyiwa Ayomide Olorunfemi.</span><span><a href="https://github.com/miracleayomide0203-design/towersight-nigeria-towerco" target="_blank" rel="noopener">Source code &amp; methodology</a></span></div>
+</main>
+</div>
+<div class="tip" id="tip"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="box">
+<h2 id="mt">About TowerSight</h2>
+<p>A towerco command centre built by <b>Olumuyiwa Ayomide Olorunfemi</b> for <b>Novacrest Towers Nigeria</b>, a fictional tower company with 5,000 sites across all 36 states and the FCT, serving MTN, Airtel, Globacom, T2 and ISP/5G tenants from January 2024 to December 2026.</p>
+<p>Every site, tenancy, fuel delivery and incident is <b>synthetic</b>, simulated day by day: grid supply, solar and battery cover, generator hours, fuel burn, tank level, refuels, theft, generator wear and failures. The scale is anchored to public figures: NBS diesel retail prices, the CBN official naira rate, 40–50% of tower sites off-grid, about 1,000 litres of diesel per site per month, NCC fibre-cut and vandalism patterns, and the 2024-style lease structure (USD, NGN and diesel-indexed fee components).</p>
+<p>SLA: 99.95% monthly power availability per tenancy, with tiered service credits. Unit costs and fees are illustrative. State boundaries: geoBoundaries (GRID3), CC BY 4.0. Nothing here describes any real company's results.</p>
+<button id="closeM">Close</button></div></div>
+<script src="data.js"></script>
+<script>
+const PK='#EC4899',VI='#7C3AED',AM='#D97706',SK='#0284C7',GR='#16A34A',RD='#E11D48',DEEP='#2A0E5E',MUT='#8C80A6',LIL='#C4B5FD';
+const TC={MTN:VI,Airtel:PK,Globacom:AM,T2:SK,'ISP / 5G':GR};
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sum=a=>a.reduce((x,y)=>x+(+y||0),0),fmt=v=>Math.round(v).toLocaleString('en-US');
+const N=(v,d=1)=>{const a=Math.abs(v);return a>=1e12?(v/1e12).toFixed(2)+'tn':a>=1e9?(v/1e9).toFixed(a>=1e11?0:d)+'bn':a>=1e6?(v/1e6).toFixed(d)+'m':a>=1e3?(v/1e3).toFixed(a>=1e4?0:1)+'k':(+v).toFixed(a<10&&v%1?1:0)};
+const NG=v=>'₦'+N(v),pc=(v,d=1)=>v==null||!isFinite(v)?'n/a':(+v).toFixed(d).replace(/^-(0(\.0+)?)$/,'$1')+'%';
+const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],ml=m=>MN[+m.slice(5,7)-1]+' '+m.slice(2,4);
+const M=D.months,Z=D.zones,tip=$('tip');
+const EV={'2024-08':'MTN lease reset adds diesel index','2025-02':'Lagos diesel truckers strike','2025-08':'Union blocks diesel to towers','2026-05':'Diesel hits ₦3,277/L (NBS)'};
+function showTip(e,h){tip.innerHTML=h;tip.style.display='block';tip.style.left=Math.min(e.clientX+16,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=Math.min(e.clientY+16,innerHeight-tip.offsetHeight-8)+'px'}
+const hideTip=()=>tip.style.display='none';
+const IC={home:'<path d="M3 11l9-8 9 8v10H3z"/><path d="M9 21v-6h6v6"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',drop:'<path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12z"/>',shield:'<path d="M12 3l8 3v6c0 4.5-3.2 8.2-8 9-4.8-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>',alert:'<path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17h.01"/>',users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20c0-2.8-1.6-5.2-4-6"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',ai:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',money:'<rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.8"/>',tower:'<path d="M12 3l4 18M12 3L8 21M9.6 14h4.8M5 7a10 10 0 0 0 0 10M19 7a10 10 0 0 1 0 10"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',gauge:'<path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 14l4-5"/>',wrench:'<path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 1 5.4-5.4l-2.5 2.5-2.1-.4-.4-2.1z"/>',bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/>'};
+const svgI=(k,c='currentColor',w=2)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>`;
+const KBG={vi:['#EDE9FE',VI],pk:['#FCE7F3',PK],am:['#FEF3C7',AM],sk:['#E0F2FE',SK],gr:['#DCFCE7',GR],rd:['#FFE4E6',RD]};
+const PAGES=[['exec','Command Centre','home','Is the tower business making money, where is it leaking, and which states need attention now?'],['energy','Energy & Diesel','bolt','Where site power comes from, what it costs, and how exposed the business is to the diesel price.'],['fuel','Fuel Integrity','drop','Litres generators should have burned, against what tank sensors and vendor invoices show.'],['sla','Uptime & SLA','shield','Power availability against the 99.95% tenant SLA, and the service credits each shortfall costs.'],['outages','Outages & Security','alert','Why sites go down, where and when, separating towerco faults from third-party events.'],['tenancy','Tenancy & Revenue','users','How the portfolio earns: tenants, colocation, empty towers and the USD / NGN / diesel fee mix.'],['solar','Solar ROI','sun','Measured diesel savings from converted sites, and the next sites worth converting.'],['predict','Predictive & Risk','ai','Next month\'s generator failures, diesel demand and the data-trust checks behind every number.']];
+$('nav').innerHTML=PAGES.map(p=>`<a href="#${p[0]}" data-p="${p[0]}" title="${esc(p[1])}">${svgI(p[2])}<span>${p[1].replace(' & ','<br>& ')}</span></a>`).join('');
+$('fZone').innerHTML='<option value="ALL">All zones</option>'+Z.map(z=>`<option>${esc(z)}</option>`).join('');
+const PER=[['3M',3],['6M',6],['12M',12],['36M',36]];let per=12;
+$('fPer').innerHTML=PER.map(p=>`<button data-n="${p[1]}" class="${p[1]===12?'on':''}">${p[0]}</button>`).join('');
+$('fPer').onclick=e=>{const b=e.target.closest('button');if(!b)return;per=+b.dataset.n;[...$('fPer').children].forEach(x=>x.classList.toggle('on',x===b));render()};
+const zones=()=>$('fZone').value==='ALL'?Z:[$('fZone').value];
+const rng=()=>[M.length-per,M.length],prv=()=>per<36?[M.length-2*per,M.length-per]:null;
+const ser=(k,a,b,src=D.fact)=>M.slice(a,b).map((_,i)=>sum(zones().map(z=>src[k][z][a+i])));
+function agg(r){if(!r)return null;const t=k=>sum(ser(k,r[0],r[1])),o={};['revenue','penalty','opex','ebitda','diesel_cost','grid_cost','maint','security','vandal','rent','levies','litres_inv','litres_used','litres_exp','litres_unexpl','grid_h','solar_h','batt_h','dg_h','hours','down_ch','down_ex','breaches','incidents','dg_fail','rev_usd','rev_ngn','rev_dsl','flagged','sites','tenancies'].forEach(k=>o[k]=t(k));
+ const n=r[1]-r[0];o.sitesAvg=o.sites/n;o.tenAvg=o.tenancies/n;o.avail=100*(1-o.down_ch/o.hours);o.margin=100*o.ebitda/o.revenue;o.lpsm=o.litres_inv/o.sites;o.breachShare=100*o.breaches/o.sites;o.unexplVal=o.litres_unexpl*(o.diesel_cost/o.litres_inv);return o}
+const scope=()=>`${$('fZone').value==='ALL'?'All zones':esc($('fZone').value)} · last ${per} months`;
+const FULL='All zones · Jan 2024 – Dec 2026',LTM='All zones · 2026';
+const zst=()=>$('fZone').value==='ALL'?null:$('fZone').value;
+/* ===== primitives ===== */
+let gid=0;
+function frame(el,h){const W=Math.max(260,el.clientWidth||600);el.innerHTML=`<svg class="chart" width="${W}" height="${h}" viewBox="0 0 ${W} ${h}" role="img"></svg>`;return [el.firstChild,W]}
+function ticks(lo,hi,n=5){const sp=hi-lo||1,st=Math.pow(10,Math.floor(Math.log10(sp/n))),e=sp/n/st,s=st*(e>=7.5?10:e>=3.5?5:e>=1.5?2:1),o=[];for(let v=Math.ceil(lo/s)*s;v<=hi+1e-9;v+=s)o.push(+v.toFixed(10));return o}
+const smooth=P=>{if(P.length<3)return 'M'+P.map(p=>p.join(',')).join('L');let d=`M${P[0][0]},${P[0][1]}`;for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;d+=`C${p1[0]+(p2[0]-p0[0])/6},${p1[1]+(p2[1]-p0[1])/6} ${p2[0]-(p3[0]-p1[0])/6},${p2[1]-(p3[1]-p1[1])/6} ${p2[0]},${p2[1]}`}return d};
+const glow=(id,c)=>`<filter id="${id}" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feFlood flood-color="${c}" flood-opacity=".5"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+function evFlags(xs,X,T,ih,L,iw){let g='',k=0;xs.forEach((m,i)=>{if(EV[m]){const xx=X(i),lab=EV[m],w=Math.min(190,lab.length*5.5+18),left=Math.max(L,Math.min(xx-w/2,L+iw-w));g+=`<line x1="${xx}" x2="${xx}" y1="${T-2}" y2="${T+ih}" stroke="${DEEP}" stroke-opacity=".28" stroke-dasharray="2 3"/><circle cx="${xx}" cy="${T-2}" r="3.5" fill="${DEEP}"/><rect x="${left}" y="${2+(k%2)*14}" width="${w}" height="15" rx="7.5" fill="${DEEP}" opacity=".9"/><text x="${left+w/2}" y="${12.6+(k%2)*14}" text-anchor="middle" font-size="9.6" font-weight="600" fill="#fff">${esc(lab)}</text>`;k++}});return g}
+/* line: event annotations, target line, target band, ghost (prior-period) line, end-value badge */
+function line(el,{x,series,h=260,yf=N,ymin=null,ymax=null,xl=ml,area=true,ref=null,xt=7,stack=false,events=false,ghost=null,endLabel=true}){
+ const [svg,W]=frame(el,h),L=52,R=endLabel?68:14,T=events?34:14,B=26,iw=W-L-R,ih=h-T-B;
+ let S=series;if(stack){let base=x.map(()=>0);S=series.map(s=>{const lo=base.slice(),hi=base.map((b,i)=>b+(s.v[i]||0));base=hi;return {...s,lo,v:hi}})}
+ let vals=S.flatMap(s=>s.v).filter(v=>v!=null);if(ref)vals.push(ref.v);if(ghost)vals=vals.concat(ghost.v.filter(v=>v!=null));
+ let lo=ymin??Math.min(...vals),hi=ymax??Math.max(...vals);if(ymin==null)lo-=(hi-lo)*.12;if(ymax==null)hi+=(hi-lo)*.1;const tk=ticks(lo,hi,5);lo=Math.min(lo,tk[0]);hi=Math.max(hi,tk[tk.length-1]);
+ const X=i=>L+(x.length<2?iw/2:i*iw/(x.length-1)),Y=v=>T+ih-(v-lo)/(hi-lo)*ih;
+ const gl='gl'+(gid++);let g=`<defs>${glow(gl,S[0].c)}</defs>`;
+ g+=tk.map(t=>`<line x1="${L}" x2="${L+iw}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E9E1F7"/><text x="${L-9}" y="${Y(t)+4}" text-anchor="end" font-size="10.5" fill="${MUT}">${yf(t)}</text>`).join('');
+ const ev=Math.max(1,Math.ceil(x.length/xt));g+=x.map((v,i)=>i%ev===0?`<text x="${X(i)}" y="${h-6}" text-anchor="middle" font-size="10.5" fill="${MUT}">${esc(xl(v))}</text>`:'').join('');
+ if(ref)g+=`<line x1="${L}" x2="${L+iw}" y1="${Y(ref.v)}" y2="${Y(ref.v)}" stroke="${RD}" stroke-width="1.6" stroke-dasharray="7 5"/><rect x="${L+iw-88}" y="${Y(ref.v)-20}" width="88" height="16" rx="8" fill="${RD}"/><text x="${L+iw-44}" y="${Y(ref.v)-8.5}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${esc(ref.t)}</text>`;
+ if(events)g+=evFlags(x,X,T,ih,L,iw);
+ if(ghost){const P=ghost.v.map((v,i)=>v==null?null:[X(i),Y(v)]).filter(Boolean);if(P.length>1)g+=`<path d="${smooth(P)}" fill="none" stroke="${LIL}" stroke-width="2.2" stroke-dasharray="5 5"/>`}
+ S.slice().reverse().forEach((s,ri)=>{const P=s.v.map((v,i)=>v==null?null:[X(i),Y(v)]).filter(Boolean);if(!P.length)return;const id='a'+(gid++);
+  if(stack){const Lo=s.lo.map((v,i)=>[X(i),Y(v)]).reverse();g+=`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${s.c}" stop-opacity=".95"/><stop offset="1" stop-color="${s.c}" stop-opacity=".62"/></linearGradient></defs><path d="${smooth(P)}L${Lo.map(p=>p.join(',')).join('L')}Z" fill="url(#${id})"/>`}
+  else{if(area&&s.fill!==false)g+=`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${s.c}" stop-opacity=".32"/><stop offset="1" stop-color="${s.c}" stop-opacity="0"/></linearGradient></defs><path d="${smooth(P)}L${P[P.length-1][0]},${T+ih}L${P[0][0]},${T+ih}Z" fill="url(#${id})"/>`;
+   g+=`<path d="${smooth(P)}" fill="none" stroke="${s.c}" stroke-width="${s.w||2.8}" ${s.dash?'stroke-dasharray="6 5"':''} stroke-linecap="round" ${ri===S.length-1&&!s.dash?`filter="url(#${gl})"`:''}/>`}});
+ if(endLabel&&!stack){const used=[];S.forEach(s=>{let i=s.v.length-1;while(i>=0&&s.v[i]==null)i--;if(i<0)return;const xx=X(i);let yy=Y(s.v[i]);used.forEach(u=>{if(Math.abs(u-yy)<20)yy=u+(yy>=u?20:-20)});used.push(yy);const t=yf(s.v[i]),w=t.length*6.3+14;g+=`<circle cx="${xx}" cy="${Y(s.v[i])}" r="5" fill="#fff" stroke="${s.c}" stroke-width="3"/><rect x="${xx+8}" y="${yy-10}" width="${w}" height="20" rx="10" fill="${s.c}"/><text x="${xx+8+w/2}" y="${yy+4}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">${t}</text>`})}
+ if(stack&&endLabel){S.forEach(s=>{const i=x.length-1,mid=(s.v[i]+s.lo[i])/2;if(s.v[i]-s.lo[i]>(hi-lo)*.05)g+=`<text x="${X(i)+8}" y="${Y(mid)+4}" font-size="10.5" font-weight="700" fill="${s.c}">${yf(s.v[i]-s.lo[i])}</text>`})}
+ g+=`<line class="xh" y1="${T}" y2="${T+ih}" stroke="${VI}" stroke-opacity=".35" opacity="0"/><g class="dots"></g><rect class="hit" x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent"/>`;svg.innerHTML=g;
+ const hit=svg.querySelector('.hit'),xh=svg.querySelector('.xh'),dots=svg.querySelector('.dots');
+ hit.onmousemove=e=>{const r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(x.length-1,Math.round((e.clientX-r.left-L)/iw*(x.length-1))));xh.setAttribute('x1',X(i));xh.setAttribute('x2',X(i));xh.setAttribute('opacity','1');
+  dots.innerHTML=S.map(s=>s.v[i]==null?'':`<circle cx="${X(i)}" cy="${Y(s.v[i])}" r="5" fill="#fff" stroke="${s.c}" stroke-width="2.5"/>`).join('');
+  showTip(e,`<b>${esc(xl(x[i]))}</b>${EV[x[i]]?'<br>⚑ '+esc(EV[x[i]]):''}<br>`+series.map(s=>s.v[i]==null?'':`<span style="color:${s.c}">●</span> ${esc(s.n)}: <b>${yf(s.v[i])}</b>`).join('<br>')+(ghost&&ghost.v[i]!=null?`<br><span style="color:${LIL}">●</span> ${esc(ghost.n)}: <b>${yf(ghost.v[i])}</b>`:''))};
+ hit.onmouseleave=()=>{hideTip();xh.setAttribute('opacity','0');dots.innerHTML=''}}
+function cols(el,{cats,series,h=250,yf=N,stack=false,labels=false,xl=c=>c,xt=12,cs=null,events=false}){
+ const [svg,W]=frame(el,h),L=52,R=10,T=events?34:20,B=28,iw=W-L-R,ih=h-T-B;
+ const tv=cats.map((_,i)=>stack?sum(series.map(s=>Math.max(0,s.v[i]))):Math.max(...series.map(s=>s.v[i])));
+ const tk=ticks(0,Math.max(...tv)*1.16,5),hi=tk[tk.length-1],Y=v=>T+ih-v/hi*ih,bw=iw/cats.length;
+ let g=tk.map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E9E1F7"/><text x="${L-9}" y="${Y(t)+4}" text-anchor="end" font-size="10.5" fill="${MUT}">${yf(t)}</text>`).join('');
+ if(events)g+=evFlags(cats,i=>L+i*bw+bw/2,T,ih,L,iw);
+ const ev=Math.max(1,Math.ceil(cats.length/xt));
+ cats.forEach((c,i)=>{let base=0;const gw=Math.min(bw*.6,44),x0=L+i*bw+(bw-gw)/2;
+  series.forEach((s,j)=>{const v=s.v[i]||0;let x,y,hh,w;if(stack){y=Y(base+v);hh=Y(base)-Y(base+v);x=x0;w=gw;base+=v}else{w=gw/series.length;x=x0+j*w;y=Y(v);hh=Y(0)-Y(v)}
+   const col=cs?cs[i]:s.c,id='b'+(gid++);g+=`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}"/><stop offset="1" stop-color="${col}" stop-opacity=".45"/></linearGradient></defs><rect x="${x+1.5}" y="${y}" width="${Math.max(1,w-3)}" height="${Math.max(0,hh-(stack?2:0))}" rx="${stack?4:8}" fill="url(#${id})" data-t="${esc(xl(c))}|${esc(s.n)}|${yf(v)}"/>`;
+   if(labels&&!stack)g+=`<text x="${x+w/2}" y="${y-6}" text-anchor="middle" font-size="10.5" font-weight="700" fill="${DEEP}">${yf(v)}</text>`});
+  if(i%ev===0)g+=`<text x="${L+i*bw+bw/2}" y="${h-8}" text-anchor="middle" font-size="10.5" fill="${MUT}">${esc(xl(c))}</text>`});
+ svg.innerHTML=g;svg.querySelectorAll('rect[data-t]').forEach(r=>{r.onmousemove=e=>{const [a,b,c]=r.dataset.t.split('|');showTip(e,`<b>${a}</b><br>${b}: <b>${c}</b>`)};r.onmouseleave=hideTip})}
+function donut(el,items,center,sub,vf=N){const t=sum(items.map(i=>i.v));let a=-Math.PI/2;const R=82,r=56,c=88;
+ const arcs=items.map(it=>{const a2=a+it.v/t*Math.PI*2,lg=a2-a>Math.PI?1:0,p=(rr,q)=>[c+rr*Math.cos(q),c+rr*Math.sin(q)],[x1,y1]=p(R,a),[x2,y2]=p(R,a2-.025),[x3,y3]=p(r,a2-.025),[x4,y4]=p(r,a);a=a2;return `<path d="M${x1},${y1}A${R},${R} 0 ${lg} 1 ${x2},${y2}L${x3},${y3}A${r},${r} 0 ${lg} 0 ${x4},${y4}Z" fill="${it.c}" data-t="${esc(it.k)}|${vf(it.v)} · ${(100*it.v/t).toFixed(1)}%"/>`}).join('');
+ el.innerHTML=`<div class="donut"><svg viewBox="0 0 176 176" width="176" height="176">${arcs}<text x="88" y="86" text-anchor="middle" font-family="Poppins" font-size="18" font-weight="800" fill="${DEEP}">${center}</text><text x="88" y="104" text-anchor="middle" font-size="10.5" fill="${MUT}">${sub}</text></svg><div class="dl">${items.map(it=>`<div class="row"><i style="background:${it.c}"></i><span>${esc(it.k)}</span><b>${(100*it.v/t).toFixed(1)}%</b></div>`).join('')}</div></div>`;
+ el.querySelectorAll('path[data-t]').forEach(p=>{p.onmousemove=e=>{const [x,y]=p.dataset.t.split('|');showTip(e,`<b>${x}</b><br>${y}`)};p.onmouseleave=hideTip})}
+function bars(el,rows,{f=N,max=null}={}){const mx=max??Math.max(...rows.map(r=>Math.abs(r.v)));el.innerHTML=`<div class="bars">${rows.map(r=>`<div class="row"><span>${esc(r.k)}</span><div class="tr"><div style="width:${Math.max(1.5,100*Math.abs(r.v)/mx)}%;background:linear-gradient(90deg,${r.c||PK},${(r.c||PK)}AA);box-shadow:0 0 10px ${(r.c||PK)}66"></div></div><span class="n">${f(r.v)}${r.s?`<small>${esc(r.s)}</small>`:''}</span></div>`).join('')}</div>`}
+function waterfall(el,steps,h=290){const [svg,W]=frame(el,h),L=58,R=10,T=20,B=42,iw=W-L-R,ih=h-T-B;let run=0;const pts=steps.map(s=>{const st=s.total?0:run,en=s.total?s.v:run+s.v;run=s.total?s.v:en;return {...s,a:Math.min(st,en),b:Math.max(st,en)}});
+ const tk=ticks(0,Math.max(...pts.map(p=>p.b))*1.08,5),Y=v=>T+ih-v/tk[tk.length-1]*ih,bw=iw/pts.length;
+ let g=tk.map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E9E1F7"/><text x="${L-9}" y="${Y(t)+4}" text-anchor="end" font-size="10.5" fill="${MUT}">${NG(t)}</text>`).join('');
+ pts.forEach((p,i)=>{const x=L+i*bw+bw*.16,w=bw*.68,id='w'+(gid++),col=p.total?VI:PK;g+=`<defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${col}"/><stop offset="1" stop-color="${p.total?'#A855F7':'#F9A8D4'}"/></linearGradient></defs><rect x="${x}" y="${Y(p.b)}" width="${w}" height="${Math.max(2,Y(p.a)-Y(p.b))}" rx="7" fill="url(#${id})" data-t="${esc(p.k)}|${NG(p.v)} · ${pc(100*Math.abs(p.v)/steps[0].v)} of revenue"/><text x="${x+w/2}" y="${Y(p.b)-6}" text-anchor="middle" font-size="10.3" font-weight="700" fill="${DEEP}">${p.total?'':'−'}${NG(Math.abs(p.v))}</text>`;
+  if(i<pts.length-1&&!pts[i+1].total){const yy=Y(p.total?p.v:p.a);g+=`<line x1="${x+w}" x2="${x+bw}" y1="${yy}" y2="${yy}" stroke="${LIL}" stroke-dasharray="2 2"/>`}
+  const lab=p.k.split(' '),cut=Math.ceil(lab.length/2),l1=lab.length>1?lab.slice(0,cut).join(' '):p.k,l2=lab.length>1?lab.slice(cut).join(' '):'';g+=`<text x="${x+w/2}" y="${h-25}" text-anchor="middle" font-size="10" fill="#5E4F80">${esc(l1)}</text>`+(l2?`<text x="${x+w/2}" y="${h-12}" text-anchor="middle" font-size="10" fill="#5E4F80">${esc(l2)}</text>`:'')});
+ svg.innerHTML=g;svg.querySelectorAll('rect[data-t]').forEach(r=>{r.onmousemove=e=>{const [a,b]=r.dataset.t.split('|');showTip(e,`<b>${a}</b><br>${b}`)};r.onmouseleave=hideTip})}
+function scatter(el,pts,{h=290,xf=N,yf=N,xl='',yl='',diag=false,x0=0,y0=0,xt=5}){const [svg,W]=frame(el,h),L=56,R=14,T=12,B=40,iw=W-L-R,ih=h-T-B;
+ const xm=Math.max(...pts.map(p=>p.x))*1.05,ym=Math.max(...pts.map(p=>p.y))*1.05,X=v=>L+(v-x0)/(xm-x0)*iw,Y=v=>T+ih-(v-y0)/(ym-y0)*ih;
+ let g=ticks(y0,ym,5).map(t=>`<line x1="${L}" x2="${W-R}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E9E1F7"/><text x="${L-8}" y="${Y(t)+4}" text-anchor="end" font-size="10.5" fill="${MUT}">${yf(t)}</text>`).join('')+ticks(x0,xm,xt).map(t=>`<text x="${X(t)}" y="${h-22}" text-anchor="middle" font-size="10.5" fill="${MUT}">${xf(t)}</text>`).join('')+`<text x="${L+iw/2}" y="${h-4}" text-anchor="middle" font-size="10.5" fill="${MUT}">${xl}</text><text transform="translate(12,${T+ih/2}) rotate(-90)" text-anchor="middle" font-size="10.5" fill="${MUT}">${yl}</text>`;
+ if(diag){const e=Math.min(xm,ym);g+=`<line x1="${X(0)}" y1="${Y(0)}" x2="${X(e)}" y2="${Y(e)}" stroke="${VI}" stroke-width="1.6"/><text x="${X(e*.62)-8}" y="${Y(e*.62)-10}" text-anchor="end" font-size="10" fill="${VI}" font-weight="700">expected = actual</text>`}
+ g+=pts.map(p=>`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${p.r||3.6}" fill="${p.c||VI}" fill-opacity="${p.o||.45}" stroke="#fff" stroke-width=".8"><title>${esc(p.t||'')}</title></circle>`).join('');svg.innerHTML=g}
+function gauge(el,{v,min,max,target,f,label,sub,c=VI}){const R=62,cx=80,cy=76,ang=t=>Math.PI*(1-t),P=t=>[cx+R*Math.cos(ang(t)),cy-R*Math.sin(ang(t))],cl=x=>Math.max(0,Math.min(1,(x-min)/(max-min)));
+ const t=cl(v),[x1,y1]=P(0),[x2,y2]=P(1),[xv,yv]=P(t),id='gg'+(gid++),large=t>.5?1:0;
+ el.innerHTML=`<div class="gbox"><svg viewBox="0 0 160 96" width="100%" height="104"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#F9A8D4"/><stop offset="1" stop-color="${c}"/></linearGradient></defs><path d="M${x1},${y1}A${R},${R} 0 0 1 ${x2},${y2}" fill="none" stroke="#EDE7F8" stroke-width="13" stroke-linecap="round"/>${t>0.005?`<path d="M${x1},${y1}A${R},${R} 0 0 1 ${xv},${yv}" fill="none" stroke="url(#${id})" stroke-width="13" stroke-linecap="round"/>`:''}${target!=null?`<line x1="${cx+(R-11)*Math.cos(ang(cl(target)))}" y1="${cy-(R-11)*Math.sin(ang(cl(target)))}" x2="${cx+(R+11)*Math.cos(ang(cl(target)))}" y2="${cy-(R+11)*Math.sin(ang(cl(target)))}" stroke="${RD}" stroke-width="2.5"/>`:''}<text x="${cx}" y="${cy-6}" text-anchor="middle" font-family="Poppins" font-size="20" font-weight="800" fill="${DEEP}">${f(v)}</text><text x="${cx}" y="${cy+11}" text-anchor="middle" font-size="9.5" fill="${MUT}">${esc(sub)}</text></svg><div class="gl">${esc(label)}</div></div>`}
+function spark(vals,c){vals=vals.filter(v=>v!=null&&isFinite(v));if(vals.length<2)return '';const w=300,h=46,mn=Math.min(...vals),mx=Math.max(...vals),X=i=>i*w/(vals.length-1),Y=v=>h-3-(v-mn)/((mx-mn)||1)*(h-14);const P=vals.map((v,i)=>[X(i),Y(v)]),id='s'+(gid++);
+ return `<svg class="sp" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><defs><linearGradient id="${id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".35"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs><path d="${smooth(P)}L${w},${h}L0,${h}Z" fill="url(#${id})"/><path d="${smooth(P)}" fill="none" stroke="${c}" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg>`}
+function kpi(o){const has=o.d!=null&&isFinite(o.d);const d=has?`<span class="chip ${(o.d>=0)===(o.good!==false)?'up':'dn'}">${o.d>=0?'▲':'▼'} ${Math.abs(o.d).toFixed(1)}${o.u||'%'}</span>vs prior ${per}M`:'';const [bg,c]=KBG[o.t||'vi'];
+ return `<div class="card kpi"><div class="top"><div class="ki" style="background:${bg};color:${c}">${svgI(o.i)}</div><div class="l">${esc(o.l)}</div></div><div class="v">${o.v}</div><div class="d">${d}${d&&o.sub?'<br>':''}${esc(o.sub||'')}</div>${o.sp?spark(o.sp,c):'<div style="height:18px"></div>'}</div>`}
+function tbl(cs,rows){return `<div class="scroll"><table><thead><tr>${cs.map(c=>`<th class="${c.r?'r':''}">${esc(c.h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${cs.map(c=>`<td class="${c.r?'r':''}">${c.html?c.f(r):esc(c.f(r))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+const card=(id,t,q,tag='')=>`<div class="card"><h3>${esc(t)}${tag?`<span class="tg">${tag}</span>`:''}</h3><div class="q">${q}</div><div id="${id}"></div></div>`;
+const ch=(a,b)=>b?100*(a-b)/Math.abs(b):null;
+const legend=items=>`<div class="legend">${items.map(([n,c])=>`<span><i style="background:${c}"></i>${esc(n)}</span>`).join('')}</div>`;
+const insight=html=>`<div class="insight"><div class="ib">${svgI('bulb','#fff')}</div><p>${html}</p></div>`;
+/* ===== Nigeria map: geoBoundaries ADM1 (GRID3), CC BY 4.0 ===== */
+const GEO=D.geo,SROW=Object.fromEntries(D.state.map(r=>[r.state,r]));
+const RAMP=['#F9D3E7','#F39AC9','#EC4899','#A855F7','#4C1D95'];
+function ramp(t){t=Math.max(0,Math.min(1,t));const k=t*(RAMP.length-1),i=Math.min(RAMP.length-2,Math.floor(k)),f=k-i,h=s=>[1,3,5].map(j=>parseInt(s.slice(j,j+2),16)),a=h(RAMP[i]),b=h(RAMP[i+1]);return `rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*f)).join(',')})`}
+function nmap(el,{val,f,label,rev=false,pts=null,lab=3,sub='',tipf=null}){const W=Math.max(300,el.clientWidth||520),H=Math.round(W*.81),PAD=8,lon0=2.62,lon1=14.72,lat0=4.22,lat1=13.95;
+ const X=lon=>PAD+(lon-lon0)/(lon1-lon0)*(W-2*PAD),Y=lat=>PAD+(lat1-lat)/(lat1-lat0)*(H-2*PAD);
+ const vs=D.state.map(val).filter(v=>v!=null&&isFinite(v)),mn=Math.min(...vs),mx=Math.max(...vs),T=v=>{const t=(v-mn)/((mx-mn)||1);return rev?1-t:t};
+ const path=rs=>rs.map(r=>'M'+r.map(([a,b])=>X(a).toFixed(1)+','+Y(b).toFixed(1)).join('L')+'Z').join('');const sel=zst(),cid='ngc'+(gid++),fid='ms'+(gid++);
+ let g=`<defs><filter id="${fid}" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#7C3AED" flood-opacity=".22"/></filter><clipPath id="${cid}">${Object.values(GEO).map(rs=>`<path d="${path(rs)}"/>`).join('')}</clipPath></defs><g filter="url(#${fid})">`;
+ const cent={};
+ for(const [st,rs] of Object.entries(GEO)){const r=SROW[st],v=r?val(r):null,dim=sel&&r&&r.zone!==sel,fill=v==null?'#eee':ramp(T(v));
+  g+=`<path d="${path(rs)}" fill="${fill}" fill-opacity="${dim?.22:1}" stroke="#fff" stroke-width="1.1" stroke-linejoin="round" data-s="${esc(st)}" style="cursor:pointer"/>`;
+  let sx=0,sy=0,n=0;rs[0].forEach(([a,b])=>{sx+=a;sy+=b;n++});cent[st]=[X(sx/n),Y(sy/n)]}
+ g+='</g>';
+ if(pts)g+=`<g clip-path="url(#${cid})">`+pts.map(p=>`<circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="10" fill="${p.c}" opacity=".2"/><circle cx="${X(p.lon)}" cy="${Y(p.lat)}" r="4.2" fill="${p.c}" stroke="#fff" stroke-width="1.5"><title>${esc(p.t)}</title></circle>`).join('')+'</g>';
+ const top=D.state.filter(r=>val(r)!=null&&(!sel||r.zone===sel)).sort((p,q)=>rev?val(p)-val(q):val(q)-val(p)).slice(0,lab);
+ g+=top.map(r=>{const [cx,cy]=cent[r.state]||[0,0],t=`${r.state} ${f(val(r))}`,w=t.length*5.9+14,lx=Math.max(4,Math.min(cx-w/2,W-w-4));return `<g pointer-events="none"><rect x="${lx}" y="${cy-9}" width="${w}" height="18" rx="9" fill="${DEEP}" opacity=".88"/><text x="${lx+w/2}" y="${cy+3.8}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${esc(t)}</text></g>`}).join('');
+ el.innerHTML=`<svg class="chart" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Map of Nigeria by state: ${esc(label)}">${g}</svg><div class="maplg"><span>${rev?'better':'lower'}</span><span class="bar" style="background:linear-gradient(90deg,${RAMP.join(',')})"></span><span>${rev?'worse':'higher'}</span><span>· ${esc(label)}: ${f(rev?mx:mn)} → ${f(rev?mn:mx)}</span>${sub?`<span>· ${sub}</span>`:''}</div>`;
+ el.querySelectorAll('path[data-s]').forEach(p=>{p.onmousemove=e=>{const s=p.dataset.s,r=SROW[s];if(!r)return;p.setAttribute('stroke',DEEP);p.setAttribute('stroke-width','2.2');showTip(e,tipf?tipf(s,r):`<b>${esc(s)}</b> · ${esc(r.zone)}<br>${esc(label)}: <b>${f(val(r))}</b><br>${fmt(r.sites)} sites · uptime ${pc(r.avail_ltm,2)} · margin ${pc(r.margin_ltm,0)}`)};p.onmouseleave=()=>{p.setAttribute('stroke','#fff');p.setAttribute('stroke-width','1.1');hideTip()}})}
+const R={};
+/* ===== 1 command centre ===== */
+R.exec=()=>{const [a,b]=rng(),A=agg([a,b]),P=agg(prv()),m=D.metrics,x=M.slice(a,b),L12=agg([M.length-12,M.length]);
+ $('page').innerHTML=`<div class="card" style="margin-bottom:16px"><div class="hero"><div><h3>Where the network stands<span class="tg">2026</span></h3><div class="q">EBITDA margin by state, with hotspots to act on: <span style="color:${RD};font-weight:700">● worst SLA sites</span> &nbsp;<span style="color:${AM};font-weight:700">● fuel investigations</span> &nbsp;<span style="color:${SK};font-weight:700">● generators likely to fail</span></div><div id="exMap"></div></div>
+  <div style="display:flex;flex-direction:column;gap:12px"><div class="gauges"><div id="gA"></div><div id="gM"></div></div><div class="gauges"><div id="gB"></div><div id="gD"></div></div><div><h3 style="margin:2px 0">Where it is leaking</h3><div class="alerts" id="exA"></div></div></div></div></div>
+ <div class="g k4">${kpi({i:'money',t:'vi',l:'Lease revenue',v:NG(A.revenue),d:P?ch(A.revenue,P.revenue):null,sub:`${fmt(A.tenAvg)} tenancies on ${fmt(A.sitesAvg)} towers`,sp:ser('revenue',a,b)})}${kpi({i:'alert',t:'rd',l:'SLA service credits',v:NG(A.penalty),d:P?ch(A.penalty,P.penalty):null,good:false,sub:`${pc(100*A.penalty/A.revenue)} of revenue handed back`,sp:ser('penalty',a,b)})}${kpi({i:'bolt',t:'am',l:'Diesel cost',v:NG(A.diesel_cost),d:P?ch(A.diesel_cost,P.diesel_cost):null,good:false,sub:`${N(A.litres_inv)} litres · ${pc(100*A.diesel_cost/A.opex,0)} of site opex`,sp:ser('diesel_cost',a,b)})}${kpi({i:'drop',t:'pk',l:'Unexplained diesel',v:NG(A.unexplVal),d:P?ch(A.litres_unexpl,P.litres_unexpl):null,good:false,sub:`${N(A.litres_unexpl)} L beyond what generators needed`,sp:ser('litres_unexpl',a,b)})}</div>
+ <div class="g c21">${card('exW','Where every naira of revenue goes','Revenue to EBITDA bridge · '+scope())}${card('exD','Revenue by tenant',scope())}</div>
+ <div class="g c32">${card('exT','Revenue against operating cost','Monthly ₦, with the market events that moved costs · '+scope(),'EVENTS')}<div class="card"><h3>Zone scoreboard</h3><div class="q">Last ${per} months · best EBITDA margin first</div><div id="exZ"></div></div></div>
+ ${insight(`<b>The board-level story.</b> Diesel is ${pc(m.ltm.diesel_share_of_opex_pct,0)} of site opex and the diesel-indexed fee recovers only ${pc(m.ltm.diesel_index_recovery_pct,0)} of it, so every ₦100/L rise costs about <b>₦${(m.sensitivity_per_100/1e9).toFixed(1)}bn a year</b>. Three levers, fastest first: stop the <b>₦${(m.ltm.unexplained_value/1e9).toFixed(1)}bn</b> of unexplained diesel; fix site security and generator servicing, which drive most of the chargeable downtime behind SLA credits; and convert the <b>${m.hybrid.positive_npv.toLocaleString()}</b> sites where solar pays back.`)}`;
+ const ptc={SLA:RD,Fuel:AM,Generator:SK};
+ nmap($('exMap'),{val:r=>r.margin_ltm,f:v=>pc(v,0),label:'EBITDA margin 2026',rev:true,pts:D.points.map(p=>({...p,c:ptc[p.kind],t:`${p.site}: ${p.kind==='SLA'?'availability '+pc(p.v,2):p.kind==='Fuel'?'unexplained diesel '+NG(p.v):'failure risk '+pc(100*p.v,0)}`}))});
+ gauge($('gA'),{v:A.avail,min:99,max:100,target:D.sla,f:v=>pc(v,2),label:'Power availability',sub:'red tick = 99.95% SLA',c:SK});
+ gauge($('gM'),{v:A.margin,min:30,max:70,target:null,f:v=>pc(v,1),label:'EBITDA margin',sub:P?`prior ${per}M: ${pc(P.margin,1)}`:'',c:VI});
+ gauge($('gB'),{v:100-A.breachShare,min:70,max:100,target:null,f:v=>pc(v,1),label:'Site-months meeting SLA',sub:`${fmt(A.breaches)} breaches`,c:GR});
+ gauge($('gD'),{v:100*A.rev_dsl/A.diesel_cost,min:0,max:100,target:100,f:v=>pc(v,0),label:'Diesel bill recovered',sub:'through the diesel index',c:PK});
+ waterfall($('exW'),[{k:'Lease revenue',v:A.revenue,total:1},{k:'SLA credits',v:-A.penalty},{k:'Diesel',v:-A.diesel_cost},{k:'Grid power',v:-A.grid_cost},{k:'Maintenance',v:-A.maint},{k:'Security',v:-A.security},{k:'Vandalism repairs',v:-A.vandal},{k:'Site rent',v:-A.rent},{k:'Levies & insurance',v:-A.levies},{k:'EBITDA',v:A.ebitda,total:1}]);
+ const wf=D.fuel_rank[0],al=[[RD,'shield','SLA credits paid to tenants',`${pc(L12.breachShare)} of 2026 site-months under 99.95%`,NG(L12.penalty)],[AM,'drop','Diesel unexplained by run-hours',`worst site ${wf.site_id} (${wf.state})`,NG(m.ltm.unexplained_value)],[PK,'bolt','Each ₦100/L on diesel',`after ${pc(m.ltm.diesel_index_recovery_pct,0)} index recovery`,'₦'+(m.sensitivity_per_100/1e9).toFixed(1)+'bn/yr'],[VI,'wrench','Overdue generator servicing',`fails ${pc(100*D.gf_band[0].failure_rate)} of months vs ${pc(100*D.gf_band[3].failure_rate)} on schedule`,`${Math.round(D.gf_band[0].failure_rate/D.gf_band[3].failure_rate)}× risk`]];
+ $('exA').innerHTML=al.map(r=>`<div class="a"><div class="ic" style="background:${r[0]}18;color:${r[0]}">${svgI(r[1])}</div><div><b>${esc(r[2])}</b><span>${esc(r[3])}</span></div><em>${esc(r[4])}</em></div>`).join('');
+ const rv=ser('revenue',a,b),pen=ser('penalty',a,b),cst=ser('opex',a,b).map((v,i)=>v+pen[i]);
+ line($('exT'),{x,series:[{n:'Revenue',v:rv,c:VI},{n:'Operating cost + SLA credits',v:cst,c:PK}],yf:NG,ymin:0,events:true,h:290});
+ $('exT').insertAdjacentHTML('afterbegin',legend([['Revenue',VI],['Operating cost + SLA credits',PK]]));
+ const tr=D.tenants.map(t=>({k:t,v:sum(zones().map(z=>sum(D.tenant.revenue[t][z].slice(a,b)))),c:TC[t]}));donut($('exD'),tr,NG(sum(tr.map(t=>t.v))),'lease revenue',NG);
+ const zr=Z.map(z=>{const o={};['revenue','ebitda','penalty','down_ch','hours','litres_inv','sites'].forEach(k=>o[k]=sum(D.fact[k][z].slice(a,b)));return {z,...o,margin:100*o.ebitda/o.revenue,avail:100*(1-o.down_ch/o.hours)}}).sort((p,q)=>q.margin-p.margin);
+ $('exZ').innerHTML=tbl([{h:'Zone',f:r=>r.z},{h:'Margin',r:1,html:1,f:r=>`<span class="b ${r.margin>=58?'b-g':r.margin>=52?'b-a':'b-r'}">${pc(r.margin)}</span>`},{h:'Uptime',r:1,f:r=>pc(r.avail,2)},{h:'Credits',r:1,f:r=>NG(r.penalty)},{h:'L/site/mo',r:1,f:r=>fmt(r.litres_inv/r.sites)}],zr)};
+/* ===== 2 energy ===== */
+R.energy=()=>{const [a,b]=rng(),A=agg([a,b]),P=agg(prv()),m=D.metrics,x=M.slice(a,b);
+ const last=D.network[D.network.length-1],peak=D.network.reduce((p,q)=>q.diesel_ngn_per_litre>p.diesel_ngn_per_litre?q:p),sh=o=>100*o.dg_h/(o.dg_h+o.grid_h+o.solar_h+o.batt_h);
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'drop',t:'pk',l:'Diesel retail price',v:'₦'+fmt(last.diesel_ngn_per_litre)+'/L',sub:`Dec 2026 market price · peak ₦${fmt(peak.diesel_ngn_per_litre)}/L in ${ml(peak.month)}`,sp:D.network.slice(a,b).map(r=>r.diesel_ngn_per_litre)})}${kpi({i:'bolt',t:'vi',l:'Hours on generator',v:pc(sh(A)),d:P?sh(A)-sh(P):null,u:' pts',good:false,sub:'share of all powered site-hours',sp:ser('dg_h',a,b)})}${kpi({i:'money',t:'am',l:'Diesel cost',v:NG(A.diesel_cost),d:P?ch(A.diesel_cost,P.diesel_cost):null,good:false,sub:`${fmt(A.lpsm)} L per site per month`,sp:ser('diesel_cost',a,b)})}${kpi({i:'gauge',t:'gr',l:'Diesel-index recovery',v:pc(100*A.rev_dsl/A.diesel_cost,0),sub:'share of the diesel bill passed to tenants',sp:ser('rev_dsl',a,b).map((v,i)=>100*v/ser('diesel_cost',a,b)[i])})}</div>
+ <div class="g c23">${card('enMap','Diesel burned per site, by state','Litres per site per month · darker = more diesel · '+FULL)}${card('enP','The diesel price shock','National retail price, ₦ per litre (NBS Diesel Price Watch); white dots = NBS-published months; amber diamonds = market-tracker prices for Jun – Dec 2026, which NBS has not yet published','EVENTS')}</div>
+ <div class="g c21">${card('enMix','Where site power came from','Share of powered hours by source · '+scope())}${card('enCfg','Diesel per site by power set-up','Litres per site per month · '+FULL)}</div>
+ <div class="g c12">${card('enS','If diesel stays at…','Next-12-month diesel bill net of the diesel-indexed fee, at 2026 litres')}${card('enC','Monthly diesel bill vs a year earlier','₦ per month; dashed lilac = same month the year before · '+scope(),'EVENTS')}</div>`;
+ nmap($('enMap'),{val:r=>r.litres_per_site_month,f:v=>fmt(v)+' L',label:'Litres per site per month',tipf:(s,r)=>`<b>${esc(s)}</b><br>${fmt(r.litres_per_site_month)} L per site per month<br>grid at connected sites: ${r.avg_grid_hours_per_day} h/day<br>diesel paid: ₦${fmt(r.diesel_price)}/L`});
+ const nw=D.network;line($('enP'),{x:nw.map(r=>r.month),series:[{n:'Diesel ₦/L',v:nw.map(r=>r.diesel_ngn_per_litre),c:PK}],yf:v=>'₦'+fmt(v),xt:6,events:true,h:310});
+ {const svg=$('enP').querySelector('svg'),W=+svg.getAttribute('width'),h=310,L=52,Rr=68,T=34,B=26,iw=W-L-Rr,ih=h-T-B,vals=nw.map(r=>r.diesel_ngn_per_litre);let lo=Math.min(...vals),hi=Math.max(...vals);lo-=(hi-lo)*.12;hi+=(hi-lo)*.1;const tk=ticks(lo,hi,5);lo=Math.min(lo,tk[0]);hi=Math.max(hi,tk[tk.length-1]);
+  const X=i=>L+i*iw/(vals.length-1),Y=v=>T+ih-(v-lo)/(hi-lo)*ih;svg.querySelector('.dots').insertAdjacentHTML('beforebegin',nw.map((r,i)=>r.diesel_source==='NBS published'?`<circle cx="${X(i)}" cy="${Y(r.diesel_ngn_per_litre)}" r="4" fill="#fff" stroke="${PK}" stroke-width="2.2" pointer-events="none"/>`:r.diesel_source==='market tracker'?`<rect x="${X(i)-4}" y="${Y(r.diesel_ngn_per_litre)-4}" width="8" height="8" transform="rotate(45 ${X(i)} ${Y(r.diesel_ngn_per_litre)})" fill="#fff" stroke="${AM}" stroke-width="2.2" pointer-events="none"/>`:'').join(''))}
+ const tot4=x.map((_,i)=>ser('grid_h',a,b)[i]+ser('solar_h',a,b)[i]+ser('batt_h',a,b)[i]+ser('dg_h',a,b)[i]),shr=k=>ser(k,a,b).map((v,i)=>100*v/tot4[i]);
+ line($('enMix'),{x,stack:1,series:[{n:'Grid',v:shr('grid_h'),c:VI},{n:'Solar',v:shr('solar_h'),c:AM},{n:'Battery',v:shr('batt_h'),c:SK},{n:'Generator',v:shr('dg_h'),c:PK}],yf:v=>v.toFixed(0)+'%',ymin:0,ymax:100,h:280});
+ $('enMix').insertAdjacentHTML('afterbegin',legend([['Grid',VI],['Solar',AM],['Battery',SK],['Diesel generator',PK]]));
+ bars($('enCfg'),D.config.slice().sort((p,q)=>q.litres_per_site_month-p.litres_per_site_month).map(r=>({k:r.config_now,v:r.litres_per_site_month,c:r.config_now.includes('Solar')?AM:r.config_now.includes('battery')?SK:PK,s:`margin ${pc(r.ebitda_margin_pct,0)}`})),{f:v=>fmt(v)+' L'});
+ bars($('enS'),D.sens.map(r=>({k:`₦${fmt(r.price)} per litre`,v:r.net_exposure,c:r.price>=2500?RD:r.price>=2000?PK:VI,s:`bill ${NG(r.diesel_bill)} − index ${NG(r.indexed_revenue)}`})),{f:NG});
+ $('enS').insertAdjacentHTML('beforeend',`<div class="q" style="margin-top:8px">Each ₦100/L costs about <b>₦${(m.sensitivity_per_100/1e9).toFixed(2)}bn a year</b> after indexation.</div>`);
+ const allDc=M.map((_,i)=>sum(zones().map(z=>D.fact.diesel_cost[z][i])));line($('enC'),{x,series:[{n:'Diesel bill',v:allDc.slice(a,b),c:PK}],ghost:{n:'Same month last year',v:x.map((_,i)=>a+i-12>=0?allDc[a+i-12]:null)},yf:NG,ymin:0,events:true,h:290})};
+/* ===== 3 fuel ===== */
+R.fuel=()=>{const [a,b]=rng(),A=agg([a,b]),P=agg(prv()),m=D.metrics,tc=D.theft_cmp,rule=tc[0];
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'drop',t:'rd',l:'Unexplained diesel',v:N(A.litres_unexpl)+' L',d:P?ch(A.litres_unexpl,P.litres_unexpl):null,good:false,sub:`${pc(100*A.litres_unexpl/A.litres_used)} of litres consumed`,sp:ser('litres_unexpl',a,b)})}${kpi({i:'money',t:'pk',l:'Value at the prices paid',v:NG(A.unexplVal),sub:'theft, leaks or meter faults to investigate',sp:ser('litres_unexpl',a,b)})}${kpi({i:'alert',t:'am',l:'Site-months flagged',v:fmt(A.flagged),sub:'more than 12% and 80 L above expected',sp:ser('flagged',a,b)})}${kpi({i:'shield',t:'gr',l:'Stolen litres the rule catches',v:pc(100*rule.litres_caught_share,0),sub:`precision ${pc(100*rule.precision,0)}, scored on hidden test truth`})}</div>
+ <div class="g c23">${card('fuMap','Where diesel goes missing','Unexplained diesel value per site, 2026 · darker = more lost')}${card('fuS','Should have burned vs did burn','Each dot is a site-month: litres expected from run-hours and load vs tank-sensor consumption · '+LTM)}</div>
+ <div class="g c11">${card('fuT','What theft looks like inside the tank','Daily tank level at two sites, last 120 days; refuels are the jumps')}${card('fuV','Short-filled deliveries by vendor','Litres invoiced that never reached the tank · '+FULL)}</div>
+ <div class="g c32"><div class="card"><h3>Fuel investigation list<span class="tg">ACT</span></h3><div class="q">Highest-value unexplained diesel, last 6 months</div><div id="fuR"></div></div><div class="card"><h3>Which detector to trust</h3><div class="q">Scored on hidden ground truth, Jan – Dec 2026</div><div id="fuM"></div></div></div>
+ ${insight(`<b>How it works.</b> A robust regression learns how many litres a generator should burn per run-hour at its load and age (${m.fuel_model_coef.per_dg_hour} L + ${m.fuel_model_coef.per_dg_hour_per_kw} L per kW + ${m.fuel_model_coef.per_dg_hour_per_gen_year} L per year of age). Litres the tank loses beyond that are unexplained. A plain engineering rule beat the machine-learning detectors here, so the rule is what field teams should use, with ML kept as a second opinion.`)}`;
+ nmap($('fuMap'),{val:r=>r.unexpl_value_per_site_ltm,f:v=>NG(v),label:'Unexplained diesel per site'});
+ scatter($('fuS'),D.fuel_scatter.map(r=>({x:r.litres_expected,y:r.sensor_consumption_l,c:r.flag_unexplained?PK:VI,o:r.flag_unexplained?.75:.28,t:`${r.site_id} ${r.month}: expected ${fmt(r.litres_expected)} L, sensor ${fmt(r.sensor_consumption_l)} L`})),{xl:'Expected litres (from run-hours)',yl:'Sensor litres',diag:1,xf:v=>fmt(v),yf:v=>fmt(v),h:340});
+ $('fuS').insertAdjacentHTML('afterbegin',legend([['Within tolerance',VI],['Flagged: >12% above expected',PK]]));
+ const th=D.trace.theft,cl=D.trace.clean;line($('fuT'),{x:th.map(r=>r.date),series:[{n:`${th[0].site_id} (flagged)`,v:th.map(r=>r.tank_litres),c:PK,fill:false},{n:`${cl[0].site_id} (normal)`,v:cl.map(r=>r.tank_litres),c:VI,fill:false}],xl:d=>(+d.slice(8))+' '+MN[+d.slice(5,7)-1],yf:v=>fmt(v)+' L',area:false,xt:6,endLabel:false,h:280});
+ $('fuT').insertAdjacentHTML('afterbegin',legend([[`${th[0].site_id}: drains faster than its run-hours explain`,PK],[`${cl[0].site_id}: normal burn`,VI]]));
+ bars($('fuV'),D.vendor.map(r=>({k:r.vendor,v:Math.max(0,r.short_pct),c:r.short_pct>1?PK:LIL,s:`${N(Math.max(0,r.litres_short))} L · ${NG(Math.max(0,r.short_value_ngn))}`})),{f:v=>pc(v,2),max:5});
+ $('fuR').innerHTML=tbl([{h:'Site',f:r=>r.site_id},{h:'State',f:r=>r.state},{h:'Vendor',f:r=>r.vendor},{h:'Unexplained',r:1,html:1,f:r=>`<span class="b ${r.unexplained_pct>40?'b-r':'b-a'}">${pc(r.unexplained_pct,0)}</span>`},{h:'Litres',r:1,f:r=>fmt(r.unexplained_l)},{h:'Value',r:1,f:r=>NG(r.value_ngn)}],D.fuel_rank.slice(0,7));
+ $('fuM').innerHTML=tbl([{h:'Method',f:r=>r.method.replace(' (recommended)',' ★')},{h:'Precision',r:1,f:r=>pc(100*r.precision,0)},{h:'Litres caught',r:1,html:1,f:r=>`<span class="b ${r.litres_caught_share>.6?'b-g':'b-a'}">${pc(100*r.litres_caught_share,0)}</span>`}],tc)};
+/* ===== 4 sla ===== */
+R.sla=()=>{const [a,b]=rng(),A=agg([a,b]),P=agg(prv()),x=M.slice(a,b),av=ser('down_ch',a,b).map((d,i)=>100*(1-d/ser('hours',a,b)[i]));
+ const allAv=M.map((_,i)=>{const d=sum(zones().map(z=>D.fact.down_ch[z][i])),h=sum(zones().map(z=>D.fact.hours[z][i]));return 100*(1-d/h)});
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'shield',t:'sk',l:'Power availability',v:pc(A.avail,2),d:P?A.avail-P.avail:null,u:' pts',sub:`target ${D.sla}% per tenancy per month`,sp:av})}${kpi({i:'alert',t:'rd',l:'Site-months below SLA',v:pc(A.breachShare),d:P?A.breachShare-P.breachShare:null,u:' pts',good:false,sub:`${fmt(A.breaches)} site-months`,sp:ser('breaches',a,b)})}${kpi({i:'money',t:'pk',l:'Service credits owed',v:NG(A.penalty),d:P?ch(A.penalty,P.penalty):null,good:false,sub:`${pc(100*A.penalty/A.revenue,2)} of revenue`,sp:ser('penalty',a,b)})}${kpi({i:'clock',t:'vi',l:'Chargeable downtime',v:fmt(A.down_ch)+' h',sub:`+${fmt(A.down_ex)} h excluded (force majeure, planned)`,sp:ser('down_ch',a,b)})}</div>
+ <div class="g c23">${card('slMap','Availability by state','Average monthly power availability, 2026 · darker = further below the SLA')}${card('slT','Monthly availability against the SLA','Network average; dashed lilac = same month a year earlier · '+scope(),'EVENTS')}</div>
+ <div class="g c3">${card('slH','How sites performed','Towers by average availability · '+LTM)}${card('slP','Service credits by tenant',scope())}${card('slC','What caused chargeable downtime','Towerco-accountable hours · '+scope())}</div>
+ <div class="card" style="margin-bottom:16px"><h3>Sites that broke the SLA most<span class="tg">ACT</span></h3><div class="q">Lowest average availability · ${LTM}</div><div id="slW"></div></div>
+ ${insight(`<b>Credit bands used.</b> Monthly availability ≥ 99.95% earns no credit; 99.5–99.95% returns 5% of that tenancy's fee; 99–99.5% 10%; 98–99% 20%; below 98% 30%. Third-party events (community access denial with notice, state agency sealing, planned works and tenant fibre cuts) are excluded, as most master lease agreements allow.`)}`;
+ nmap($('slMap'),{val:r=>r.avail_ltm,f:v=>pc(v,2),label:'Availability 2026',rev:true});
+ line($('slT'),{x,series:[{n:'Availability',v:av,c:SK}],ghost:{n:'A year earlier',v:x.map((_,i)=>a+i-12>=0?allAv[a+i-12]:null)},yf:v=>v.toFixed(2)+'%',ref:{v:D.sla,t:'SLA 99.95%'},events:true,h:310});
+ bars($('slH'),D.avail_hist.slice().reverse().map((r,i,arr)=>({k:r.k.replace(' (meets SLA)','').replace(/-/g,'–'),v:r.v,c:i===0?GR:i>=arr.length-3?RD:PK,s:pc(100*r.v/sum(arr.map(q=>q.v)),1)+' of towers'})),{f:v=>fmt(v)});
+ const tp=D.tenants.map(t=>({k:t,v:sum(zones().map(z=>sum(D.tenant.penalty[t][z].slice(a,b)))),rv:sum(zones().map(z=>sum(D.tenant.revenue[t][z].slice(a,b)))),c:TC[t]})).sort((p,q)=>q.v-p.v);
+ bars($('slP'),tp.map(r=>({k:r.k,v:r.v,c:r.c,s:pc(100*r.v/r.rv,2)+' of its fees'})),{f:NG});
+ const rcm=Object.fromEntries(D.root.map(r=>[r.root_cause,r]));
+ bars($('slC'),D.causes.filter(c=>rcm[c].affects_power&&rcm[c].chargeable_share>0).map(c=>({k:c.replace(' (community / landlord)','').replace(' / power-system fault',''),v:sum(zones().map(z=>sum(D.cause.hours[c][z].slice(a,b))))*rcm[c].chargeable_share,c:c.includes('Generator')||c.includes('Diesel')?PK:VI,s:`MTTR ${rcm[c].mttr_h.toFixed(1)} h`})).sort((p,q)=>q.v-p.v),{f:v=>fmt(v)+' h'});
+ $('slW').innerHTML=tbl([{h:'Site',f:r=>r.site_id},{h:'State',f:r=>r.state},{h:'Power set-up',f:r=>r.config},{h:'Tenants',r:1,f:r=>r.tenants},{h:'Availability',r:1,html:1,f:r=>`<span class="b b-r">${pc(r.avail,2)}</span>`},{h:'Revenue',r:1,f:r=>NG(r.revenue)},{h:'Margin',r:1,f:r=>pc(r.ebitda_margin_pct,0)}],D.worst.slice(0,7))};
+/* ===== 5 outages ===== */
+R.outages=()=>{const [a,b]=rng(),A=agg([a,b]),P=agg(prv()),x=M.slice(a,b),rcm=Object.fromEntries(D.root.map(r=>[r.root_cause,r]));
+ const cc=c=>sum(zones().map(z=>sum(D.cause.incidents[c][z].slice(a,b)))),chh=c=>sum(zones().map(z=>sum(D.cause.hours[c][z].slice(a,b)))),sc=c=>x.map((_,i)=>sum(zones().map(z=>D.cause.incidents[c][z][a+i])));
+ const vand=cc('Equipment theft / vandalism'),acc=cc('Access denial (community / landlord)'),fib=cc('Fibre cut (tenant transmission)');
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'alert',t:'vi',l:'Incidents logged',v:fmt(A.incidents),d:P?ch(A.incidents,P.incidents):null,good:false,sub:`${(A.incidents/A.sitesAvg/(b-a)*12).toFixed(1)} per site per year`,sp:ser('incidents',a,b)})}${kpi({i:'tower',t:'rd',l:'Theft & vandalism',v:fmt(vand),sub:`median ${rcm['Equipment theft / vandalism'].mttr_h.toFixed(0)} h to restore · repairs ${NG(A.vandal)}`,sp:sc('Equipment theft / vandalism')})}${kpi({i:'users',t:'am',l:'Site access denied',v:fmt(acc),sub:`median ${rcm['Access denial (community / landlord)'].mttr_h.toFixed(0)} h before crews get in`,sp:sc('Access denial (community / landlord)')})}${kpi({i:'bolt',t:'sk',l:'Tenant fibre cuts',v:fmt(fib),sub:'outside the towerco SLA, but tenants feel it',sp:sc('Fibre cut (tenant transmission)')})}</div>
+ <div class="g c23">${card('ouMap','Theft, vandalism & access denial by state','Incidents per 100 sites per year · '+FULL)}${card('ouR','Downtime by root cause','Hours lost, with incident counts · '+scope())}</div>
+ <div class="g c12">${card('ouH','States to secure first','Theft, vandalism and access denial per 100 sites per year · '+FULL)}${card('ouS','Incidents by month','Count by cause group · '+scope(),'EVENTS')}</div>
+ ${insight(`<b>Reading this page.</b> Generator failures, diesel stock-outs, rectifier and battery faults are in the towerco's hands. Access denial, state agency sealing and fibre cuts are third-party events: they need security, community and government engagement (the 2024 Critical National Information Infrastructure order), not more technicians.`)}`;
+ nmap($('ouMap'),{val:r=>r.vandal_per100,f:v=>v.toFixed(0),label:'Incidents per 100 sites/yr'});
+ bars($('ouR'),D.causes.map(c=>({k:c,v:chh(c),n:cc(c)})).sort((p,q)=>q.v-p.v).map(r=>({k:r.k.replace(' (community / landlord)','').replace(' (tenant transmission)',' (tenant)').replace(' (levies)',''),v:r.v,c:rcm[r.k].affects_power?(rcm[r.k].chargeable_share>0.5?PK:AM):SK,s:`${fmt(r.n)} incidents`})),{f:v=>fmt(v)+' h'});
+ $('ouR').insertAdjacentHTML('afterbegin',legend([['Towerco-accountable',PK],['Mostly third-party / excluded',AM],['Tenant scope',SK]]));
+ const top=D.state.slice().sort((p,q)=>q.vandal_per100-p.vandal_per100).slice(0,8);bars($("ouH"),top.map(r=>({k:r.state,v:r.vandal_per100,c:r.security_risk>=1.4?RD:r.security_risk>=1.15?PK:VI,s:`${fmt(r.sites)} sites`})),{f:v=>v.toFixed(0)});
+ $('ouH').insertAdjacentHTML('beforeend',legend([['High-risk security state',RD],['Medium',PK],['Lower',VI]]));
+ const grp={'Power system (towerco)':['Generator failure','Diesel stock-out','Rectifier / power-system fault','Battery bank failure'],'Security & access':['Equipment theft / vandalism','Access denial (community / landlord)','State agency site sealing (levies)'],'Tenant fibre cuts':['Fibre cut (tenant transmission)']},gc={'Power system (towerco)':PK,'Security & access':AM,'Tenant fibre cuts':SK};
+ cols($('ouS'),{cats:x,stack:1,xl:ml,xt:8,events:true,series:Object.entries(grp).map(([n,cs])=>({n,c:gc[n],v:x.map((_,i)=>sum(cs.map(c=>sum(zones().map(z=>D.cause.incidents[c][z][a+i])))))})),yf:v=>fmt(v),h:280});
+ $('ouS').insertAdjacentHTML('afterbegin',legend(Object.entries(gc)))};
+/* ===== 6 tenancy ===== */
+R.tenancy=()=>{const [a,b]=rng(),A=agg([a,b]),P=agg(prv()),x=M.slice(a,b),t=D.tenancy.slice(a,b),newC=sum(t.map(r=>r.new_colocations)),churn=sum(t.map(r=>r.churned));
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'users',t:'vi',l:'Active tenancies',v:fmt(t[t.length-1].tenancies),sub:`${t[t.length-1].tenancy_ratio.toFixed(3)}× tenants per tower`,sp:t.map(r=>r.tenancies)})}${kpi({i:'tower',t:'gr',l:'New colocations',v:fmt(newC),sub:'added in the period',sp:t.map(r=>r.new_colocations)})}${kpi({i:'alert',t:'rd',l:'Tenancies lost',v:fmt(churn),sub:M.slice(a,b).includes('2025-07')?`incl. ${fmt(sum(D.tenancy.filter(r=>r.month>='2025-06'&&r.month<='2025-09').map(r=>r.churned)))} moved to a rival towerco, Jun – Sep 2025`:'in the period',sp:t.map(r=>r.churned)})}${kpi({i:'money',t:'pk',l:'Revenue per tenancy per month',v:NG(A.revenue/A.tenancies),d:P?ch(A.revenue/A.tenancies,P.revenue/P.tenancies):null,sub:'all fee components',sp:ser('revenue',a,b).map((v,i)=>v/ser('tenancies',a,b)[i])})}</div>
+ <div class="g c23">${card('tnMap','Tenants per tower, by state','Active tenancies ÷ towers, Dec 2026 · darker = more shared')}${card('tnR','Revenue by contract component','USD (US-CPI), NGN (NG-CPI, capped) and diesel-indexed fees · '+scope())}</div>
+ <div class="g c3">${card('tnT','Revenue by tenant',scope())}${card('tnRa','Tenancy ratio','Active tenancies per tower · '+FULL)}${card('tnM','How profitable each tower is','Towers by EBITDA margin · '+LTM)}</div>
+ <div class="g c21"><div class="card"><h3>Colocation opportunities<span class="tg">GROW</span></h3><div class="q">Single-tenant towers ≥ 30 m in high-demand states, weakest margin first: a second tenant shares the same power, land and guards · ${LTM}</div><div id="tnO"></div></div><div class="card"><h3>Empty towers</h3><div class="q">No active tenant in Dec 2026, still costing opex</div><div id="tnV"></div></div></div>`;
+ nmap($('tnMap'),{val:r=>r.tenancy_ratio,f:v=>v.toFixed(2)+'×',label:'Tenancy ratio'});
+ cols($('tnR'),{cats:x,stack:1,xl:ml,xt:8,series:[{n:'USD component',c:VI,v:ser('rev_usd',a,b)},{n:'NGN component',c:SK,v:ser('rev_ngn',a,b)},{n:'Diesel-indexed',c:PK,v:ser('rev_dsl',a,b)}],yf:NG,h:300});
+ $('tnR').insertAdjacentHTML('afterbegin',legend([['USD (US-CPI)',VI],['NGN (NG-CPI, capped)',SK],['Diesel-indexed',PK]]));
+ const tr=D.tenants.map(t=>({k:t,v:sum(zones().map(z=>sum(D.tenant.revenue[t][z].slice(a,b)))),c:TC[t]})).sort((p,q)=>q.v-p.v);bars($('tnT'),tr.map(r=>({k:r.k,v:r.v,c:r.c,s:pc(100*r.v/sum(tr.map(q=>q.v)))})),{f:NG});
+ line($('tnRa'),{x:D.tenancy.map(r=>r.month),series:[{n:'Tenancy ratio',v:D.tenancy.map(r=>r.tenancy_ratio),c:VI}],yf:v=>v.toFixed(2)+'×',xt:4,ymin:1.6,ymax:1.8,h:250});
+ cols($('tnM'),{cats:D.margin_bins.map(r=>r.k),series:[{n:'Towers',c:VI,v:D.margin_bins.map(r=>r.v)}],cs:D.margin_bins.map((r,i)=>i===0?RD:i<2?PK:VI),labels:1,yf:v=>fmt(v),h:250,xl:c=>c.replace('Loss-making','Loss')});
+ $('tnV').innerHTML=`<div style="display:flex;gap:12px;align-items:center;margin-bottom:6px"><div class="ki" style="background:#FFE4E6;color:${RD};width:46px;height:46px;border-radius:14px">${svgI('tower')}</div><div><div class="num" style="font-size:28px;font-weight:800;color:${DEEP};line-height:1">${D.metrics.vacant_towers}</div><div class="q" style="margin:2px 0 0">towers, ${NG(D.metrics.vacant_opex_ltm)} opex in 2026</div></div></div>`+tbl([{h:'Site',f:r=>r.site_id},{h:'State',f:r=>r.state},{h:'Opex 2026',r:1,f:r=>NG(r.opex_ltm)}],D.vacant.slice(0,5))+'<div class="q">Market them for colocation, or decommission and recover the generator and batteries.</div>';
+ $('tnO').innerHTML=tbl([{h:'Site',f:r=>r.site_id},{h:'State',f:r=>r.state},{h:'Structure',f:r=>`${r.structure} ${r.height_m} m`},{h:'Power set-up',f:r=>r.config},{h:'Revenue 2026',r:1,f:r=>NG(r.revenue)},{h:'Margin',r:1,html:1,f:r=>`<span class="b ${r.ebitda_margin_pct<0?'b-r':r.ebitda_margin_pct<40?'b-a':'b-g'}">${pc(r.ebitda_margin_pct,0)}</span>`}],D.opp.slice(0,6))};
+/* ===== 7 solar ===== */
+R.solar=()=>{const m=D.metrics.hybrid,c=D.cand;
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'sun',t:'am',l:'Sites on solar hybrid',v:pc(D.metrics.hybrid_share_end_pct),sub:`${m.converted_sites} converted since Jan 2024`})}${kpi({i:'drop',t:'pk',l:'Measured diesel cut',v:pc(m.median_litre_reduction_pct,0),sub:'median, against similar diesel-only sites',sp:D.event.map(r=>r.litres_invoiced)})}${kpi({i:'money',t:'vi',l:'Next 500 conversions',v:NG(m.top500_capex),sub:`capex · median payback ${m.top500_median_payback.toFixed(1)} years`})}${kpi({i:'gauge',t:'gr',l:'Next 500: 8-year NPV',v:NG(m.top500_npv),sub:`at ₦${fmt(m.fwd_price)}/L and a 22% discount rate`,sp:D.cand_curve.slice(0,22).map(r=>r.cum_npv)})}</div>
+ <div class="g c23">${card('soMap','Where solar pays back','Sites with a positive 8-year NPV, by state · darker = more candidates')}${card('soE','What happened when a site went hybrid','Average litres per site per month around the switch (month 0) · '+m.measured_sites+' converted sites')}</div>
+ <div class="g c11">${card('soC','How many sites to convert','Cumulative 8-year NPV as sites are converted best-first; it peaks where extra sites stop paying back')}${card('soS','Every candidate site','Payback vs yearly saving; larger dot = more capex; pink = top 500')}</div>
+ <div class="card" style="margin-bottom:16px"><h3>Convert these first<span class="tg">INVEST</span></h3><div class="q">Highest 8-year NPV · capex ≈ ₦1.6m per kWp solar + ₦0.65m per kWh lithium + ₦8m balance of system</div><div id="soT"></div></div>
+ ${insight(`<b>Why the saving is believable.</b> It is measured, not assumed: each converted site is compared before and after with diesel-only sites over the same months (difference-in-differences), so diesel-price moves and seasons cancel out. Savings use the 2026 average of ₦${fmt(m.fwd_price)}/L; if diesel fell to ₦1,300/L, paybacks would run roughly ${Math.round(100*(m.fwd_price/1300-1))}% longer.`)}`;
+ nmap($('soMap'),{val:r=>r.npv_sites,f:v=>fmt(v),label:'Positive-NPV sites',tipf:(s,r)=>`<b>${esc(s)}</b><br>${fmt(r.npv_sites)} sites worth converting<br>combined NPV ${NG(r.npv_sum)}`});
+ const ev=D.event;line($('soE'),{x:ev.map(r=>r.rel),series:[{n:'Litres per site-month',v:ev.map(r=>r.litres_invoiced),c:AM}],xl:v=>v===0?'Switch':(v>0?'+':'')+v,yf:v=>fmt(v)+' L',xt:16,ymin:0,h:300});
+ line($('soC'),{x:D.cand_curve.map(r=>r.rank),series:[{n:'Cumulative NPV',v:D.cand_curve.map(r=>r.cum_npv),c:GR}],xl:v=>fmt(v),yf:NG,xt:5,h:280});
+ scatter($('soS'),D.cand_scatter.filter(r=>r.payback_yrs<12).map(r=>({x:r.saving_ngn_yr,y:r.payback_yrs,r:2+r.capex_ngn/1.4e7,c:r.rank<=500?PK:VI,o:r.rank<=500?.65:.2,t:`rank ${r.rank}: saves ${NG(r.saving_ngn_yr)}/yr, payback ${r.payback_yrs.toFixed(1)} yrs`})),{xl:'Yearly saving (₦)',yl:'Payback (years)',xf:NG,yf:v=>v.toFixed(0)+'y',xt:4,h:280});
+ $('soT').innerHTML=tbl([{h:'#',r:1,f:r=>r.rank},{h:'Site',f:r=>r.site_id},{h:'State',f:r=>r.state},{h:'Set-up today',f:r=>r.config},{h:'Litres saved / yr',r:1,f:r=>fmt(r.litres_saved_yr)},{h:'Capex',r:1,f:r=>NG(r.capex_ngn)},{h:'Payback',r:1,html:1,f:r=>`<span class="b b-g">${r.payback_yrs.toFixed(1)} y</span>`},{h:'NPV (8 y)',r:1,f:r=>NG(r.npv_ngn_8y)}],c.slice(0,8))};
+/* ===== 8 predictive ===== */
+R.predict=()=>{const gf=D.gf_cmp.find(r=>r.model==='Gradient boosting'),fc=D.fc_met,fm=fc[0],fn=fc[2];
+ $('page').innerHTML=`<div class="g k4">${kpi({i:'ai',t:'vi',l:'Generator-failure model (test AUC)',v:gf.roc_auc.toFixed(2),sub:`tested Mar – Nov 2026 · base rate ${pc(100*gf.base_rate)}`})}${kpi({i:'alert',t:'pk',l:'Failures caught in top 10% of sites',v:pc(100*gf.recall_top10,0),sub:`${gf.lift_top10.toFixed(1)}× better than random visits`})}${kpi({i:'drop',t:'am',l:'Diesel demand forecast error',v:pc(fm.MAPE,1),sub:`vs ${pc(fn.MAPE,1)} same-month-last-year, ${pc(fc[1].MAPE,1)} last-month`,sp:D.fc.slice(-12).map(r=>r.litres)})}${kpi({i:'shield',t:'gr',l:'Planted data defects caught',v:pc(100*sum(D.dq.map(r=>Math.min(r.detected,r.injected)))/sum(D.dq.map(r=>r.injected)),2),sub:`${D.dq.length} defect types planted in the raw data`})}</div>
+ <div class="g c23">${card('prMap','Generator-failure risk by state','Mean predicted chance of a failure in Jan 2027, all sites · darker = riskier')}${card('prB','Why generators fail','Next-month failure rate by how many due services were actually done · test months')}</div>
+ <div class="g c11"><div class="card"><h3>Send crews here next month<span class="tg">ACT</span></h3><div class="q">Highest predicted generator-failure risk, from Dec 2026 data</div><div id="prW"></div></div>${card('prF','Network diesel demand','Actual litres vs forecasts on the hold-out months (Jul – Dec 2026)')}</div>
+ <div class="g c3">${card('prC','Can we trust the risk score?','Predicted vs observed failure rate by risk decile')}<div class="card"><h3>Planted defects found</h3><div class="q">Injected into the raw layer with a fixed seed</div><div id="prD"></div></div><div class="card"><h3>Integrity & cross-checks</h3><div class="q">Run on the cleaned SQLite database</div><div id="prI"></div></div></div>`;
+ nmap($('prMap'),{val:r=>r.mean_risk==null?null:100*r.mean_risk,f:v=>pc(v,1),label:'Mean failure risk'});
+ cols($('prB'),{cats:D.gf_band.map(r=>r.pm_band),series:[{n:'Failure rate next month',c:PK,v:D.gf_band.map(r=>100*r.failure_rate)}],cs:D.gf_band.map((r,i)=>i===0?RD:i===1?PK:VI),labels:1,yf:v=>v.toFixed(1)+'%',xl:c=>c.replace(' (on schedule)','').replace(' of due services',''),h:310});
+ $('prW').innerHTML=tbl([{h:'Site',f:r=>r.site_id},{h:'Zone',f:r=>r.zone},{h:'Set-up',f:r=>r.config_now},{h:'Gen age',r:1,f:r=>r.gen_age+' y'},{h:'Run-h since service',r:1,f:r=>r.est_hours_since_pm>=2000?'2,000+':fmt(r.est_hours_since_pm)},{h:'Risk',r:1,html:1,f:r=>`<span class="b ${r.risk_next_month>.2?'b-r':'b-a'}">${pc(100*r.risk_next_month,0)}</span>`}],D.gf_watch.slice(0,7));
+ const f=D.fc.slice(-12);line($('prF'),{x:f.map(r=>r.month),series:[{n:'Actual',v:f.map(r=>r.litres),c:VI,fill:false},{n:'Model',v:f.map(r=>r.model||null),c:PK,fill:false},{n:'Same month last year',v:f.map((r,i)=>i>=6?r.lag12:null),c:AM,dash:1,fill:false,w:1.8}],yf:v=>N(v)+' L',area:false,h:290});
+ $('prF').insertAdjacentHTML('afterbegin',legend([['Actual',VI],['Model',PK],['Same month last year',AM]]));
+ const cal=D.gf_cal.filter(r=>r.model==='Gradient boosting');scatter($('prC'),cal.map(r=>({x:100*r.mean_predicted,y:100*r.observed,r:6,c:VI,o:.85,t:`predicted ${(100*r.mean_predicted).toFixed(1)}%, observed ${(100*r.observed).toFixed(1)}%`})),{xl:'Predicted (%)',yl:'Observed (%)',diag:1,xf:v=>v.toFixed(0),yf:v=>v.toFixed(0),h:260,xt:4});
+ bars($('prD'),D.dq.map(r=>({k:r.defect.replace(/_/g,' '),v:r.injected,c:r.recall_pct>=99?GR:AM,s:`${fmt(Math.min(r.detected,r.injected))} found`})),{f:v=>fmt(v)});
+ $('prI').innerHTML=tbl([{h:'Check',f:r=>r.check_name},{h:'Violations',r:1,html:1,f:r=>`<span class="b ${r.violations?'b-r':'b-g'}">${r.violations}</span>`}],D.integrity)+tbl([{h:'SQL vs pandas',f:r=>r.check.replace(' (incidents vs site-month)','')},{h:'',r:1,html:1,f:r=>`<span class="b ${r.match?'b-g':'b-r'}">${r.match?'Pass':'Fail'}</span>`}],D.xcheck)};
+function render(){const id=location.hash.slice(1)||'exec',p=PAGES.find(q=>q[0]===id)||PAGES[0];document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.p===p[0]));
+ const on=document.querySelector('.rail a.on');if(on&&innerWidth<900)$('rail').scrollLeft=Math.max(0,on.offsetLeft-90);
+ $('title').textContent=p[0]==='exec'?'Tower Operations Command Centre':p[1];$('sub').textContent=p[3];R[p[0]]()}
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});$('fZone').onchange=render;let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(render,200)});
+$('aboutBtn').onclick=()=>$('modal').style.display='grid';$('closeM').onclick=()=>$('modal').style.display='none';$('modal').onclick=e=>{if(e.target.id==='modal')$('modal').style.display='none'};
+render();
+</script>
+</body>
+</html>

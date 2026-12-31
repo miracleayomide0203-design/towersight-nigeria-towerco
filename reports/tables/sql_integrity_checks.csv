@@ -1,0 +1,7 @@
+check_name,violations
+tenancy without site,0
+incident without site,0
+duplicate delivery tickets,0
+negative invoiced litres,0
+availability outside 0-100,0
+site-month duplicates,0

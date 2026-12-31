@@ -1,0 +1,71 @@
+{
+  "name": "TowerSight - Plum and Pink",
+  "dataColors": [
+    "#7C3AED",
+    "#EC4899",
+    "#D97706",
+    "#0284C7",
+    "#16A34A",
+    "#2A0E5E",
+    "#C4B5FD",
+    "#E11D48"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2A0E5E",
+  "tableAccent": "#DB2777",
+  "good": "#16A34A",
+  "neutral": "#D97706",
+  "bad": "#E11D48",
+  "maximum": "#4C1D95",
+  "center": "#EC4899",
+  "minimum": "#FCE7F3",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#3B2A5A"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2A0E5E"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2A0E5E"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26,
+      "color": "#2A0E5E"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

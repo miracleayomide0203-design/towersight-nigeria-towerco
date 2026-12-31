@@ -1,0 +1,71 @@
+Lease Revenue =
+SUM ( SiteMonth[revenue] )
+
+EBITDA =
+SUM ( SiteMonth[ebitda] )
+
+EBITDA Margin =
+DIVIDE ( [EBITDA], [Lease Revenue] )
+
+Site Opex =
+SUM ( SiteMonth[opex_total] )
+
+Diesel Cost =
+SUM ( SiteMonth[diesel_cost] )
+
+Diesel Share of Opex =
+DIVIDE ( [Diesel Cost], [Site Opex] )
+
+Diesel Index Recovery =
+DIVIDE ( SUM ( SiteMonth[rev_diesel_component] ), [Diesel Cost] )
+
+SLA Credits =
+SUM ( SiteMonth[sla_penalty] )
+
+Availability =
+1 - DIVIDE ( SUM ( SiteMonth[down_h_chargeable] ), SUM ( SiteMonth[hours_in_month] ) )
+
+Site-Months =
+COUNTROWS ( SiteMonth )
+
+SLA Breach Share =
+DIVIDE ( SUM ( SiteMonth[breach] ), [Site-Months] )
+
+Litres Invoiced =
+SUM ( SiteMonth[litres_invoiced] )
+
+Litres per Site-Month =
+DIVIDE ( [Litres Invoiced], [Site-Months] )
+
+Unexplained Litres =
+SUM ( SiteMonth[unexplained_pos_l] )
+
+Unexplained Diesel Value =
+SUM ( SiteMonth[unexplained_value] )
+
+Flagged Site-Months =
+SUM ( SiteMonth[flag_unexplained] )
+
+Generator Share of Hours =
+DIVIDE ( SUM ( SiteMonth[dg_run_hours] ), SUM ( SiteMonth[dg_run_hours] ) + SUM ( SiteMonth[grid_hours] ) + SUM ( SiteMonth[solar_hours] ) + SUM ( SiteMonth[battery_hours] ) )
+
+Incidents =
+COUNTROWS ( Incidents )
+
+Downtime Hours =
+SUM ( Incidents[duration_h] )
+
+Generator Failures =
+SUM ( SiteMonth[dg_failures] )
+
+Tenant Revenue =
+SUM ( TenantMonth[revenue] )
+
+Tenant Credits =
+SUM ( TenantMonth[penalty] )
+
+Credits % of Fees =
+DIVIDE ( [Tenant Credits], [Tenant Revenue] )
+
+Avg Diesel Price =
+AVERAGE ( DieselPrice[diesel_ngn_per_litre] )

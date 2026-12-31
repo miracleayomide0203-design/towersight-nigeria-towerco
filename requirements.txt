@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+python-pptx
+playwright
+openpyxl
+pytest

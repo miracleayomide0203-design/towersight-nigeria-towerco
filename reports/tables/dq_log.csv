@@ -1,0 +1,7 @@
+table,check,rows_affected,action,severity
+sites,"State name variants (case, 'State' suffix, spaces, 'Abuja FCT')",180,Mapped to the 37 canonical names,Medium
+fuel_deliveries,"Duplicate delivery tickets (same site, date, vendor, litres)",320,Removed; flagged for vendor billing review,High
+fuel_deliveries,Negative invoiced litres (sign error),59,Absolute value taken; source system fix requested,Medium
+fuel_deliveries,Delivery with no sensor reading,1500,Kept; excluded from short-fill test,Low
+incidents,"Implausible duration for its cause (over its cause limit, or > 25x the cause median)",40,Set to missing; excluded from downtime and MTTR,High
+site_month_energy,Tank telemetry offline for the month,1423,Kept; excluded from fuel-integrity scoring,Medium

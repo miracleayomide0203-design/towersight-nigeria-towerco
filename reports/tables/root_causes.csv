@@ -1,0 +1,10 @@
+root_cause,incidents,hours,mttr_h,p90_h,chargeable_share,affects_power
+Fibre cut (tenant transmission),16985,196390.71,8.95,22.3,0.0,False
+Access denial (community / landlord),3760,112766.37,20.25,64.595,0.3321808510638298,True
+Equipment theft / vandalism,4644,89409.18,13.99,39.730999999999995,1.0,True
+Generator failure,7585,46790.35,4.36,14.58,1.0,True
+Diesel stock-out,2062,23388.02,10.87,22.068,1.0,True
+Rectifier / power-system fault,3842,20892.36,4.52,9.85,1.0,True
+State agency site sealing (levies),276,16912.4,50.185,106.055,0.0,True
+Battery bank failure,2187,15870.21,6.03,13.13,1.0,True
+Planned maintenance,4842,7913.14,1.5,2.5390000000000055,0.0,True

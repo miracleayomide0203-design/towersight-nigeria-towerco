@@ -1,0 +1,6 @@
+defect,injected,detected,recall_pct
+duplicate_delivery_tickets,320,320,100.0
+state_name_variants,180,180,100.0
+negative_invoiced_litres,60,59,98.3
+implausible_incident_durations,40,40,100.0
+sensor_offline_site_months,1423,1423,100.0
