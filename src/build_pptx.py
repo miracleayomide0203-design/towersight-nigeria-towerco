@@ -19,7 +19,7 @@ from pptx.util import Inches, Pt
 
 from src import config as C
 
-HF, BF, W, H, TOTAL = "Century Gothic", "Arial", 13.333, 7.5, 22
+HF, BF, W, H, TOTAL = "Century Gothic", "Arial", 13.333, 7.5, 24
 rgb = lambda h: RGBColor.from_string(h.lstrip("#"))
 PLUM, VIO, PINK, PINKL, LIL, INK, MUT, LINE = (rgb(x) for x in ("#2A0E5E", "#7C3AED", "#DB2777", "#FCE7F3", "#F5F0FD", "#2B1B47", "#6E6487", "#E6DDF5"))
 WHITE, AMB, SKY, GRN, RED, SOFT = (rgb(x) for x in ("#FFFFFF", "#D97706", "#0284C7", "#16A34A", "#E11D48", "#D8C9F3"))
@@ -137,8 +137,8 @@ def tbl(s, x, y, w, cols, rows, widths=None, size=10.5, rh=.34):
         for j, v in enumerate(row):
             cell = t.cell(i, j); cell.text = str(v); cell.margin_left = cell.margin_right = Inches(.08)
             cell.fill.solid(); cell.fill.fore_color.rgb = PLUM if i == 0 else (LIL if i % 2 else WHITE)
-            sv = str(v); num = i > 0 and j > 0 and (sv[:1].isdigit() or sv[:1] in "₦+-−" or sv.endswith("%"))
-            p = cell.text_frame.paragraphs[0]; p.alignment = PP_ALIGN.RIGHT if num or (i == 0 and j > 0 and str(rows[0][j])[:1] in "0123456789₦+-−" ) else PP_ALIGN.LEFT
+            sv = str(v); num = i > 0 and j > 0 and len(sv) < 14 and (sv[:1].isdigit() or sv[:1] in "₦+-−" or sv.endswith("%"))
+            p = cell.text_frame.paragraphs[0]; p.alignment = PP_ALIGN.RIGHT if num or (i == 0 and j > 0 and len(str(rows[0][j])) < 14 and str(rows[0][j])[:1] in "0123456789₦+-−" ) else PP_ALIGN.LEFT
             f = p.runs[0].font if p.runs else p.font
             f.size = Pt(size); f.name = BF; f.bold = i == 0; f.color.rgb = WHITE if i == 0 else INK
             cell.vertical_anchor = MSO_ANCHOR.MIDDLE
@@ -188,18 +188,18 @@ def build():
     text(s, x + .25, y + .22, 3.45, 1.7, [[("The question for the board: ", True), ("where is margin leaking, by state and by site, and which fixes pay back first?", False)]], 13, False, WHITE)
 
     # 3 platform
-    s = frame(prs, nx(), "The platform", "TowerSight: eight views, one question each", "Raw site telemetry, fuel tickets, incidents and leases → cleaned SQL warehouse → models → dashboard, deck and Power BI")
-    mods = [("Command centre", "Is the business making money, and where is it leaking?"), ("Energy & diesel", "Where does power come from, and what does diesel cost us?"),
+    s = frame(prs, nx(), "The platform", "TowerSight: ten views, one question each", "Raw site telemetry, fuel tickets, incidents and leases → cleaned SQL warehouse → models → dashboard, deck and Power BI")
+    mods = [("Command centre", "Is the business making money, and where is it leaking?"), ("Site league", "Which towers make the money, and which lose it?"), ("Energy & diesel", "Where does power come from, and what does diesel cost us?"),
             ("Fuel integrity", "Which sites burn more diesel than their generators need?"), ("Uptime & SLA", "Where do we miss 99.95%, and what do credits cost?"),
-            ("Outages & security", "Why do sites go down, and which states need guards?"), ("Tenancy & revenue", "Where can a second tenant lift margin?"),
+            ("Outages & security", "Why do sites go down, and which states need guards?"), ("Tenancy & revenue", "Where can a second tenant lift margin?"), ("Board & cash", "What does each tower earn, and who pays late?"),
             ("Solar ROI", "Which sites should go hybrid first, and at what payback?"), ("Predictive & risk", "Which generators fail next month?")]
     for i, (a, b) in enumerate(mods):
-        x = .55 + (i % 4) * 3.1; y = 2.2 + (i // 4) * 2.15
-        box(s, x, y, 2.9, 1.95, fill=LIL if i % 2 == 0 else PINKL)
+        x = .55 + (i % 5) * 2.48; y = 2.2 + (i // 5) * 2.15
+        box(s, x, y, 2.33, 1.95, fill=LIL if i % 2 == 0 else PINKL)
         box(s, x + .22, y + .22, .45, .45, fill=PLUM, shape=MSO_SHAPE.OVAL)
         text(s, x + .22, y + .22, .45, .45, f"{i+1}", 12, True, WHITE, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE, HF)
-        text(s, x + .22, y + .8, 2.5, .4, a, 14, True, PLUM, font=HF)
-        text(s, x + .22, y + 1.2, 2.5, .7, b, 11.5, False, INK)
+        text(s, x + .22, y + .8, 2.0, .4, a, 13, True, PLUM, font=HF)
+        text(s, x + .22, y + 1.2, 1.95, .7, b, 11, False, INK)
     text(s, .55, 6.5, 12.2, .3, "Every state view is drawn on the real map of Nigeria (geoBoundaries / GRID3, CC BY 4.0).", 11, False, MUT)
 
     # 4 exec summary
@@ -225,6 +225,17 @@ def build():
     tbl(s, 6.9, 2.35, 5.85, ["State", "Zone", "Margin", "Uptime", "L/site/mo"], rows, [1.35, 1.45, 1.0, 1.05, 1.0])
     best = st2.tail(3).iloc[::-1]
     insight(s, 6.9, 5.0, 5.85, 1.75, "Read it like this", f"Best: {', '.join(f'{r.state} {r.margin_ltm:.0f}%' for r in best.itertuples())}. The worst states pair high diesel burn with theft and access denial, so the fix is security and power, not price.")
+
+    # site league
+    B = M["board"]; tp = T("board_top_sites"); bt = T("board_bottom_sites"); qq = T("board_quartiles"); tb = T("board_tenancy_economics")
+    s = frame(prs, nx(), "Site league", f"The best 20% of towers earn {B['top20_ebitda_share']:.0f}% of EBITDA; {B['loss_sites']} sites lose money", "Best and worst sites by 2026 EBITDA, with the reason behind each")
+    text(s, .55, 1.95, 6.0, .3, "Top 6 sites: protect", 13, True, GRN, font=HF)
+    tbl(s, .55, 2.3, 6.0, ["Site", "State", "#", "EBITDA", "Margin", "Why"], [[r.site_id, r.state, int(r.tenants), mn(r.ebitda), f"{r.margin:.0f}%", r.why.replace("meets SLA", "SLA met")] for r in tp.head(6).itertuples()], [1.05, .8, .4, .85, .6, 2.3], size=9, rh=.3)
+    text(s, 6.75, 1.95, 6.0, .3, "Bottom 6 tenanted sites: fix or exit", 13, True, RED, font=HF)
+    tbl(s, 6.75, 2.3, 6.0, ["Site", "State", "#", "EBITDA", "Margin", "Why"], [[r.site_id, r.state, int(r.tenants), mn(r.ebitda), f"{r.margin:.0f}%", ", ".join(r.why.split(", ")[:2])] for r in bt.head(6).itertuples()], [1.05, .8, .4, .85, .6, 2.3], size=9, rh=.3)
+    add_chart(s, XL_CHART_TYPE.COLUMN_CLUSTERED, [f"{t} tenant{'s' if t != '1' else ''}" for t in tb.tband], [("EBITDA margin", tb.margin.round(1).tolist())], .55, 5.3, 4.2, 1.6, [VIO], fmt='0"%"', labels=True, label_fmt='0"%"', gap=60)
+    tbl(s, 4.95, 5.35, 4.1, ["Quartile", "EBITDA share", "Margin", "Tenants"], [[r.quartile.replace(" (top 25%)", " top").replace(" (bottom 25%)", " bottom"), f"{r.ebitda_share:.0f}%", f"{r.margin:.0f}%", f"{r.tenants:.1f}"] for r in qq.itertuples()], [1.3, 1.1, .8, .9], size=9, rh=.3)
+    insight(s, 9.25, 5.3, 3.5, 1.55, "So what", f"Margin climbs from {tb.margin.iloc[0]:.0f}% with one tenant to {tb.margin.iloc[-1]:.0f}% with four or more. Sell colocation on the bottom quartile.")
 
     # 6 waterfall
     s = frame(prs, nx(), "Where every naira goes", f"{bn(L['revenue'])} of lease revenue became {bn(L['ebitda'])} of EBITDA in 2026", "Revenue to EBITDA bridge, all sites, Jan – Dec 2026")
@@ -371,6 +382,20 @@ def build():
     insight(s, .55, 4.75, 12.2, 2.0, "How the work is checked", ["SQL and pandas compute availability and chargeable downtime independently; both match. Integrity checks (orphan tenancies, duplicate tickets, negative litres, availability outside 0–100) return zero violations.",
                                                                 "Models are tested only on months they never saw. Where machine learning did not beat a simple rule (fuel theft), the rule is what I recommend."])
 
+    # board & cash
+    ue = T("board_unit_economics"); ag = T("board_ageing")
+    s = frame(prs, nx(), "Board & cash", f"Each tower earns {mn(B['rev_tower_month'])} a month; {B['cash_conversion_pct']:.1f}% of invoices turned into cash", "Unit economics per tower, US$ earnings and receivables by tenant, 2026")
+    stat(s, .55, 1.85, 2.9, 1.25, mn(B["rev_tower_month"]), f"revenue per tower per month (+{100*(B['rev_tower_month']/B['rev_tower_month_prior']-1):.0f}% on 2025)")
+    stat(s, 3.65, 1.85, 2.9, 1.25, mn(B["ebitda_tower_month"]), "EBITDA per tower per month", GRN)
+    stat(s, 6.75, 1.85, 2.9, 1.25, f"${B['revenue_usd_2026']/1e6:,.0f}m", f"revenue in US$ at the CBN rate (+{100*(B['revenue_usd_2026']/B['revenue_usd_2025']-1):.0f}%)", VIO)
+    stat(s, 9.85, 1.85, 2.9, 1.25, f"{B['dso_network']:.0f} days", f"DSO · {bn(B['receivable_end'])} owed at Dec 2026", PINK)
+    u2 = ue[ue.month >= "2026-01"]
+    add_chart(s, XL_CHART_TYPE.LINE, [ML(m) for m in u2.month], [("Revenue / tower", (u2.rev_tower / 1e6).round(2).tolist()), ("Opex / tower", (u2.opex_tower / 1e6).round(2).tolist()), ("EBITDA / tower", (u2.ebitda_tower / 1e6).round(2).tolist())], .55, 3.3, 6.2, 3.5, [VIO, PINK, GRN], legend=True, fmt='₦0.0"m"')
+    ag = ag.set_index("tenant").loc[["Globacom", "MTN", "Airtel", "T2", "ISP / 5G"]]
+    add_chart(s, XL_CHART_TYPE.BAR_STACKED, ag.index.tolist()[::-1], [(c, (ag[c] / 1e9).round(2).tolist()[::-1]) for c in ag.columns], 7.0, 3.3, 3.2, 3.5, [GRN, SKY, AMB, RED], legend=True, fmt='₦0"bn"', gap=50)
+    dso = B["dso_by_tenant"]
+    insight(s, 10.4, 3.3, 2.35, 3.5, "Credit risk", f"Globacom {dso['Globacom']:.0f} and T2 {dso['T2']:.0f} days to pay vs MTN {dso['MTN']:.0f}. MTN + Airtel are {B['mtn_airtel_share']:.0f}% of revenue. Escalate before 90 days.")
+
     # 21 plan
     s = frame(prs, nx(), "90-day plan", "What I would do first, in order of speed to cash")
     cols = [("Days 0–30", "Stop the leaks", [f"Field audits at the rule's flagged sites (top {min(100, len(T('fuel_site_ranking_6m')))} by value)", "Sensor-verified delivery for vendors F and C", "Weekly generator watch-list to field teams"]),
@@ -393,7 +418,7 @@ def build():
              "Cleaning with planted defects, a SQLite warehouse and SQL KPI queries cross-checked against pandas",
              "Indexed lease fees, SLA credit bands, a fuel-integrity model, a difference-in-differences solar study and an NPV ranking",
              "Generator-failure and diesel-demand models tested on unseen months",
-             "An 8-page web dashboard with a Nigeria state map on every page, this deck and a Power BI project"]
+             "A 10-page web dashboard with data labels and a Nigeria state map on every page, a site league, board cash view, this deck and a Power BI project"]
     text(s, .7, 1.75, 7.0, 4.2, [[("•  ", True), (t, False)] for t in items], 13.5, False, rgb("#E9D5FF"), space=10)
     text(s, .7, 5.75, 7.2, .35, "Live dashboard", 11, True, rgb("#FBCFE8"))
     text(s, .7, 6.05, 7.2, .3, C.LIVE_URL, 11, False, WHITE)

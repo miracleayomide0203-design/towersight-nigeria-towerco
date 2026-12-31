@@ -69,6 +69,8 @@ def frames():
         "GenfailByPM": (T("genfail_by_pm_band"), []), "GenfailWatchlist": (T("genfail_watchlist"), []), "GenfailModels": (T("genfail_model_comparison"), []),
         "TheftModels": (T("theft_model_comparison"), []), "ForecastMetrics": (T("forecast_metrics"), []), "RootCauses": (T("root_causes"), []),
         "ColocationTargets": (T("colocation_opportunities"), []), "DQDetection": (T("dq_detection_recall"), []),
+        "SiteLeague": (pd.concat([T("board_top_sites").assign(group="Top 15"), T("board_bottom_sites").assign(group="Bottom 15")]), []),
+        "Collections": (T("board_collections"), []), "UnitEconomics": (T("board_unit_economics"), []), "Ageing": (T("board_ageing"), []),
     }
 
 
@@ -210,6 +212,12 @@ def build_pages():
             ((848, 204, 416, 236), visual("donutChart", {"Category": [col("TenantMonth", "tenant")], "Y": [mea(M_, "Tenant Revenue")]}, "Revenue by tenant")),
             ((16, 452, 1248, 236), tbl([col("ColocationTargets", "site_id"), col("ColocationTargets", "state"), col("ColocationTargets", "structure"), agg("ColocationTargets", "height_m", "max"),
                                         col("ColocationTargets", "config"), agg("ColocationTargets", "revenue", "sum"), agg("ColocationTargets", "ebitda_margin_pct", "avg")], "Colocation targets: single tenant, ≥ 30 m, demand states"))])
+    page("Site League & Cash", "Best and worst sites, unit economics per tower and collections by tenant", [
+        ((16, 84, 820, 300), tbl([col("SiteLeague", "group"), col("SiteLeague", "site_id"), col("SiteLeague", "state"), agg("SiteLeague", "tenants", "max"),
+                                  agg("SiteLeague", "ebitda", "sum"), agg("SiteLeague", "margin", "avg"), col("SiteLeague", "why")], "Top and bottom 15 sites by 2026 EBITDA")),
+        ((848, 84, 416, 300), visual("clusteredBarChart", {"Category": [col("Collections", "tenant")], "Y": [agg("Collections", "receivable", "max")]}, "Peak receivable by tenant")),
+        ((16, 396, 820, 292), visual("lineChart", {"Category": [col("UnitEconomics", "month")], "Y": [agg("UnitEconomics", "rev_tower", "avg"), agg("UnitEconomics", "opex_tower", "avg"), agg("UnitEconomics", "ebitda_tower", "avg")]}, "Revenue, opex and EBITDA per tower per month")),
+        ((848, 396, 416, 292), tbl([col("Ageing", "tenant"), agg("Ageing", "0-30 days", "sum"), agg("Ageing", "31-60 days", "sum"), agg("Ageing", "61-90 days", "sum"), agg("Ageing", "Over 90 days", "sum")], "Receivables ageing, Dec 2026"))], slicers=False)
     page("Solar ROI", "Measured diesel savings and the next sites worth converting", [
         ((16, 84, 620, 300), visual("lineChart", {"Category": [col("HybridEventStudy", "rel")], "Y": [agg("HybridEventStudy", "litres_invoiced", "avg")]}, "Litres per site-month around conversion (month 0)")),
         ((648, 84, 616, 300), visual("scatterChart", {"Category": [col("HybridCandidates", "site_id")], "X": [agg("HybridCandidates", "saving_ngn_yr", "sum")], "Y": [agg("HybridCandidates", "payback_yrs", "avg")]}, "Payback vs yearly saving, every candidate")),

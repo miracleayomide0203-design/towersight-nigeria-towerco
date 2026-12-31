@@ -8,7 +8,7 @@ Built by **Olumuyiwa Ayomide Olorunfemi**.
 
 > All site-level data is synthetic. Market conditions are anchored to public figures: NBS diesel prices, the CBN exchange rate, off-grid shares, industry diesel use and the 2024 lease structure. See [docs/sources.md](docs/sources.md).
 
-![Command centre](reports/linkedin_pngs/01_executive_overview.png)
+![Command centre](reports/linkedin_pngs/01_command_centre.png)
 
 ## Headline results (2026)
 
@@ -21,6 +21,8 @@ Built by **Olumuyiwa Ayomide Olorunfemi**.
 | Power availability | 99.81% vs a 99.95% SLA; 10.7% of site-months breached; ₦9.0bn in credits |
 | Unexplained diesel | 3.35m litres, ₦5.8bn |
 | Solar hybrid | 420 sites converted, median diesel cut 60%; next 500 sites: ₦21.5bn capex, ₦13.3bn 8-year NPV, 2.2-year median payback |
+| Site league | top 20% of towers earn 40% of EBITDA; 28 sites lose money; margin rises from 41% (1 tenant) to 72% (4+) |
+| Unit economics & cash | ₦8.1m revenue and ₦4.8m EBITDA per tower per month; DSO 66 days (simulated collections); cash conversion 97.9% |
 | Generator-failure model | test ROC-AUC 0.81; top 10% of sites hold 48% of failures |
 | Fuel-theft rule | catches 76% of stolen litres at 69% precision (beat Isolation Forest) |
 
@@ -39,7 +41,7 @@ Built by **Olumuyiwa Ayomide Olorunfemi**.
 
 ## Dashboard pages
 
-Command centre · Energy & diesel · Fuel integrity · Uptime & SLA · Outages & security · Tenancy & revenue · Solar ROI · Predictive & risk. Every page has a Nigeria state map of its key measure, a zone and period filter, and annotated trends (lease reset, strikes, the May 2026 diesel spike). The dashboard is hand-built HTML and SVG, not Power BI; the Power BI project is a separate deliverable on the same data.
+Command centre · Site league · Energy & diesel · Fuel integrity · Uptime & SLA · Outages & security · Tenancy & revenue · Board & cash · Solar ROI · Predictive & risk. Every chart carries data labels, and every page has a Nigeria state map of its key measure, a zone and period filter, and annotated trends (lease reset, strikes, the May 2026 diesel spike). The dashboard is hand-built HTML and SVG, not Power BI; the Power BI project is a separate deliverable on the same data.
 
 ## Run it
 
@@ -54,6 +56,7 @@ Open `docs/index.html` in a browser to use the dashboard locally.
 
 - Synthetic data: results show the method, not any real company's performance. Fees, unit costs and SLA bands are illustrative.
 - Diesel prices are NBS Diesel Price Watch figures to May 2026. NBS had not published June – December 2026, so those months use market-tracker prices, marked on the chart.
+- Collections (payment days by tenant) and sustaining capex are simulated assumptions.
 - Models are tested only on months they never saw.
 
 MIT License · © 2026 Olumuyiwa Ayomide Olorunfemi

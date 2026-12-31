@@ -86,4 +86,18 @@ def test_dashboard_rules():
     assert "claude.ai" not in h and "Copy page data" not in h
     assert C.AUTHOR in h and "synthetic" in h.lower() and "geoBoundaries" in h
     assert re.search(r"@media\(max-width:900px\)\{\.rail", h), "mobile rule must sit in the rail style block"
-    assert h.count("nmap($(") == 8, "a Nigeria map on every page"
+    assert h.count("nmap($(") == 10, "a Nigeria map on every page"
+
+
+def test_board_league_and_cash():
+    top, bot = T("board_top_sites"), T("board_bottom_sites")
+    assert len(top) == 15 and len(bot) == 15 and top.ebitda.min() > bot.ebitda.max()
+    assert (bot.revenue > 0).all() and top.why.notna().all() and bot.why.notna().all()
+    q = T("board_quartiles"); assert abs(q.ebitda_share.sum() - 100) < 0.01
+    c = T("board_collections"); assert (c.receivable >= -1).all()
+    b = M["board"]; assert 0 < b["cash_conversion_pct"] <= 101 and b["dso_by_tenant"]["T2"] > b["dso_by_tenant"]["MTN"]
+
+
+def test_charts_carry_data_labels():
+    h = (C.WEB / "index.html").read_text()
+    assert "plab&&!stack" in h and "labels&&stack" in h

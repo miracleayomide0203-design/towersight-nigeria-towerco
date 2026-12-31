@@ -46,5 +46,17 @@
   "lo": "1.9%",
   "hi": "5.1%",
   "rev": false
+ },
+ "ebitda_tower": {
+  "label": "EBITDA per tower per month, 2026",
+  "lo": "₦4.2m",
+  "hi": "₦6.3m",
+  "rev": false
+ },
+ "rev_tower": {
+  "label": "Revenue per tower per month, 2026",
+  "lo": "₦7.5m",
+  "hi": "₦10.2m",
+  "rev": false
  }
 }

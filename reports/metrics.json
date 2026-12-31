@@ -1,72 +1,110 @@
 {
+ "sites": 5000,
+ "states": 37,
+ "tenancies_now": 8685,
+ "tenancy_ratio_now": 1.737,
+ "tenancy_ratio_start": 1.755,
+ "offgrid_share_pct": 45.1,
+ "hybrid_share_end_pct": 20.8,
+ "ltm": {
+  "revenue": 486417847630.419,
+  "ebitda": 286111432824.485,
+  "ebitda_margin_pct": 58.82,
+  "opex": 191317975396.216,
+  "diesel_cost": 100357250520.716,
+  "penalty": 8988439409.718039,
+  "litres": 57673900.0,
+  "litres_per_site_month": 961.2,
+  "availability_pct": 99.814,
+  "breach_share_pct": 10.66,
+  "unexplained_litres": 3350860.56090064,
+  "unexplained_value": 5828686156.3377495,
+  "diesel_share_of_opex_pct": 52.5,
+  "revenue_usd": 351812722.0959808,
+  "diesel_index_recovery_pct": 73.1,
+  "incidents": 16309
+ },
+ "prior": {
+  "revenue": 441642316694.20056,
+  "ebitda": 268368171066.23853,
+  "ebitda_margin_pct": 60.77,
+  "availability_pct": 99.816,
+  "litres": 59136210.0,
+  "penalty": 8117330070.154995,
+  "diesel_cost": 86731397384.932,
+  "unexplained_litres": 3389201.545948783
+ },
+ "full": {
+  "availability_pct": 99.823,
+  "penalty": 23302359162.81642,
+  "revenue": 1298752372070.5823,
+  "litres": 176948670.0
+ },
+ "fuel_model_coef": {
+  "per_dg_hour": 0.7807,
+  "per_dg_hour_per_kw": 0.3108,
+  "per_dg_hour_per_gen_year": 0.0211
+ },
+ "hybrid": {
+  "converted_sites": 420,
+  "measured_sites": 420,
+  "median_litre_reduction_pct": 60.5,
+  "candidates": 3617,
+  "top500_capex": 21509280000.0,
+  "top500_npv": 13326791038.129528,
+  "top500_litres_yr": 5973401.998689761,
+  "top500_median_payback": 2.23,
+  "positive_npv": 1218,
+  "fwd_price": 1637.0
+ },
+ "sensitivity_per_100": 1425456920,
+ "ltm_months": [
+  "2026-01",
+  "2026-12"
+ ],
+ "vacant_towers": 26,
+ "vacant_opex_ltm": 885760184.0500001,
+ "vendors_short": [
+  "Vendor F",
+  "Vendor C"
+ ],
+ "disclaimer": "Novacrest Towers Nigeria is fictional and every site-level record is synthetic. Market anchors (diesel prices, FX, fibre-cut rates, off-grid share) come from public sources listed in docs/sources.md.",
+ "board": {
+  "top20_ebitda_share": 40.18913306524951,
+  "loss_sites": 28,
+  "loss_value": -781754796.4942198,
+  "profitable_pct": 99.44,
+  "median_site_margin": 57.92636029535326,
   "sites": 5000,
-  "states": 37,
-  "tenancies_now": 8685,
-  "tenancy_ratio_now": 1.737,
-  "tenancy_ratio_start": 1.755,
-  "offgrid_share_pct": 45.1,
-  "hybrid_share_end_pct": 20.8,
-  "ltm": {
-    "revenue": 486417847630.419,
-    "ebitda": 286111432824.485,
-    "ebitda_margin_pct": 58.82,
-    "opex": 191317975396.216,
-    "diesel_cost": 100357250520.716,
-    "penalty": 8988439409.718039,
-    "litres": 57673900.0,
-    "litres_per_site_month": 961.2,
-    "availability_pct": 99.814,
-    "breach_share_pct": 10.66,
-    "unexplained_litres": 3350860.56090064,
-    "unexplained_value": 5828686156.3377495,
-    "diesel_share_of_opex_pct": 52.5,
-    "revenue_usd": 351812722.0959808,
-    "diesel_index_recovery_pct": 73.1,
-    "incidents": 16309
+  "rev_tower_month": 8106964.12717365,
+  "opex_tower_month": 3188632.9232702665,
+  "ebitda_tower_month": 4768523.880408083,
+  "rev_tenancy_month": 4662479.608442948,
+  "rev_tower_month_prior": 7360705.278236676,
+  "ebitda_tower_month_prior": 4472802.851103975,
+  "cash_conversion_pct": 97.9346939894672,
+  "receivable_end": 85695886633.10574,
+  "dso_network": 65.71897213043987,
+  "dso_by_tenant": {
+   "Airtel": 51.93947295163842,
+   "Globacom": 109.9404632335768,
+   "ISP / 5G": 81.53728752456297,
+   "MTN": 45.6180184582616,
+   "T2": 130.93390444162628
   },
-  "prior": {
-    "revenue": 441642316694.20056,
-    "ebitda": 268368171066.23853,
-    "ebitda_margin_pct": 60.77,
-    "availability_pct": 99.816,
-    "litres": 59136210.0,
-    "penalty": 8117330070.154995,
-    "diesel_cost": 86731397384.932,
-    "unexplained_litres": 3389201.545948783
+  "capex_2026": 10736550000.0,
+  "cash_after_capex_2026": 265514504560.45163,
+  "revenue_usd_2026": 351812722.0959809,
+  "revenue_usd_2025": 288104021.3059836,
+  "ebitda_usd_2026": 206821173.65401086,
+  "mtn_airtel_share": 74.23092001718932,
+  "pay_days": {
+   "MTN": 45,
+   "Airtel": 55,
+   "Globacom": 120,
+   "T2": 150,
+   "ISP / 5G": 80
   },
-  "full": {
-    "availability_pct": 99.823,
-    "penalty": 23302359162.81642,
-    "revenue": 1298752372070.5823,
-    "litres": 176948670.0
-  },
-  "fuel_model_coef": {
-    "per_dg_hour": 0.7807,
-    "per_dg_hour_per_kw": 0.3108,
-    "per_dg_hour_per_gen_year": 0.0211
-  },
-  "hybrid": {
-    "converted_sites": 420,
-    "measured_sites": 420,
-    "median_litre_reduction_pct": 60.5,
-    "candidates": 3617,
-    "top500_capex": 21509280000.0,
-    "top500_npv": 13326791038.129528,
-    "top500_litres_yr": 5973401.998689761,
-    "top500_median_payback": 2.23,
-    "positive_npv": 1218,
-    "fwd_price": 1637.0
-  },
-  "sensitivity_per_100": 1425456920,
-  "ltm_months": [
-    "2026-01",
-    "2026-12"
-  ],
-  "vacant_towers": 26,
-  "vacant_opex_ltm": 885760184.0500001,
-  "vendors_short": [
-    "Vendor F",
-    "Vendor C"
-  ],
-  "disclaimer": "Novacrest Towers Nigeria is fictional and every site-level record is synthetic. Market anchors (diesel prices, FX, fibre-cut rates, off-grid share) come from public sources listed in docs/sources.md."
+  "sustain_capex": 1200000
+ }
 }

@@ -19,10 +19,12 @@ bn = lambda v: f"₦{v/1e9:,.1f}bn" if abs(v) < 1e11 else f"₦{v/1e9:,.0f}bn"
 
 
 def html():
-    L, P, Hy = M["ltm"], M["prior"], M["hybrid"]
+    L, P, Hy, B = M["ltm"], M["prior"], M["hybrid"], M["board"]
     gf = MM["gen_failure"]["results"]["Gradient boosting"]; th = MM["theft"]["results"]["Engineering rule: >12% and >80 L unexplained (recommended)"]
     st = T("by_state").sort_values("margin_ltm"); gb = T("genfail_by_pm_band"); fc = T("forecast_metrics"); vd = T("vendor_shortfill").set_index("vendor")
-    rows = "".join(f"<tr><td>{r.state}</td><td>{r.zone}</td><td class=r>{r.margin_ltm:.1f}%</td><td class=r>{r.avail_ltm:.2f}%</td><td class=r>{r.litres_per_site_month:,.0f}</td><td class=r>{r.vandal_per100:.0f}</td></tr>" for r in st.head(6).itertuples())
+    rows = "".join(f"<tr><td>{r.state}</td><td>{r.zone}</td><td class=r>{r.margin_ltm:.1f}%</td><td class=r>{r.avail_ltm:.2f}%</td><td class=r>{r.litres_per_site_month:,.0f}</td><td class=r>{r.vandal_per100:.0f}</td></tr>" for r in st.head(3).itertuples())
+    B = M["board"]; tp = T("board_top_sites").head(3); bt = T("board_bottom_sites").head(3)
+    sites = "".join(f"<tr><td>{r.site_id}</td><td>{r.state}</td><td class=r>{r.tenants}</td><td class=r style='color:{'#E11D48' if r.ebitda < 0 else '#2A0E5E'}'>₦{r.ebitda/1e6:,.1f}m</td><td class=r>{r.margin:.0f}%</td><td>{r.why}</td></tr>" for r in pd.concat([tp, bt]).itertuples())
     css = """*{box-sizing:border-box}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:#2B1B47;font-size:10pt;line-height:1.45}
     .pg{height:297mm;padding:14mm 14mm 12mm;position:relative;page-break-after:always}
     .top{display:flex;justify-content:space-between;align-items:flex-start;gap:12pt}.k{display:inline-block;background:#FCE7F3;color:#BE185D;font-weight:700;font-size:7.5pt;letter-spacing:1pt;border-radius:20pt;padding:3pt 9pt}
@@ -47,12 +49,14 @@ def html():
     <li><b>SLA:</b> {L['breach_share_pct']:.1f}% of site-months fell below 99.95%. Theft and generator failure drive the chargeable downtime.</li>
     <li><b>Security:</b> theft, vandalism and access denial cluster in Borno, Zamfara and the Niger Delta states.</li>
     <li><b>Solar works:</b> {Hy['converted_sites']} converted sites cut diesel a median {Hy['median_litre_reduction_pct']:.0f}% against diesel-only peers.</li></ul></div></div>
-    <h2>Lowest-margin states</h2><table><tr><th>State</th><th>Zone</th><th class=r>Margin</th><th class=r>Availability</th><th class=r>Litres / site / month</th><th class=r>Security incidents / 100 sites / yr</th></tr>{rows}</table>{ft(1)}</div>"""
+    <h2>Lowest-margin states</h2><table><tr><th>State</th><th>Zone</th><th class=r>Margin</th><th class=r>Availability</th><th class=r>Litres / site / month</th><th class=r>Security incidents / 100 sites / yr</th></tr>{rows}</table>
+    <h2>Best and worst sites, 2026 (EBITDA)</h2><table><tr><th>Site</th><th>State</th><th class=r>Tenants</th><th class=r>EBITDA</th><th class=r>Margin</th><th>Why</th></tr>{sites}</table>
+{ft(1)}</div>"""
     p2 = f"""<div class="pg"><div class="two"><div><h2 style="margin-top:0">What I recommend (90 days)</h2><ul>
     <li><b>Days 0–30, stop the leaks:</b> audit the flagged sites (the rule catches {100*th['litres_caught_share']:.0f}% of stolen litres at {100*th['precision']:.0f}% precision); sensor-verified delivery for vendors F and C; weekly generator watch-list.</li>
     <li><b>Days 31–60, protect uptime:</b> guards and alarms in the top security states; spares for generator and rectifier faults; access agreements with communities and landlords.</li>
     <li><b>Days 61–90, invest:</b> first solar tranche from the top-500 list ({bn(Hy['top500_capex'])} capex, {bn(Hy['top500_npv'])} 8-year NPV at 22%, median payback {Hy['top500_median_payback']:.1f} years at ₦{Hy['fwd_price']:,.0f}/L); market single-tenant towers ≥ 30 m; decide on {M['vacant_towers']} empty towers.</li></ul>
-    <h2>Models, tested on unseen months</h2><ul><li>Generator failure next month: ROC-AUC {gf['roc_auc']:.2f}; the riskiest 10% of sites hold {100*gf['recall_top10']:.0f}% of failures ({gf['lift_top10']:.1f}× lift). Sites with under half of due services done fail {100*gb.failure_rate.iloc[0]:.1f}% of months vs {100*gb.failure_rate.iloc[-1]:.1f}% on schedule.</li>
+    <h2>Board KPIs</h2><ul><li>Top 20% of sites earn {B['top20_ebitda_share']:.0f}% of EBITDA; {B['loss_sites']} sites lose money. EBITDA per tower per month ₦{B['ebitda_tower_month']/1e6:.1f}m (revenue ₦{B['rev_tower_month']/1e6:.1f}m).</li><li>DSO {B['dso_network']:.0f} days (Globacom {B['dso_by_tenant']['Globacom']:.0f}, T2 {B['dso_by_tenant']['T2']:.0f}); cash conversion {B['cash_conversion_pct']:.1f}%; MTN + Airtel {B['mtn_airtel_share']:.0f}% of revenue.</li></ul><h2>Models, tested on unseen months</h2><ul><li>Generator failure next month: ROC-AUC {gf['roc_auc']:.2f}; the riskiest 10% of sites hold {100*gf['recall_top10']:.0f}% of failures ({gf['lift_top10']:.1f}× lift). Sites with under half of due services done fail {100*gb.failure_rate.iloc[0]:.1f}% of months vs {100*gb.failure_rate.iloc[-1]:.1f}% on schedule.</li>
     <li>Zone diesel demand, Jul – Dec 2026: MAPE {fc.MAPE.iloc[0]:.2f}% vs {fc.MAPE.iloc[2]:.2f}% (same month last year) and {fc.MAPE.iloc[1]:.2f}% (last month).</li>
     <li>Fuel theft: a transparent engineering rule beat Isolation Forest on stolen litres caught, so the rule is the recommendation.</li></ul></div>
     <div class="map"><img src="{MAP('solar')}"><div class="cap">Sites where solar pays back (positive 8-year NPV), by state</div><img src="{MAP('security')}" style="margin-top:8pt"><div class="cap">Theft, vandalism and access denial per 100 sites per year</div></div></div>

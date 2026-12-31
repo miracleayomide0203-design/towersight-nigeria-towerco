@@ -31,6 +31,8 @@ MAPS = {  # name: (column, label, fmt, reverse = lower is worse)
     "tenancy": ("tenancy_ratio", "Tenants per tower", lambda v: f"{v:.2f}×", False),
     "solar": ("npv_sites", "Sites where solar pays back", lambda v: f"{v:.0f}", False),
     "risk": ("risk_pct", "Mean generator-failure risk", lambda v: f"{v:.1f}%", False),
+    "ebitda_tower": ("ebitda_tower_m", "EBITDA per tower per month, 2026", lambda v: f"₦{v/1e6:.1f}m", False),
+    "rev_tower": ("rev_tower_m", "Revenue per tower per month, 2026", lambda v: f"₦{v/1e6:.1f}m", False),
 }
 
 
@@ -40,6 +42,7 @@ def load():
     gf = pd.read_csv(C.TABLES / "genfail_by_state.csv")
     st = st.merge(gf[["state", "mean_risk"]], on="state", how="left")
     st["risk_pct"] = 100 * st["mean_risk"]
+    st = st.merge(pd.read_csv(C.TABLES / "board_state_league.csv")[["state", "ebitda_tower_m", "rev_tower_m"]], on="state", how="left")
     return geo, st.set_index("state")
 
 

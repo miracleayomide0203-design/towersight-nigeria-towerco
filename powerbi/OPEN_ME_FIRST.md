@@ -5,5 +5,5 @@
 3. Click **Refresh** on the Home ribbon. The data is embedded in each query, so no file paths or credentials are needed.
 4. The state bubble maps need map visuals switched on: File → Options and settings → Options → Security → "Use Map and Filled Map visuals".
 
-The model holds 20 tables (one row per site-month for 5,000 sites × 36 months), 7 relationships and 24 DAX measures (also in `measures.dax`).
+The model holds 24 tables (one row per site-month for 5,000 sites × 36 months), 7 relationships and 24 DAX measures (also in `measures.dax`).
 Novacrest Towers Nigeria is fictional and the site data is synthetic. Built by Olumuyiwa Ayomide Olorunfemi.

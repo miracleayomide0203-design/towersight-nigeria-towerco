@@ -69,6 +69,9 @@ def main():
         gf_cmp=recs(T("genfail_model_comparison"), 4), gf_band=recs(T("genfail_by_pm_band"), 4), gf_cal=recs(T("genfail_calibration"), 4), gf_watch=recs(T("genfail_watchlist").head(12)),
         fc=recs(T("forecast_network"), 0), fc_met=recs(T("forecast_metrics"), 2), dq=recs(T("dq_detection_recall")), dq_log=recs(T("dq_log")),
         integrity=recs(T("sql_integrity_checks")), xcheck=recs(T("sql_vs_pandas_crosscheck")), theft_pk=recs(T("theft_precision_at_k"), 4),
+        b_top=recs(T("board_top_sites")), b_bot=recs(T("board_bottom_sites")), b_par=recs(T("board_pareto"), 2), b_q=recs(T("board_quartiles")),
+        b_ten=recs(T("board_tenancy_economics")), b_sc=recs(T("board_site_scatter"), 0), b_state=recs(T("board_state_league")),
+        b_unit=recs(T("board_unit_economics"), 0), b_col=recs(T("board_collections"), 0), b_age=recs(T("board_ageing"), 0),
         author=C.AUTHOR, org=C.ORG, disclaimer=C.DISCLAIMER, repo=C.REPO_URL, sla=C.SLA_TARGET,
     )
     js = "window.D=" + json.dumps(data, separators=(",", ":")) + ";"

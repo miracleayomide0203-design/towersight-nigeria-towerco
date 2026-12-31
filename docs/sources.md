@@ -39,6 +39,10 @@ MTN Nigeria renewed all IHS tower master lease agreements to December 2032 (abou
 - Designation and Protection of Critical National Information Infrastructure Order, 2024: [BusinessDay](https://businessday.ng/technology/article/telecom-cable-vandals-face-jail-term-in-new-law/), [ThisDay](https://www.thisdaylive.com/2025/04/30/protecting-critical-national-infrastructure).
 - Fibre cuts continued after the order: [TechCabal](https://techcabal.com/2025/06/13/cnii-order-fails-to-stop-fibre-cuts/); NCC on losses to vandalism and theft: [Nairametrics](https://nairametrics.com/2024/10/29/nigerian-telecom-operators-are-losing-billions-of-naira-to-vandalism-theft-aminu-maida/?amp=1).
 
+## Board KPIs (what towercos report)
+
+The Site League and Board & Cash pages follow the measures listed towercos put in front of boards and investors: colocation, lease amendments and escalators as growth drivers, Adjusted EBITDA margin, cash conversion (ALFCF), capex and net leverage ([IHS Q3 2025](https://www.businesswire.com/news/home/20251112538102/en/IHS-Holding-Limited-Reports-Third-Quarter-2025-Financial-Results), [IHS Q2 2025](https://www.businesswire.com/news/home/20250812050671/en/IHS-Holding-Limited-Reports-Second-Quarter-2025-Financial-Results)); revenue per tenant and tenancy ratio ([Visible Alpha](https://visiblealpha.com/?p=22711)); revenue per tower ([TelecomLead](https://telecomlead.com/telecom-services/telecom-tower-economics-2026-china-tower-indus-american-tower-sba-and-helios-compared-on-tenancy-revenue-and-profitability-128277)); customer concentration ([AllAfrica](https://allafrica.com/stories/202503210079.html)); and receivables risk from weaker tenants ([TechCabal](https://techcabal.com/2026/03/16/ihs-swaps-tower-access-for-9mobile-debt-repayment/), [The Condia](https://thecondia.com/?p=24004)).
+
 ## Boundaries
 
 Nigeria state (ADM1) boundaries: geoBoundaries gbOpen NGA ADM1 (source GRID3, 2022), CC BY 4.0, simplified for the web. [geoboundaries.org](https://www.geoboundaries.org/)
